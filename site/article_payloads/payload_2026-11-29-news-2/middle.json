@@ -1,0 +1,113 @@
+{
+  "title": "The Tiny Chips Powering the AI Boom",
+  "summary": "Behind every chatbot answer and video game world sits a tiny chip doing math at a wild speed. Right now, the chips everyone is talking about come from Nvidia, whose graphics chips have become the engines of the artificial intelligence boom. The secret is a chip called a graphics processing unit, or GPU. A computer's main chip, the CPU, handles a few complicated jobs at a time. A GPU does the opposite. It tackles simpler math, like multiplying grids of numbers, but it does thousands of those jobs at once, in parallel. That turns out to be exactly what AI needs. Training a neural network, the kind of model behind chatbots and image generators, mostly means multiplying grids of numbers. Today's top AI GPUs can do more than a quadrillion of those operations every second. A quadrillion is a thousand trillion. GPUs did not start out this way. They began as add-on cards for video games, drawing game pictures. In the early 2000s, researchers at Stanford University built tools that let programmers use them for other kinds of math. That work led to Nvidia's CUDA software, released in 2007, which let scientists run all sorts of programs on GPUs. The big proof came in 2012, when a neural network called AlexNet, trained on two Nvidia GPUs, won a contest for identifying objects in photos, making far fewer mistakes than any rival. Then, in 2017, Google researchers introduced the transformer, a design that became the foundation of today's chatbots. Nvidia is not alone. AMD also makes GPUs, and Google designs its own AI chips. Its chips are mostly made by one company, Taiwan Semiconductor Manufacturing Co., or TSMC. The boom has limits, too. AI data centers use enormous amounts of electricity, and demand for memory chips has squeezed supplies for gaming cards and smartphones.",
+  "why_it_matters": "These chips power the AI tools, games and phones children use every day, and the race to build them affects how much electricity data centers use and how easy it is to buy gaming cards and smartphones.",
+  "image_url": "/article_images/news-s6d863c6243543f24.webp",
+  "keywords": [
+    {
+      "term": "graphics processing unit",
+      "explanation": "A special computer chip that does many small math jobs at the same time."
+    },
+    {
+      "term": "parallel",
+      "explanation": "Doing many jobs at the same time instead of one after another."
+    },
+    {
+      "term": "neural network",
+      "explanation": "A computer model that learns patterns from lots of examples, like the models behind chatbots."
+    },
+    {
+      "term": "quadrillion",
+      "explanation": "The number one thousand trillion."
+    },
+    {
+      "term": "transformer",
+      "explanation": "A design for AI models that became the base of today's chatbots."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What does a GPU do differently from a CPU?",
+      "options": [
+        "It handles a few complicated jobs at a time",
+        "It connects computers to the internet",
+        "It stores photos and videos",
+        "It does thousands of simple math jobs at once"
+      ],
+      "correct_answer": "It does thousands of simple math jobs at once"
+    },
+    {
+      "question": "What is a quadrillion?",
+      "options": [
+        "A thousand billion",
+        "A thousand trillion",
+        "A hundred trillion",
+        "A thousand million"
+      ],
+      "correct_answer": "A thousand trillion"
+    },
+    {
+      "question": "What were GPUs first used for?",
+      "options": [
+        "Drawing pictures in video games",
+        "Running chatbots",
+        "Making memory chips",
+        "Building data centers"
+      ],
+      "correct_answer": "Drawing pictures in video games"
+    },
+    {
+      "question": "In which year did AlexNet win the contest for identifying objects in photos?",
+      "options": [
+        "2012",
+        "2007",
+        "The early 2000s",
+        "2017"
+      ],
+      "correct_answer": "2012"
+    },
+    {
+      "question": "What did Google researchers introduce in 2017?",
+      "options": [
+        "The transformer",
+        "AlexNet",
+        "The graphics processing unit",
+        "CUDA"
+      ],
+      "correct_answer": "The transformer"
+    },
+    {
+      "question": "According to the article, whose chips are mostly made by Taiwan Semiconductor Manufacturing Co. (TSMC)?",
+      "options": [
+        "AMD's",
+        "Stanford University's",
+        "Nvidia's",
+        "Google's"
+      ],
+      "correct_answer": "Google's"
+    }
+  ],
+  "background_read": [
+    "A chip is a tiny piece of hardware that runs the programs on a computer.",
+    "AI models like chatbots learn by working through huge amounts of examples, which takes an enormous amount of math.",
+    "For years, graphics chips were mainly used to draw pictures in video games, until researchers found they were also good at the kind of math AI needs.",
+    "Now companies compete to build faster AI chips, while the data centers that run them use a great deal of electricity."
+  ],
+  "Article_Structure": [
+    "LEAD: Tiny chips called GPUs power chatbots and video game worlds, and Nvidia leads the AI chip boom.",
+    "KEY EVENT: GPUs turned out to be ideal for the math that AI needs",
+    "  ├─ WHO: Nvidia, AMD, Google and TSMC",
+    "  ├─ WHAT: GPUs do thousands of simple math jobs at once, in parallel",
+    "  └─ WHEN: From drawing game pictures in the early 2000s to today's AI boom",
+    "EVIDENCE: Top AI GPUs do more than a quadrillion operations a second; AlexNet won a photo contest in 2012 using two Nvidia GPUs; Google's transformer arrived in 2017",
+    "OPEN QUESTION: The boom has limits, as AI data centers use enormous amounts of electricity and memory chips are in short supply"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-11-29T11:20:24+00:00",
+  "source_published_at": "Sat, 28 Nov 2026 16:27:08 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/what-are-ai-chips-and-whats-so-special-about-nvidias",
+  "category": "News",
+  "source_word_count": 961,
+  "detail_status": "full"
+}

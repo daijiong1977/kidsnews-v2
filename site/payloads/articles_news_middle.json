@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-11-28-news-1",
-      "source": "NPR World",
-      "time_ago": "Fri, 27 Nov 2026 05:59:36 -0500",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Fri, 27 Nov 2026 05:59:36 -0500",
-      "image_url": "/article_images/news-s9da379c9b0e00751.webp",
-      "category": "News",
-      "title": "A Wild Thanksgiving: Storms, Blackouts and a Delayed Parade",
-      "summary": "A huge Thanksgiving storm knocked out power for nearly a million people, delayed travel and flooded coastal areas — and pushed the 100th Macy's parade to Saturday."
-    },
-    {
-      "id": "2026-11-28-news-2",
-      "source": "NPR World",
-      "time_ago": "Fri, 27 Nov 2026 05:00:00 -0500",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Fri, 27 Nov 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-se68f8c40738bb72f.webp",
-      "category": "News",
-      "title": "Asylum at the Southern Border Heads to the Supreme Court",
-      "summary": "The Supreme Court will soon decide whether the president can suspend asylum at the southern border on his own — a case both sides say could reshape the system."
-    },
-    {
-      "id": "2026-11-28-news-3",
+      "id": "2026-11-29-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Fri, 27 Nov 2026 18:35:30 -0500",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Fri, 27 Nov 2026 18:35:30 -0500",
-      "image_url": "/article_images/news-sb9d948271653cf02.webp",
+      "time_ago": "Sat, 28 Nov 2026 15:25:52 -0500",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Sat, 28 Nov 2026 15:25:52 -0500",
+      "image_url": "/article_images/news-s315ec0e4e45b1705.webp",
       "category": "News",
-      "title": "Can We Trust AI Too Much? A Robotics Pioneer Has Questions",
-      "summary": "Robotics pioneer Dr. Ayanna Howard warns that we often trust AI too much — and says students need to learn to use it wisely."
+      "title": "Tiny Hotels, Big Buzz: Volunteers Track Solitary Bees",
+      "summary": "In South Africa, 510 little bee hotels are helping scientists learn how city life shapes wild bees."
+    },
+    {
+      "id": "2026-11-29-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 28 Nov 2026 16:27:08 -0500",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Sat, 28 Nov 2026 16:27:08 -0500",
+      "image_url": "/article_images/news-s6d863c6243543f24.webp",
+      "category": "News",
+      "title": "The Tiny Chips Powering the AI Boom",
+      "summary": "GPUs started out drawing video game graphics. Now they do the math behind chatbots, and Nvidia leads the race."
+    },
+    {
+      "id": "2026-11-29-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 28 Nov 2026 17:57:54 -0500",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Sat, 28 Nov 2026 17:57:54 -0500",
+      "image_url": "/article_images/news-s6b5981e23da9cc72.webp",
+      "category": "News",
+      "title": "Supreme Court to Decide Fate of Assault-Weapon Bans",
+      "summary": "The justices will hear arguments on whether state bans on assault-style rifles break the Second Amendment."
     }
   ]
 }

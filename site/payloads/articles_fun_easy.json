@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-11-28-fun-1",
-      "source": "Billboard",
-      "time_ago": "Sat, 28 Nov 2026 09:30:00 +0000",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Sat, 28 Nov 2026 09:30:00 +0000",
-      "image_url": "/article_images/fun-s0232f0868880e703.webp",
+      "id": "2026-11-29-fun-1",
+      "source": "NPR Music",
+      "time_ago": "Sat, 28 Nov 2026 17:30:32 -0500",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Sat, 28 Nov 2026 17:30:32 -0500",
+      "image_url": "/article_images/fun-s6b2e42fc19d7b2c3.webp",
       "category": "Fun",
-      "title": "Macy's Big Parade Turns 100 — a Little Late, but Bigger Than Ever",
-      "summary": "The 100th Macy's Thanksgiving Day Parade moved to Saturday, November 28, because of wind and flooding, with a record 100 balloons, star singers and free ways to watch."
+      "title": "Marching Bands Raised Over $1 Million to Save the Delayed Macy's Parade",
+      "summary": "After a storm delayed the 100th Macy's Thanksgiving Day Parade, marching bands raised more than $1 million to stay in New York, and seven of them marched on Saturday."
     },
     {
-      "id": "2026-11-28-fun-2",
-      "source": "TIME for Kids",
-      "time_ago": "Mon, 23 Nov 2026 14:09:30 +0000",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Mon, 23 Nov 2026 14:09:30 +0000",
-      "image_url": "/article_images/fun-s6ec5408bb7772f7b.webp",
-      "category": "Fun",
-      "title": "What Do You Want to Be When You Grow Up?",
-      "summary": "Time for Kids asked its Kid Reporters about their dream jobs — from engineer to reporter to Supreme Court justice — and how their goals have changed."
-    },
-    {
-      "id": "2026-11-28-fun-3",
+      "id": "2026-11-29-fun-2",
       "source": "BBC Tennis",
-      "time_ago": "Thu, 26 Nov 2026 17:20:42 GMT",
-      "mined_at": "2026-11-28T11:21:46+00:00",
-      "source_published_at": "Thu, 26 Nov 2026 17:20:42 GMT",
-      "image_url": "/article_images/fun-s1450edcb46dcb452.webp",
+      "time_ago": "Sat, 28 Nov 2026 14:43:43 GMT",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Sat, 28 Nov 2026 14:43:43 GMT",
+      "image_url": "/article_images/fun-s3d1c66b1f05ff9f8.webp",
       "category": "Fun",
-      "title": "Great Britain Reach the Davis Cup Semi-Finals!",
-      "summary": "Henry Patten and Neal Skupski won the deciding doubles match against Germany, sending Great Britain to the Davis Cup semi-finals for the first time since 2019."
+      "title": "Alcaraz Leads Spain Into the Davis Cup Final",
+      "summary": "Carlos Alcaraz helped Spain beat Great Britain 2-0 to reach the Davis Cup final against Italy on Sunday."
+    },
+    {
+      "id": "2026-11-29-fun-3",
+      "source": "BBC Swimming",
+      "time_ago": "Wed, 25 Nov 2026 17:00:58 GMT",
+      "mined_at": "2026-11-29T11:20:24+00:00",
+      "source_published_at": "Wed, 25 Nov 2026 17:00:58 GMT",
+      "image_url": "/article_images/fun-se013aaa96c8c3af8.webp",
+      "category": "Fun",
+      "title": "Three Countries Start a Fast New Swimming Contest",
+      "summary": "Three countries have started the Three Nations Cup. Each weekend packs 22 races into 90 minutes, with skins races, mixed relays and points across Manchester and Paris."
     }
   ]
 }
