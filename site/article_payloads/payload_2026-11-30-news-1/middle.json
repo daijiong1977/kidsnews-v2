@@ -1,0 +1,128 @@
+{
+  "title": "Hackers Break Into College Board Systems as Aid Form Goes Offline",
+  "summary": "The College Board has a problem. Hackers broke into some of its computer systems. And the timing could hardly be worse.\n\nThe College Board is the nonprofit group behind the SAT and Advanced Placement exams. On Friday, it said it had found unauthorized activity affecting certain user accounts and College Board products.\n\nThe break-in reached the systems students use to create new College Board accounts. It also reached the systems used to submit CSS Profile applications for financial aid.\n\nThat access let the hackers see names and email addresses for what the organization called just a subset of users. In some cases, they were also able to reset passwords.\n\nIt said it took immediate action and strengthened its security precautions. It said it has seen no evidence that test scores or test content were improperly accessed.\n\nAs of Sunday morning, the CSS Profile was still disabled, right in the last weeks of college application season.\n\nMany colleges and scholarship programs use the CSS Profile to decide financial aid. The records often include details about family income and taxes.\n\nFamilies also pay to use the form: $25 for the first school and $16 for each additional one. Critics have recently questioned the nonprofit's fees and executive pay.\n\nThe College Board said it believes artificial intelligence played a role in the attack. A spokesperson told NPR the incident has the markings of being facilitated by ARTEX, an open-source AI tool.\n\nThe FBI warned earlier this month that ARTEX has been used since August in attacks on several companies and government agencies. The hack is one of many cyberattacks around the world in recent weeks.\n\nIt has not said when its services will fully return online. We will let users know when these services can be safely restored, its statement said.",
+  "why_it_matters": "The CSS Profile helps decide financial aid for many students, so an outage in the last weeks of application season can delay aid decisions for families. The break-in also shows how an attack on one widely used system can affect students, colleges, and scholarship programs across the country.",
+  "image_url": "/article_images/news-s7ff5037e06a05930.webp",
+  "keywords": [
+    {
+      "term": "unauthorized",
+      "explanation": "Done without permission from the person or group in charge."
+    },
+    {
+      "term": "nonprofit",
+      "explanation": "A group that uses its money to run its work instead of making a profit for owners."
+    },
+    {
+      "term": "subset",
+      "explanation": "A smaller part of a larger group."
+    },
+    {
+      "term": "financial aid",
+      "explanation": "Money given to help pay for college."
+    },
+    {
+      "term": "cyberattacks",
+      "explanation": "Attacks on computer systems over the internet."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did hackers break into?",
+      "options": [
+        "College Board computer systems",
+        "A college admissions office",
+        "A scholarship bank account",
+        "A test printing plant"
+      ],
+      "correct_answer": "College Board computer systems"
+    },
+    {
+      "question": "Which form was still disabled as of Sunday morning?",
+      "options": [
+        "A college application form",
+        "The CSS Profile",
+        "The AP exam form",
+        "The SAT registration form"
+      ],
+      "correct_answer": "The CSS Profile"
+    },
+    {
+      "question": "What were the hackers able to see?",
+      "options": [
+        "Test scores and test questions",
+        "Family tax returns for all users",
+        "College admission decisions",
+        "Names and email addresses for some users"
+      ],
+      "correct_answer": "Names and email addresses for some users"
+    },
+    {
+      "question": "How much do families pay to send the CSS Profile to the first school?",
+      "options": [
+        "Nothing, it is free",
+        "$25",
+        "$40",
+        "$16"
+      ],
+      "correct_answer": "$25"
+    },
+    {
+      "question": "What did the College Board say about test scores?",
+      "options": [
+        "Test scores were changed",
+        "It did not mention test scores",
+        "Test scores were stolen",
+        "It has seen no evidence that test scores were improperly accessed"
+      ],
+      "correct_answer": "It has seen no evidence that test scores were improperly accessed"
+    },
+    {
+      "question": "What did the FBI warn about ARTEX?",
+      "options": [
+        "It has been used since August in attacks on several companies and government agencies",
+        "It was built by the College Board",
+        "It is a new College Board product",
+        "It protects passwords"
+      ],
+      "correct_answer": "It has been used since August in attacks on several companies and government agencies"
+    }
+  ],
+  "background_read": [
+    "The College Board is a nonprofit group that runs the SAT and Advanced Placement exams, tests many American high school students take when they apply to college.",
+    "It also runs the CSS Profile, a form families fill in with details about their income so colleges can decide how much financial aid to offer.",
+    "Because the form holds private family details, colleges and families trust the College Board to keep that information safe.",
+    "When hackers break into a system like this, they can see private details or take over accounts, which is why the group shut the form down while it checked what happened."
+  ],
+  "Article_Structure": [
+    "LEAD: Hackers broke into College Board systems, and the CSS Profile aid form is still offline in the last weeks of college application season.",
+    "KEY EVENT: The break-in reached the systems for new College Board accounts and CSS Profile applications",
+    "  ├─ WHO: Hackers, and the College Board, the nonprofit behind the SAT and Advanced Placement exams",
+    "  ├─ WHEN: The activity was found on Friday; the CSS Profile was still disabled as of Sunday morning",
+    "  ├─ WHAT WAS SEEN: Names and email addresses for a subset of users, and some passwords could be reset",
+    "  └─ WHAT WAS NOT SEEN: No evidence that test scores or test content were improperly accessed",
+    "EVIDENCE: The College Board said artificial intelligence played a role, and a spokesperson told NPR the attack has the markings of being facilitated by ARTEX; the FBI warned ARTEX has been used since August",
+    "CONTEXT: Families pay $25 for the first school and $16 for each additional school, and critics have questioned the nonprofit's fees and executive pay",
+    "OPEN QUESTION: When will the College Board's services fully return online?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "The College Board",
+      "description": "It said it took immediate action, strengthened its security precautions, and believes artificial intelligence played a role in the attack."
+    },
+    {
+      "perspective": "Critics of the College Board",
+      "description": "They have recently questioned the nonprofit's fees and executive pay."
+    },
+    {
+      "perspective": "The FBI",
+      "description": "It warned earlier this month that ARTEX has been used since August in attacks on several companies and government agencies."
+    }
+  ],
+  "mined_at": "2026-11-30T11:19:31+00:00",
+  "source_published_at": "Sun, 29 Nov 2026 11:32:50 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+  "category": "News",
+  "source_word_count": 446,
+  "detail_status": "full"
+}

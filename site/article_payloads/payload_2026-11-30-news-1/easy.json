@@ -1,0 +1,118 @@
+{
+  "title": "Hackers Break Into College Board Computers",
+  "summary": "The College Board has a big problem. Hackers broke into some of its computer systems.\n\nThe College Board runs the SAT and AP exams. On Friday, it said it had found activity by people who should not be there.\n\nThe break-in reached the systems for new accounts and for CSS Profile forms for financial aid.\n\nThe hackers could see names and email addresses for some users, and in some cases reset passwords.\n\nThe College Board said it acted right away and made its security stronger. It has seen no sign that test scores or test questions were wrongly opened.\n\nAs of Sunday morning, the CSS Profile was still turned off, in the last weeks of college application season.\n\nMany colleges use it to decide financial aid. Families pay $25 for the first school and $16 for each extra one.\n\nThe College Board said it thinks artificial intelligence played a part in the attack. A spokesperson told NPR it looks like ARTEX, an open-source AI tool, helped. The FBI warned that ARTEX has been used since August in other attacks.",
+  "why_it_matters": "If you or someone in your family plans to go to college one day, a break-in like this can delay the money help your family needs to pay for it.",
+  "image_url": "/article_images/news-s7ff5037e06a05930.webp",
+  "keywords": [
+    {
+      "term": "financial aid",
+      "explanation": "Money that helps a family pay for college."
+    },
+    {
+      "term": "CSS Profile",
+      "explanation": "A form families fill out so colleges can decide how much money help to give."
+    },
+    {
+      "term": "spokesperson",
+      "explanation": "A person who speaks for a group and shares its news."
+    },
+    {
+      "term": "artificial intelligence",
+      "explanation": "Smart computer programs that can learn and do tasks like a person."
+    },
+    {
+      "term": "security",
+      "explanation": "Ways to keep computers and private information safe from harm."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What tests does the College Board run?",
+      "options": [
+        "The CSS Profile and the FBI test",
+        "Only spelling tests",
+        "The SAT and AP exams",
+        "Only driving tests"
+      ],
+      "correct_answer": "The SAT and AP exams"
+    },
+    {
+      "question": "What systems did the break-in reach?",
+      "options": [
+        "Systems that run school buses",
+        "Systems for new accounts and CSS Profile forms for financial aid",
+        "Systems that print school lunch menus",
+        "Systems that sell movie tickets"
+      ],
+      "correct_answer": "Systems for new accounts and CSS Profile forms for financial aid"
+    },
+    {
+      "question": "What could the hackers see for some users?",
+      "options": [
+        "Names and email addresses",
+        "Their favorite songs and games",
+        "Their class schedules",
+        "Their homework grades from school"
+      ],
+      "correct_answer": "Names and email addresses"
+    },
+    {
+      "question": "What did the College Board say about test scores and test questions?",
+      "options": [
+        "It said all the test scores were changed",
+        "It has seen no sign that they were wrongly opened",
+        "It said the tests were canceled forever",
+        "It said all the test questions were shared online"
+      ],
+      "correct_answer": "It has seen no sign that they were wrongly opened"
+    },
+    {
+      "question": "How much do families pay for the CSS Profile for the first school?",
+      "options": [
+        "$25",
+        "$50",
+        "$16",
+        "It is free for every school"
+      ],
+      "correct_answer": "$25"
+    },
+    {
+      "question": "What did a College Board spokesperson say looks like it helped with the attack?",
+      "options": [
+        "A weather app",
+        "ARTEX, an open-source AI tool",
+        "A spelling program",
+        "A new school bus"
+      ],
+      "correct_answer": "ARTEX, an open-source AI tool"
+    }
+  ],
+  "background_read": [
+    "The College Board is a group that runs big tests for students who want to go to college, like the SAT and AP exams.",
+    "It also runs a form called the CSS Profile that helps colleges decide how much money help, called financial aid, a family can get.",
+    "Hackers are people who break into computer systems without permission, and they broke into some of the College Board's systems."
+  ],
+  "Article_Structure": [
+    "WHO: Hackers broke into the College Board's computer systems, and the College Board, its spokesperson, and the FBI spoke about the break-in.",
+    "WHAT: Hackers got into systems for new accounts and CSS Profile forms, where they could see names and email addresses and in some cases reset passwords.",
+    "WHERE: In the College Board's computer systems, including the systems for new accounts and CSS Profile forms for financial aid.",
+    "WHY: The break-in matters because many colleges use the CSS Profile to decide financial aid, and it was still turned off in the last weeks of college application season."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The College Board",
+      "description": "It said it acted right away, made its security stronger, and thinks artificial intelligence played a part in the attack."
+    },
+    {
+      "perspective": "The FBI",
+      "description": "It warned that ARTEX has been used since August in other attacks."
+    }
+  ],
+  "mined_at": "2026-11-30T11:19:31+00:00",
+  "source_published_at": "Sun, 29 Nov 2026 11:32:50 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+  "category": "News",
+  "source_word_count": 446,
+  "detail_status": "full"
+}
