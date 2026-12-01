@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-11-30-news-1",
-      "source": "NPR World",
-      "time_ago": "Sun, 29 Nov 2026 11:32:50 -0500",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sun, 29 Nov 2026 11:32:50 -0500",
-      "image_url": "/article_images/news-s7ff5037e06a05930.webp",
+      "id": "2026-12-01-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Mon, 30 Nov 2026 18:52:43 -0500",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 18:52:43 -0500",
+      "image_url": "/article_images/news-s692fd5ef052f2ac3.webp",
       "category": "News",
-      "title": "Hackers Break Into College Board Computers",
-      "summary": "Hackers got into College Board systems, and the form for college financial aid is still turned off."
+      "title": "AI Company Slows Down to Make Its New Model Safer",
+      "summary": "Anthropic is delaying training of its newest AI model by at least six weeks to make safety checks stronger."
     },
     {
-      "id": "2026-11-30-news-2",
-      "source": "BBC News",
-      "time_ago": "Mon, 30 Nov 2026 10:37:42 GMT",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Mon, 30 Nov 2026 10:37:42 GMT",
-      "image_url": "/article_images/news-s0ad33af065af4f54.webp",
+      "id": "2026-12-01-news-2",
+      "source": "CBC World",
+      "time_ago": "Mon, 30 Nov 2026 17:01:42 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 17:01:42 EST",
+      "image_url": "/article_images/news-seeff615910c1a1ec.webp",
       "category": "News",
-      "title": "Los Angeles Keeps Shaking After Big Weekend Quake",
-      "summary": "More than 100 aftershocks have shaken Los Angeles since Saturday's big earthquake, and scientists say more may come for a week or two."
+      "title": "Ebola Drug Tests May Give Answers in Three Weeks",
+      "summary": "Two drug trials in Congo for a rare kind of Ebola could give answers in as little as three weeks."
     },
     {
-      "id": "2026-11-30-news-3",
-      "source": "NPR World",
-      "time_ago": "Sat, 28 Nov 2026 17:30:32 -0500",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sat, 28 Nov 2026 17:30:32 -0500",
-      "image_url": "/article_images/news-s38d0a6a618d7e802.webp",
+      "id": "2026-12-01-news-3",
+      "source": "CBC World",
+      "time_ago": "Mon, 30 Nov 2026 17:30:00 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 17:30:00 EST",
+      "image_url": "/article_images/news-sf97e6e57eb2df49b.webp",
       "category": "News",
-      "title": "Marching Bands Raise a Million Dollars to Stay and Play",
-      "summary": "A storm delayed the 100th Macy's Thanksgiving Day Parade, but student marching bands raised more than a million dollars to stay in New York and march on Saturday."
+      "title": "Swimmer Finds a Rare Lego Octopus on the Beach",
+      "summary": "A swimmer found a rare Lego octopus on a beach in Guernsey, one of millions of pieces lost at sea in 1997."
     }
   ]
 }

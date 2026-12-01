@@ -1,0 +1,112 @@
+{
+  "title": "Swimmer Finds the 'Holy Grail' of Lost Lego: a Tiny Octopus",
+  "summary": "A swimmer on a beach in Guernsey has found a tiny treasure: a rare Lego octopus, washed up on the shore of the English Channel. Adam Bailey, who already collects Lego flippers, spear guns and flower pieces, found it on November 22. 'I never expected to find this one,' he said.\n\nThe little eight-legged toy is believed to be one of millions of Lego pieces that sank to the bottom of the ocean when a cargo container fell off the ship Tokio Express in 1997. Twenty-nine years later, the pieces are still turning up on beaches and in fishing nets.\n\nTracey Williams, founder of the Lego Lost at Sea Project, has been tracking the toys since 2012. She says she has only ever seen two octopuses. 'They don't turn up very often,' she said. 'They're often considered the holy grail of Lego finds.' In 2022, she wrote a book about the spill, called Adrift: The Curious Tale of the Lego Lost at Sea.\n\nOnly 4,200 black Lego octopuses were in the container, far fewer than some other pieces. There were more than 50,000 Lego sharks, but not a single one turned up until two years ago, when one appeared in a fishermen's net near Cornwall. Since then, only three or four more have been found, so thousands of Lego sharks are still out there somewhere.\n\nThe pieces still turn up almost daily, Williams says, mostly close to where the container fell, but some have been found as far away as the Netherlands, Belgium, France, Norway and the United States. She thinks millions of pieces are still lying on the seabed. 'It's a story without an end, isn't it? It's just going to go on and on,' she said.",
+  "why_it_matters": "Lost plastic can drift in the ocean for decades, so one accident in 1997 is still washing toys onto beaches today, a reminder of how long plastic lasts in the sea.",
+  "image_url": "/article_images/news-sf97e6e57eb2df49b.webp",
+  "keywords": [
+    {
+      "term": "holy grail",
+      "explanation": "A thing that is very rare and special, like a treasure people dream of finding."
+    },
+    {
+      "term": "seabed",
+      "explanation": "The ground at the bottom of the sea."
+    },
+    {
+      "term": "cargo container",
+      "explanation": "A big metal box used to carry goods on a ship."
+    },
+    {
+      "term": "Guernsey",
+      "explanation": "An island in the English Channel where the octopus was found."
+    },
+    {
+      "term": "Cornwall",
+      "explanation": "A county by the sea in the southwest of England."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who found the Lego octopus?",
+      "options": [
+        "Tracey Williams",
+        "The captain of the Tokio Express",
+        "Adam Bailey",
+        "A fisherman in Cornwall"
+      ],
+      "correct_answer": "Adam Bailey"
+    },
+    {
+      "question": "How many black Lego octopuses were in the container?",
+      "options": [
+        "29",
+        "4,200",
+        "50,000",
+        "2"
+      ],
+      "correct_answer": "4,200"
+    },
+    {
+      "question": "In what year did the Tokio Express spill happen?",
+      "options": [
+        "2024",
+        "2012",
+        "1997",
+        "2022"
+      ],
+      "correct_answer": "1997"
+    },
+    {
+      "question": "What did Tracey Williams write in 2022?",
+      "options": [
+        "A book about the spill",
+        "A guide to fishing",
+        "A song about Lego",
+        "A map of Guernsey"
+      ],
+      "correct_answer": "A book about the spill"
+    },
+    {
+      "question": "Where was the first Lego shark found?",
+      "options": [
+        "On the seabed near Norway",
+        "In a fishermen's net near Cornwall",
+        "On a beach in Vancouver",
+        "In the Netherlands"
+      ],
+      "correct_answer": "In a fishermen's net near Cornwall"
+    },
+    {
+      "question": "How often do Lego pieces from the spill still turn up?",
+      "options": [
+        "Only in winter",
+        "Never anymore",
+        "Almost daily",
+        "Once a year"
+      ],
+      "correct_answer": "Almost daily"
+    }
+  ],
+  "background_read": [
+    "Big ships carry goods around the world in large metal boxes called containers.",
+    "Sometimes, in rough weather, a container can fall off a ship and spill its contents into the sea.",
+    "Plastic toys like Lego do not break down quickly in water, so they can drift on currents for many years.",
+    "Tides and storms then wash them onto beaches, where people who enjoy beachcombing search for them."
+  ],
+  "Article_Structure": [
+    "LEAD: A swimmer finds a rare Lego octopus on a beach in Guernsey",
+    "KEY EVENT: The 1997 Tokio Express spill",
+    "  ├─ WHAT: A cargo container fell off the ship, spilling millions of Lego pieces into the sea",
+    "  └─ WHEN: 1997, and pieces are still washing up 29 years later",
+    "EVIDENCE: Only 4,200 black octopuses were in the container, and Tracey Williams has seen just two",
+    "OPEN QUESTION: How many pieces, like the thousands of Lego sharks, are still out there?"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-01T11:16:20+00:00",
+  "source_published_at": "Mon, 30 Nov 2026 17:30:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/radio/asithappens/lego-octopus-9.7442349?cmp=rss",
+  "category": "News",
+  "source_word_count": 508,
+  "detail_status": "full"
+}

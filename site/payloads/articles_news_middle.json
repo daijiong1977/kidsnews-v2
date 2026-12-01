@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-11-30-news-1",
-      "source": "NPR World",
-      "time_ago": "Sun, 29 Nov 2026 11:32:50 -0500",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sun, 29 Nov 2026 11:32:50 -0500",
-      "image_url": "/article_images/news-s7ff5037e06a05930.webp",
+      "id": "2026-12-01-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Mon, 30 Nov 2026 18:52:43 -0500",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 18:52:43 -0500",
+      "image_url": "/article_images/news-s692fd5ef052f2ac3.webp",
       "category": "News",
-      "title": "Hackers Break Into College Board Systems as Aid Form Goes Offline",
-      "summary": "Hackers got into College Board account and financial aid systems, and the key aid form is still offline as college application season nears its end."
+      "title": "AI Company Hits Pause to Make Its Newest Model Safer",
+      "summary": "Anthropic is delaying training of its newest AI model by at least six weeks so it can strengthen safety checks, its chief executive says."
     },
     {
-      "id": "2026-11-30-news-2",
-      "source": "BBC News",
-      "time_ago": "Mon, 30 Nov 2026 10:37:42 GMT",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Mon, 30 Nov 2026 10:37:42 GMT",
-      "image_url": "/article_images/news-s0ad33af065af4f54.webp",
+      "id": "2026-12-01-news-2",
+      "source": "CBC World",
+      "time_ago": "Mon, 30 Nov 2026 17:01:42 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 17:01:42 EST",
+      "image_url": "/article_images/news-seeff615910c1a1ec.webp",
       "category": "News",
-      "title": "More Than 100 Aftershocks Rattle Los Angeles After Weekend Quake",
-      "summary": "More than 100 aftershocks have followed Saturday's earthquake near Los Angeles, and scientists say they could keep coming for a week or two."
+      "title": "Ebola Drug Trials Could Bring Answers in Three Weeks",
+      "summary": "Two trials in Congo testing treatments and preventive drugs for a rare kind of Ebola could deliver results in as little as three weeks."
     },
     {
-      "id": "2026-11-30-news-3",
-      "source": "NPR World",
-      "time_ago": "Sat, 28 Nov 2026 17:30:32 -0500",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sat, 28 Nov 2026 17:30:32 -0500",
-      "image_url": "/article_images/news-s38d0a6a618d7e802.webp",
+      "id": "2026-12-01-news-3",
+      "source": "CBC World",
+      "time_ago": "Mon, 30 Nov 2026 17:30:00 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 17:30:00 EST",
+      "image_url": "/article_images/news-sf97e6e57eb2df49b.webp",
       "category": "News",
-      "title": "Marching Bands Raise Over a Million Dollars to Stay for the Parade",
-      "summary": "After the 100th Macy's Thanksgiving Day Parade was postponed by a storm, student marching bands raised more than a million dollars to stay in New York and march on Saturday."
+      "title": "Swimmer Finds the 'Holy Grail' of Lost Lego: a Tiny Octopus",
+      "summary": "A swimmer in Guernsey found a rare Lego octopus, one of millions of pieces lost in a 1997 cargo spill that are still washing up 29 years later."
     }
   ]
 }

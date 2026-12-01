@@ -1,0 +1,117 @@
+{
+  "title": "Bullet-Stopping Metal Foam Could Make Cars Much Safer",
+  "summary": "A remarkable material that can stop bullets could also make cars much safer in a crash. New research suggests that composite metal foam, or CMF, could dramatically reduce the severity of high-speed frontal collisions without adding extra weight to vehicles.\n\nComposite metal foam is made by embedding hollow spheres of metal, such as steel, inside a surrounding metal structure. The unusual design creates a lightweight material that is exceptionally good at withstanding crushing forces and absorbing impacts. It has already shown promise in aircraft wings and bullet-resistant armor.\n\nUsing detailed computer simulations, researchers tested front rails, the structural parts that absorb energy in a crash, filled with a steel composite metal foam core. 'CMF is lighter than conventional metals without sacrificing strength,' said Afsaneh Rabiei, the study's corresponding author and a professor at North Carolina State University. 'This is important because it slows the rate at which a vehicle decelerates during a crash, and slowing deceleration improves driver and passenger safety.'\n\nIn a simulated crash at 55 miles per hour, CMF front rails reduced peak deceleration by about 38 per cent and overall crash severity by about 45 per cent compared with conventional double-octagonal rails. They also lowered the Head Injury Criterion, a measure of the risk of serious head injuries, by roughly 45 per cent. Compared with rectangular rails, the improvements were even bigger: crash severity fell by 94 per cent.\n\nThe benefits could extend beyond protecting drivers and passengers. Earlier research has shown that the material resists heat and fire, which could make it especially valuable for electric vehicles, where protective structures could shield high-voltage battery packs from damage. Because the CMF rails weigh the same as conventional ones, the extra safety does not cost fuel economy, and carmakers could even shorten the rails and still improve safety.",
+  "why_it_matters": "Car crashes injure many people every year, and a material that makes crashes far less harmful without adding weight could save lives and protect electric car batteries.",
+  "image_url": "/article_images/science-sd5e199b05d16d06f.webp",
+  "keywords": [
+    {
+      "term": "composite",
+      "explanation": "Made of two or more different materials joined together."
+    },
+    {
+      "term": "deceleration",
+      "explanation": "Slowing down."
+    },
+    {
+      "term": "front rails",
+      "explanation": "The strong parts at the front of a car that bend in a crash to soak up energy."
+    },
+    {
+      "term": "Head Injury Criterion",
+      "explanation": "A number used to estimate the risk of a serious head injury."
+    },
+    {
+      "term": "simulations",
+      "explanation": "Tests done on a computer that copy what would happen in real life."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is composite metal foam made of?",
+      "options": [
+        "Plastic and rubber",
+        "Solid steel bars",
+        "Glass and wood",
+        "Hollow metal spheres inside a metal structure"
+      ],
+      "correct_answer": "Hollow metal spheres inside a metal structure"
+    },
+    {
+      "question": "In the 55 mph test, how much did CMF rails cut crash severity against double-octagonal rails?",
+      "options": [
+        "About 94 per cent",
+        "About 10 per cent",
+        "About 5 per cent",
+        "About 45 per cent"
+      ],
+      "correct_answer": "About 45 per cent"
+    },
+    {
+      "question": "Against rectangular rails, crash severity fell by how much?",
+      "options": [
+        "94 per cent",
+        "38 per cent",
+        "84 per cent",
+        "45 per cent"
+      ],
+      "correct_answer": "94 per cent"
+    },
+    {
+      "question": "What does the Head Injury Criterion measure?",
+      "options": [
+        "The price of the car",
+        "The speed of the car",
+        "The risk of serious head injuries",
+        "The weight of the rails"
+      ],
+      "correct_answer": "The risk of serious head injuries"
+    },
+    {
+      "question": "Why could metal foam help electric cars?",
+      "options": [
+        "It cools the motor",
+        "It makes batteries charge faster",
+        "It resists heat and fire and could shield battery packs",
+        "It makes cars fly"
+      ],
+      "correct_answer": "It resists heat and fire and could shield battery packs"
+    },
+    {
+      "question": "What did the study's author say about CMF?",
+      "options": [
+        "It is heavier than steel",
+        "It only works in planes",
+        "It makes cars slower",
+        "It is lighter than conventional metals without sacrificing strength"
+      ],
+      "correct_answer": "It is lighter than conventional metals without sacrificing strength"
+    }
+  ],
+  "background_read": [
+    "When a car crashes, parts at the front are designed to bend and soak up the energy of the crash.",
+    "If a car stops too suddenly, the people inside can be badly hurt, especially their heads.",
+    "Engineers look for materials that are both light and strong.",
+    "A lighter car also uses less fuel, so safety and fuel economy can go together."
+  ],
+  "Article_Structure": [
+    "LEAD: Metal foam could make cars much safer in a crash",
+    "KEY EVENT: Computer simulations test front rails filled with composite metal foam",
+    "  ├─ WHO: Afsaneh Rabiei, professor at North Carolina State University",
+    "  └─ HOW: An aluminum tube filled with a steel metal foam core",
+    "EVIDENCE: At 55 mph, crash severity fell by about 45 per cent, and by 94 per cent against rectangular rails",
+    "OPEN QUESTION: Will carmakers start using metal foam in real cars?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Afsaneh Rabiei, the study's corresponding author",
+      "description": "She says CMF outperformed conventional rails across the board, and the faster the crash, the better it did."
+    }
+  ],
+  "mined_at": "2026-12-01T11:16:20+00:00",
+  "source_published_at": "Mon, 30 Nov 2026 07:45:40 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+  "category": "Science",
+  "source_word_count": 758,
+  "detail_status": "full"
+}

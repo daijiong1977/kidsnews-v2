@@ -1,0 +1,110 @@
+{
+  "title": "Scientists Build a Computer from Living Brain Cells",
+  "summary": "Scientists at Princeton University built a new kind of computer. It uses real, living brain cells. The team mixed tens of thousands of brain cells with tiny wires. Then they taught the computer to spot patterns.\n\nIn the past, scientists grew brain cells in flat dishes. Or they grew them in small clumps and poked them from the outside. This team did it in a new way. They built a tiny 3D web of metal wires. The wires sit inside the living brain cells. The web helps the cells grow into a living net that can do computer work.\n\nThe team watched the net grow for more than six months. They learned how to make links between cells stronger or weaker. Then they taught it to tell patterns apart. It could tell patterns that looked different. It could also tell patterns that came at different times. It got both right.\n\nThe work may help make AI use less power. Our brains use far less power than AI computers. It may also help doctors learn about brain illness.",
+  "why_it_matters": "Your brain runs on very little power, so learning how it works could help build computers that use less energy.",
+  "image_url": "/article_images/science-s7f09e010a8c92705.webp",
+  "keywords": [
+    {
+      "term": "patterns",
+      "explanation": "Ways that things are arranged or happen again and again."
+    },
+    {
+      "term": "clumps",
+      "explanation": "Small groups of things stuck close together."
+    },
+    {
+      "term": "web",
+      "explanation": "A net made of many thin lines joined together."
+    },
+    {
+      "term": "spot",
+      "explanation": "To notice or see something."
+    },
+    {
+      "term": "illness",
+      "explanation": "A sickness or health problem."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did scientists build the computer?",
+      "options": [
+        "A hospital",
+        "NASA",
+        "Princeton University",
+        "A school"
+      ],
+      "correct_answer": "Princeton University"
+    },
+    {
+      "question": "What is the computer made from?",
+      "options": [
+        "Living brain cells",
+        "Plastic bricks",
+        "Metal only",
+        "Old phones"
+      ],
+      "correct_answer": "Living brain cells"
+    },
+    {
+      "question": "What did the team teach the computer to do?",
+      "options": [
+        "Talk to people",
+        "Draw pictures",
+        "Play chess",
+        "Spot patterns"
+      ],
+      "correct_answer": "Spot patterns"
+    },
+    {
+      "question": "How long did the team watch the net grow?",
+      "options": [
+        "One day",
+        "One week",
+        "More than six months",
+        "Six years"
+      ],
+      "correct_answer": "More than six months"
+    },
+    {
+      "question": "What did the team build inside the cells?",
+      "options": [
+        "A glass box",
+        "A flat dish",
+        "A tiny 3D web of metal wires",
+        "A robot arm"
+      ],
+      "correct_answer": "A tiny 3D web of metal wires"
+    },
+    {
+      "question": "What might this work help with?",
+      "options": [
+        "Making phones bigger",
+        "Making food taste better",
+        "Making AI use less power",
+        "Making cars faster"
+      ],
+      "correct_answer": "Making AI use less power"
+    }
+  ],
+  "background_read": [
+    "Our brains are made of tiny cells called neurons that send signals to each other.",
+    "Normal computers use metal and silicon, not living cells.",
+    "Scientists can grow brain cells in a lab dish and watch how they link up.",
+    "AI computers use a lot of electricity, far more than a human brain."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at Princeton University",
+    "WHAT: A computer built from living brain cells",
+    "WHERE: In a lab at Princeton University",
+    "WHY: To see if living cells can do computer work and use less power than normal computers"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-01T11:16:20+00:00",
+  "source_published_at": "Mon, 30 Nov 2026 19:06:49 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+  "category": "Science",
+  "source_word_count": 519,
+  "detail_status": "full"
+}

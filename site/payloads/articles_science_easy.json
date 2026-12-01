@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-11-30-science-1",
-      "source": "Live Science",
-      "time_ago": "Sun, 29 Nov 2026 11:00:00 +0000",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sun, 29 Nov 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-s467f0fb87636518b.webp",
+      "id": "2026-12-01-science-1",
+      "source": "ScienceDaily Top Technology",
+      "time_ago": "Mon, 30 Nov 2026 19:06:49 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 19:06:49 EST",
+      "image_url": "/article_images/science-s7f09e010a8c92705.webp",
       "category": "Science",
-      "title": "New Photos Show a Giant Crater on the Asteroid NASA Hit",
-      "summary": "Four years after NASA's DART spacecraft hit the asteroid Dimorphos, new pictures from ESA's Hera spacecraft show a flattened side, a stadium-size crater, and hundreds of boulders."
+      "title": "Scientists Build a Computer from Living Brain Cells",
+      "summary": "Princeton scientists built a computer from living brain cells that can spot patterns and uses far less power than today's AI."
     },
     {
-      "id": "2026-11-30-science-2",
-      "source": "Space.com",
-      "time_ago": "Sun, 29 Nov 2026 22:40:57 +0000",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sun, 29 Nov 2026 22:40:57 +0000",
-      "image_url": "/article_images/science-s310c332b81166cb2.webp",
+      "id": "2026-12-01-science-2",
+      "source": "Popular Science",
+      "time_ago": "Mon, 30 Nov 2026 16:00:00 -0500",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 16:00:00 -0500",
+      "image_url": "/article_images/science-s5c8f626baea2d65d.webp",
       "category": "Science",
-      "title": "Pakistan's First Astronaut Comes Home After Five Days in Space",
-      "summary": "Muhammad Zeeshan Ali became the first astronaut from another country to visit China's Tiangong space station. After five days in space and four science experiments, he landed safely in the Gobi Desert."
+      "title": "A 4.1-Billion-Year-Old Rock from Mars",
+      "summary": "A 4.1-billion-year-old rock found in the Sahara may be the oldest piece of Mars ever found on Earth."
     },
     {
-      "id": "2026-11-30-science-3",
-      "source": "ScienceDaily Most Popular",
-      "time_ago": "Sun, 29 Nov 2026 20:02:24 EST",
-      "mined_at": "2026-11-30T11:19:31+00:00",
-      "source_published_at": "Sun, 29 Nov 2026 20:02:24 EST",
-      "image_url": "/article_images/science-s6bf8df3e9cc17d15.webp",
+      "id": "2026-12-01-science-3",
+      "source": "ScienceDaily Top Technology",
+      "time_ago": "Mon, 30 Nov 2026 07:45:40 EST",
+      "mined_at": "2026-12-01T11:16:20+00:00",
+      "source_published_at": "Mon, 30 Nov 2026 07:45:40 EST",
+      "image_url": "/article_images/science-sd5e199b05d16d06f.webp",
       "category": "Science",
-      "title": "1,000-Year-Old Melon Seeds Reveal a Greener, Less Sweet Fruit",
-      "summary": "Ancient DNA from Song dynasty melon seeds in southeastern China shows the old fruit was probably light green inside, less sweet than today's melons, and most likely came from South Asian ancestors."
+      "title": "Metal Foam Could Make Cars Much Safer",
+      "summary": "Computer tests show that car parts filled with metal foam could cut crash harm by up to 94 percent."
     }
   ]
 }

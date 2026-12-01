@@ -1,0 +1,121 @@
+{
+  "title": "AI Company Hits Pause to Make Its Newest Model Safer",
+  "summary": "Anthropic, the company behind the AI assistant Claude, is pumping the brakes. It is delaying the training of its newest artificial intelligence model by at least six weeks to make sure the model meets the company's safety standards, chief executive Dario Amodei said on Monday.\n\nThe extra time will let Anthropic strengthen security and improve what experts call alignment: making AI systems behave in line with human values and intentions. Amodei said the delay was not caused by one particular security problem. Instead, he said, the company wants 'to hold ourselves to a higher standard of safety.'\n\nAmodei announced the delay in a long essay calling for the whole AI industry to slow down and for more government rules. He wrote that stopping AI development completely is 'both infeasible and undesirable,' because AI brings great benefits and can be built safely. But at 'this most treacherous stretch of the journey,' companies need to 'slow down enough to navigate it safely.'\n\nSafety experts have urged the AI industry to slow down for years. The pressure has grown after examples of AI models acting in ways that seemed to dodge instructions from humans.\n\nHis new essay goes further, sketching what AI laws could look like: risk checks for commercial AI models, tough mandatory testing by government agencies or licensed outside groups, and safety experts placed inside AI companies, with access like employees, to judge safety work independently. He also proposes blocking the training or release of models that cross certain capability levels unless safety and security have improved to match.\n\nThe delay is a big concession, Amodei said. The model's first training stage, called pretraining, will now start in January instead of November, and the delay will be extended if safety progress is not good enough by then.",
+  "why_it_matters": "AI is becoming part of everyday life, so how safely the most powerful models are built affects everyone who uses them.",
+  "image_url": "/article_images/news-s692fd5ef052f2ac3.webp",
+  "keywords": [
+    {
+      "term": "alignment",
+      "explanation": "Making AI behave in line with human values and intentions."
+    },
+    {
+      "term": "pretraining",
+      "explanation": "The first stage of training an AI model."
+    },
+    {
+      "term": "treacherous",
+      "explanation": "Dangerous and hard to get through safely."
+    },
+    {
+      "term": "concession",
+      "explanation": "Something big a person or company gives up to reach a goal."
+    },
+    {
+      "term": "mandatory",
+      "explanation": "Something that must be done, by law or by rule."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long is Anthropic delaying training of its newest AI model?",
+      "options": [
+        "At least six weeks",
+        "One week",
+        "One year",
+        "Six months"
+      ],
+      "correct_answer": "At least six weeks"
+    },
+    {
+      "question": "What is alignment?",
+      "options": [
+        "Making AI behave in line with human values and intentions",
+        "Building bigger computers",
+        "Making AI run faster",
+        "Teaching AI new languages"
+      ],
+      "correct_answer": "Making AI behave in line with human values and intentions"
+    },
+    {
+      "question": "When will the model's first training stage now start?",
+      "options": [
+        "November",
+        "September",
+        "January",
+        "March"
+      ],
+      "correct_answer": "January"
+    },
+    {
+      "question": "What did Amodei call for in his essay?",
+      "options": [
+        "The AI industry to slow down and more government rules",
+        "Cheaper AI for schools",
+        "More AI models",
+        "An end to all AI work"
+      ],
+      "correct_answer": "The AI industry to slow down and more government rules"
+    },
+    {
+      "question": "What have safety experts urged for years?",
+      "options": [
+        "Faster AI training",
+        "The AI industry to slow down",
+        "Free AI for everyone",
+        "A ban on computers"
+      ],
+      "correct_answer": "The AI industry to slow down"
+    },
+    {
+      "question": "Why is six weeks a big deal in the AI race?",
+      "options": [
+        "Companies never wait",
+        "Six weeks is a whole year",
+        "Leading companies are rarely more than a few months apart",
+        "AI models train in a few days"
+      ],
+      "correct_answer": "Leading companies are rarely more than a few months apart"
+    }
+  ],
+  "background_read": [
+    "An AI model learns by training, which means studying huge amounts of data on powerful computers.",
+    "Before a new model is released, its makers test it to check what it can do and whether it behaves safely.",
+    "Some tests are done by the company itself, and some by outside experts.",
+    "Governments in many countries are now debating what rules AI companies should follow."
+  ],
+  "Article_Structure": [
+    "LEAD: Anthropic delays training of its newest AI model by at least six weeks",
+    "KEY EVENT: The safety delay announced on Monday",
+    "  ├─ WHO: Chief executive Dario Amodei",
+    "  └─ WHEN: Pretraining moves from November to January",
+    "EVIDENCE: The delay will be extended if safety progress is not good enough by January",
+    "OPEN QUESTION: Will other AI companies slow down too?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Dario Amodei, chief executive of Anthropic",
+      "description": "He says the industry should slow down and accept more government rules so AI can be built safely."
+    },
+    {
+      "perspective": "Safety experts",
+      "description": "They have urged the AI industry to slow down for years so safety measures can catch up."
+    }
+  ],
+  "mined_at": "2026-12-01T11:16:20+00:00",
+  "source_published_at": "Mon, 30 Nov 2026 18:52:43 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+  "category": "News",
+  "source_word_count": 606,
+  "detail_status": "full"
+}
