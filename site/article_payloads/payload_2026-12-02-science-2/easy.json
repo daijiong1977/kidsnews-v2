@@ -1,0 +1,122 @@
+{
+  "title": "The Star That Lived After It Exploded",
+  "summary": "Almost 850 years ago, a star blew up in the night sky. People in Japan, China, and Arabia wrote about it in 1181. Now scientists have taken their clearest look yet at what was left: a cloud of gas called Pa 30, with a star at its center that lived through its own explosion.\n\nA team studied the cloud with the Gemini North telescope. Their work appeared in The Astrophysical Journal. The long streaks are chains of gas knots, like pearls on a string. Each knot is more than ten times wider than Neptune's path around the Sun.\n\nPa 30 is about 7,500 light-years from Earth. A citizen scientist first spotted it in 2013. Scientists later linked it to the 1181 blast.\n\nThe blast was a rare Type Iax supernova. Most exploding stars are destroyed, but this kind leaves one behind — a zombie star. One idea is that two white dwarfs crashed together to form Pa 30. White dwarfs are dense leftover stars the size of Earth. Pa 30 is the only one of its kind where telescopes can see the surviving star, and scientists think more may be hiding.",
+  "why_it_matters": "It shows that even the biggest explosions in space can leave surprises behind, and that anyone, even a citizen scientist, can help discover something new about the sky above us.",
+  "image_url": "/article_images/science-s52936ec31e34768c.webp",
+  "keywords": [
+    {
+      "term": "supernova",
+      "explanation": "A supernova is a huge explosion that happens when a star runs out of fuel."
+    },
+    {
+      "term": "zombie star",
+      "explanation": "A zombie star is a star that lived through its own explosion instead of being destroyed."
+    },
+    {
+      "term": "white dwarfs",
+      "explanation": "White dwarfs are dense leftover stars that are about the size of Earth."
+    },
+    {
+      "term": "light-years",
+      "explanation": "A light-year is the distance that light travels in one year."
+    },
+    {
+      "term": "gas knots",
+      "explanation": "Gas knots are lumps of gas lined up in a long chain, like pearls on a string."
+    },
+    {
+      "term": "citizen scientist",
+      "explanation": "A citizen scientist is an everyday person who helps scientists by finding or studying things in nature."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When did people in Japan, China, and Arabia write about the star blowing up?",
+      "options": [
+        "In 2001",
+        "In 1850",
+        "In 1181",
+        "In 2013"
+      ],
+      "correct_answer": "In 1181"
+    },
+    {
+      "question": "What is Pa 30?",
+      "options": [
+        "A cloud of gas with a star at its center",
+        "A comet in our solar system",
+        "A planet near Neptune",
+        "A new telescope on a mountain"
+      ],
+      "correct_answer": "A cloud of gas with a star at its center"
+    },
+    {
+      "question": "How far is Pa 30 from Earth?",
+      "options": [
+        "About 10 light-years",
+        "About 7,500 light-years",
+        "About 850 light-years",
+        "About 1181 light-years"
+      ],
+      "correct_answer": "About 7,500 light-years"
+    },
+    {
+      "question": "What kind of blast was the 1181 explosion?",
+      "options": [
+        "A comet crash",
+        "A meteor shower",
+        "A rare Type Iax supernova",
+        "A solar eclipse"
+      ],
+      "correct_answer": "A rare Type Iax supernova"
+    },
+    {
+      "question": "What are white dwarfs?",
+      "options": [
+        "Huge clouds of gas",
+        "Dense leftover stars the size of Earth",
+        "Planets bigger than Neptune",
+        "Telescopes on a mountain"
+      ],
+      "correct_answer": "Dense leftover stars the size of Earth"
+    },
+    {
+      "question": "Who first spotted Pa 30?",
+      "options": [
+        "A team at the Gemini North telescope",
+        "A citizen scientist",
+        "An astronaut on the Moon",
+        "People in Japan in 1181"
+      ],
+      "correct_answer": "A citizen scientist"
+    }
+  ],
+  "background_read": [
+    "A supernova is a huge explosion that happens when a star runs out of fuel.",
+    "Most exploding stars are destroyed, but a rare kind called a Type Iax supernova leaves a star behind, and scientists call that survivor a zombie star.",
+    "People wrote about this blast in 1181, and scientists later linked it to a gas cloud called Pa 30, which they studied with the Gemini North telescope."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists using the Gemini North telescope, and a citizen scientist who first spotted Pa 30 in 2013.",
+    "WHAT: Scientists took their clearest look yet at Pa 30, a gas cloud left by a star explosion, and found a star that survived at its center.",
+    "WHERE: Pa 30, about 7,500 light-years from Earth.",
+    "WHY: Scientists want to learn how a rare Type Iax supernova can leave a surviving star behind, and whether more zombie stars are hiding."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Scientists' idea about how Pa 30 formed",
+      "description": "Two white dwarfs crashed together to form Pa 30."
+    },
+    {
+      "perspective": "Scientists' view on other zombie stars",
+      "description": "Scientists think more zombie stars like Pa 30 may be hiding."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Tue, 01 Dec 2026 08:26:31 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+  "category": "Science",
+  "source_word_count": 862,
+  "detail_status": "full"
+}

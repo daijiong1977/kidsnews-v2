@@ -1,0 +1,133 @@
+{
+  "title": "FAA Chief Explains What Caused the Nationwide Ground Stop",
+  "summary": "The head of the Federal Aviation Administration told lawmakers Tuesday how a chain of technology problems led to last month's nationwide ground stop.\n\nFAA Administrator Bryan Bedford said the trouble began as early as Oct. 21, when a technician with contractor L3Harris Technologies tried to install new communications equipment in El Dorado, Arkansas. The attempt failed. The contractor returned on Nov. 13 and ran into more problems.\n\nBedford said the technician did not realize the main fiber optic line he was trying to connect to had a fault, and that fault was making the system unstable. The technician pushed the change through, setting off a cascade of signals on a backup copper line that flooded the network and shut it down.\n\nL3Harris said in a statement that its investigation found an incompatibility between two different types of network routers, made worse by a recent copper-to-fiber upgrade of a telecom circuit.\n\nBedford said the agency has learned about a weakness in the system and will fix it. He told lawmakers the systems behind air traffic control have been broken for 25 years, and he described facilities still using floppy disks and paper slips, with workers sometimes 3D-printing replacement parts for old machines.\n\nThe last ground stop of similar scale came in 2023, when an outage in the system that alerts pilots to hazards shut down all U.S. airports. The FAA later found contract workers had deleted critical files.\n\nLawmakers also pressed Bedford about money. The administration is asking Congress for $50 billion to modernize aviation systems, after seeking $30 billion just days before the ground stop. Bedford said the agency urgently needs $10 billion for big items like a new software platform. Transportation Secretary Sean Duffy is set to testify about the ground stop on Wednesday.",
+  "why_it_matters": "When the system that guides planes breaks down, flights across the whole country can stop, so keeping air traffic control working and up to date matters for everyone who flies.",
+  "image_url": "/article_images/news-s3cc61294527cfb6e.webp",
+  "keywords": [
+    {
+      "term": "ground stop",
+      "explanation": "A time when planes are told to stay on the ground and not take off."
+    },
+    {
+      "term": "fiber optic",
+      "explanation": "A thin line that carries signals as light, used to send information very fast."
+    },
+    {
+      "term": "cascade",
+      "explanation": "A chain of events where one small problem sets off more and more problems."
+    },
+    {
+      "term": "incompatibility",
+      "explanation": "When two things are not made to work together."
+    },
+    {
+      "term": "contractor",
+      "explanation": "A company that is hired to do a job for someone else."
+    },
+    {
+      "term": "modernize",
+      "explanation": "To bring old systems up to date with newer technology."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did Bryan Bedford explain to lawmakers on Tuesday?",
+      "options": [
+        "Why ticket prices went up",
+        "Why the FAA needs new offices",
+        "How a chain of technology problems caused the nationwide ground stop",
+        "Why pilots went on strike"
+      ],
+      "correct_answer": "How a chain of technology problems caused the nationwide ground stop"
+    },
+    {
+      "question": "When did the technician first try to install the new communications equipment?",
+      "options": [
+        "Oct. 21",
+        "Nov. 13",
+        "On Wednesday",
+        "In 2023"
+      ],
+      "correct_answer": "Oct. 21"
+    },
+    {
+      "question": "What did the technician not realize about the main fiber optic line?",
+      "options": [
+        "That it was made of copper",
+        "That it had a fault",
+        "That it was brand new",
+        "That it carried signals too slowly"
+      ],
+      "correct_answer": "That it had a fault"
+    },
+    {
+      "question": "What did L3Harris say its investigation found?",
+      "options": [
+        "That workers had deleted critical files",
+        "That two different types of network routers did not work together",
+        "That the FAA had no backup system at all",
+        "That a storm had damaged the equipment"
+      ],
+      "correct_answer": "That two different types of network routers did not work together"
+    },
+    {
+      "question": "When was the last ground stop of a similar size?",
+      "options": [
+        "On Oct. 21",
+        "25 years ago",
+        "In 2023",
+        "Just days before this ground stop"
+      ],
+      "correct_answer": "In 2023"
+    },
+    {
+      "question": "How much money is the administration asking Congress for to modernize aviation systems?",
+      "options": [
+        "$25 billion",
+        "$10 billion",
+        "$50 billion",
+        "$30 billion"
+      ],
+      "correct_answer": "$50 billion"
+    }
+  ],
+  "background_read": [
+    "The FAA is the part of the United States government that keeps flying safe, guiding planes in the sky and on the ground.",
+    "Air traffic control uses a network of computers and communication lines to share information between airports and control centers, so a fault in one line can spread through the whole system.",
+    "Much of that equipment is very old, which is why a small change during an upgrade can cause a big shutdown.",
+    "When the system cannot be trusted, officials order a ground stop, holding planes on the ground until it is safe to fly again."
+  ],
+  "Article_Structure": [
+    "LEAD: FAA Administrator Bryan Bedford told lawmakers Tuesday how a chain of technology problems caused last month's nationwide ground stop.",
+    "KEY EVENT: A failed equipment change in El Dorado, Arkansas shut down the network on Nov. 13.",
+    "  ├─ WHO: A technician with contractor L3Harris Technologies, and FAA Administrator Bryan Bedford.",
+    "  ├─ WHEN: The first attempt was Oct. 21; the shutdown followed the return on Nov. 13.",
+    "  ├─ HOW: A faulty fiber optic line and a forced change flooded the backup copper line with signals.",
+    "  └─ WHY IT SPREAD: Two different router types did not work together, made worse by a recent copper-to-fiber upgrade.",
+    "EVIDENCE: L3Harris blamed router incompatibility; Bedford said the agency found a weakness and will fix it.",
+    "BACKGROUND: Air traffic control systems have been broken for 25 years, still using floppy disks and paper slips.",
+    "PAST CASE: A similar ground stop in 2023 followed an outage in the system that alerts pilots to hazards.",
+    "OPEN QUESTION: Lawmakers pressed Bedford about money, the administration seeks $50 billion, and Transportation Secretary Sean Duffy testifies Wednesday."
+  ],
+  "perspectives": [
+    {
+      "perspective": "FAA Administrator Bryan Bedford",
+      "description": "Said the agency has learned about a weakness in the system and will fix it, and that it urgently needs $10 billion for big items like a new software platform."
+    },
+    {
+      "perspective": "L3Harris Technologies",
+      "description": "Said its investigation found an incompatibility between two different types of network routers, made worse by a recent copper-to-fiber upgrade of a telecom circuit."
+    },
+    {
+      "perspective": "Lawmakers",
+      "description": "Pressed Bedford about money, questioning the administration's request for $50 billion to modernize aviation systems."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Tue, 01 Dec 2026 19:05:37 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+  "category": "News",
+  "source_word_count": 957,
+  "detail_status": "full"
+}

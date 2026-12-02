@@ -1,0 +1,122 @@
+{
+  "title": "Why Planes Across the Country Were Stopped",
+  "summary": "The head of the Federal Aviation Administration told lawmakers on Tuesday what caused last month's nationwide ground stop.\n\nFAA Administrator Bryan Bedford said it began on Oct. 21, when a worker from L3Harris Technologies tried to install equipment in El Dorado, Arkansas. It failed. The company tried again on Nov. 13.\n\nBedford said the worker did not know the main fiber optic line had a fault, but pushed the change through anyway. Signals flooded a backup copper line and shut the network down.\n\nL3Harris said two kinds of network routers did not work well together, and a recent copper-to-fiber change made it worse.\n\nBedford said the systems have been broken for 25 years. Some offices still use floppy disks and paper slips.\n\nThe last stop this big was in 2023, when a pilot warning system broke down after workers deleted important files.\n\nThe government is asking Congress for $50 billion to fix the systems, after asking for $30 billion days before. Bedford said $10 billion is needed now for new software. Transportation Secretary Sean Duffy will speak about it Wednesday.",
+  "why_it_matters": "If you ever fly to visit family or go on vacation, a ground stop like this can delay your trip and keep your plane waiting on the ground.",
+  "image_url": "/article_images/news-s3cc61294527cfb6e.webp",
+  "keywords": [
+    {
+      "term": "Federal Aviation Administration",
+      "explanation": "The U.S. government group that keeps flying safe."
+    },
+    {
+      "term": "lawmakers",
+      "explanation": "People who make laws for the country."
+    },
+    {
+      "term": "fiber optic line",
+      "explanation": "A thin cable that carries signals as light."
+    },
+    {
+      "term": "routers",
+      "explanation": "Devices that send signals to the right place in a network."
+    },
+    {
+      "term": "ground stop",
+      "explanation": "An order that keeps planes on the ground instead of letting them take off."
+    },
+    {
+      "term": "floppy disks",
+      "explanation": "Old flat disks people once used to store computer files."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did the worker try to install equipment?",
+      "options": [
+        "New York City",
+        "Chicago, Illinois",
+        "El Dorado, Arkansas",
+        "Washington, D.C."
+      ],
+      "correct_answer": "El Dorado, Arkansas"
+    },
+    {
+      "question": "What did the worker not know about the main fiber optic line?",
+      "options": [
+        "That it had a fault",
+        "That it was new",
+        "That it was made of copper",
+        "That it was in Arkansas"
+      ],
+      "correct_answer": "That it had a fault"
+    },
+    {
+      "question": "What did L3Harris say made the problem worse?",
+      "options": [
+        "Two kinds of network routers did not work well together",
+        "Some offices still use paper slips",
+        "The planes were too old",
+        "Workers deleted important files"
+      ],
+      "correct_answer": "Two kinds of network routers did not work well together"
+    },
+    {
+      "question": "How long did Bedford say the systems have been broken?",
+      "options": [
+        "25 years",
+        "50 years",
+        "5 years",
+        "10 years"
+      ],
+      "correct_answer": "25 years"
+    },
+    {
+      "question": "How much money is the government asking Congress for to fix the systems?",
+      "options": [
+        "$30 billion",
+        "$13 billion",
+        "$50 billion",
+        "$10 billion"
+      ],
+      "correct_answer": "$50 billion"
+    },
+    {
+      "question": "What happened in 2023?",
+      "options": [
+        "Sean Duffy spoke about the systems",
+        "The government asked for $50 billion",
+        "A pilot warning system broke down after workers deleted important files",
+        "A worker installed equipment in El Dorado"
+      ],
+      "correct_answer": "A pilot warning system broke down after workers deleted important files"
+    }
+  ],
+  "background_read": [
+    "The Federal Aviation Administration is the government group that keeps air travel safe by guiding planes and watching the skies.",
+    "Air traffic controllers use computer networks to share important messages with pilots and airports, so when the network stops working, planes may have to stay on the ground.",
+    "A broken main line sent too many signals into a backup line and shut the whole network down, which stopped flights across the country."
+  ],
+  "Article_Structure": [
+    "WHO: FAA Administrator Bryan Bedford, a worker from L3Harris Technologies, and Transportation Secretary Sean Duffy",
+    "WHAT: A nationwide ground stop happened after a failed equipment change shut down the air traffic network",
+    "WHERE: El Dorado, Arkansas, where the equipment was installed, and across the country, where planes were stopped",
+    "WHY: The worker did not know the main fiber optic line had a fault, so signals flooded a backup copper line, and two kinds of routers did not work well together"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Bryan Bedford",
+      "description": "He said the systems have been broken for 25 years and $10 billion is needed now for new software."
+    },
+    {
+      "perspective": "L3Harris",
+      "description": "It said two kinds of network routers did not work well together, and a recent copper-to-fiber change made it worse."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Tue, 01 Dec 2026 19:05:37 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+  "category": "News",
+  "source_word_count": 957,
+  "detail_status": "full"
+}

@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-01-science-1",
-      "source": "ScienceDaily Top Technology",
-      "time_ago": "Mon, 30 Nov 2026 19:06:49 EST",
-      "mined_at": "2026-12-01T11:16:20+00:00",
-      "source_published_at": "Mon, 30 Nov 2026 19:06:49 EST",
-      "image_url": "/article_images/science-s7f09e010a8c92705.webp",
+      "id": "2026-12-02-science-1",
+      "source": "ScienceDaily All",
+      "time_ago": "Tue, 01 Dec 2026 22:25:23 EST",
+      "mined_at": "2026-12-02T11:13:57+00:00",
+      "source_published_at": "Tue, 01 Dec 2026 22:25:23 EST",
+      "image_url": "/article_images/science-s22c917616dcae263.webp",
       "category": "Science",
-      "title": "Scientists Build a Computer from Living Brain Cells",
-      "summary": "Princeton scientists built a computer from living brain cells that can spot patterns and uses far less power than today's AI."
+      "title": "Potatoes Might Grow in Moon Soil",
+      "summary": "Oregon State scientists grew potatoes in fake Moon soil mixed with compost, and the potatoes grew well and were safe to eat."
     },
     {
-      "id": "2026-12-01-science-2",
-      "source": "Popular Science",
-      "time_ago": "Mon, 30 Nov 2026 16:00:00 -0500",
-      "mined_at": "2026-12-01T11:16:20+00:00",
-      "source_published_at": "Mon, 30 Nov 2026 16:00:00 -0500",
-      "image_url": "/article_images/science-s5c8f626baea2d65d.webp",
+      "id": "2026-12-02-science-2",
+      "source": "ScienceDaily All",
+      "time_ago": "Tue, 01 Dec 2026 08:26:31 EST",
+      "mined_at": "2026-12-02T11:13:57+00:00",
+      "source_published_at": "Tue, 01 Dec 2026 08:26:31 EST",
+      "image_url": "/article_images/science-s52936ec31e34768c.webp",
       "category": "Science",
-      "title": "A 4.1-Billion-Year-Old Rock from Mars",
-      "summary": "A 4.1-billion-year-old rock found in the Sahara may be the oldest piece of Mars ever found on Earth."
+      "title": "The Star That Lived After It Exploded",
+      "summary": "Astronomers studying Pa 30, the remains of a star that exploded in 1181, found giant gas knots like pearls on a string around a star that survived the blast."
     },
     {
-      "id": "2026-12-01-science-3",
-      "source": "ScienceDaily Top Technology",
-      "time_ago": "Mon, 30 Nov 2026 07:45:40 EST",
-      "mined_at": "2026-12-01T11:16:20+00:00",
-      "source_published_at": "Mon, 30 Nov 2026 07:45:40 EST",
-      "image_url": "/article_images/science-sd5e199b05d16d06f.webp",
+      "id": "2026-12-02-science-3",
+      "source": "Live Science",
+      "time_ago": "Wed, 02 Dec 2026 10:24:23 +0000",
+      "mined_at": "2026-12-02T11:13:57+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 10:24:23 +0000",
+      "image_url": "/article_images/science-se1974b1f656416e2.webp",
       "category": "Science",
-      "title": "Metal Foam Could Make Cars Much Safer",
-      "summary": "Computer tests show that car parts filled with metal foam could cut crash harm by up to 94 percent."
+      "title": "Only an Asteroid Changed Life on Earth Faster Than People",
+      "summary": "A new study finds that only the asteroid that killed the dinosaurs changed Earth's living world faster than people have in the past 175 years."
     }
   ]
 }

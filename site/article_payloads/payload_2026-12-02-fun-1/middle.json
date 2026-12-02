@@ -1,0 +1,128 @@
+{
+  "title": "No, GTA 6 Was Not Downgraded — It Was Just Cloudy",
+  "summary": "Some players claimed that recent patches had made Grand Theft Auto VI look worse. But a detailed technical check found no downgrade at all. The real culprit? The clouds.\n\nAfter the game launched, players compared screenshots and argued that textures, shadows, hair, traffic, crowd density and image quality had all got worse. The technology experts at Digital Foundry decided to investigate. They compared their extensive launch footage on PS5 Pro, PS5 and Xbox Series X with the patched versions, 1.002.001 and 1.002.002, and found them to be absolutely identical.\n\nDigital Foundry said its tests showed no differences that could be put down to the patch. Shadows, image quality, textures, crowd density and performance were all the same. The one real difference was the weather.\n\nThe launch version of the game had a problem: the weather did not change for long stretches. The first patch fixed that, so the weather now changes properly. The patch notes put it plainly: the update fixed an issue that resulted in the weather not changing for extended periods. That means the game can look cloudier than before. When clouds roll in, shadows soften, colours look more muted and the lighting changes. When the sun comes back out, the game looks the same as it did at launch.\n\nDigital Foundry proved the point with missions where the weather and time of day are fixed in advance. In those direct comparisons, the two versions were identical. So the game has not been secretly made worse. It has just learned how to be cloudy.",
+  "why_it_matters": "It shows why claims online need careful checking: two pictures can look different just because the weather changed, not because the game did. Learning to test a claim before believing it helps us judge news about games, technology and much more.",
+  "image_url": "/article_images/fun-s188b1e0637a4e6a8.webp",
+  "keywords": [
+    {
+      "term": "downgrade",
+      "explanation": "A downgrade is when an update makes something look or work worse than before."
+    },
+    {
+      "term": "textures",
+      "explanation": "Textures are the fine surface details in a game, such as skin, clothes, stone or wood."
+    },
+    {
+      "term": "crowd density",
+      "explanation": "Crowd density means how many people are packed into a place in the game."
+    },
+    {
+      "term": "identical",
+      "explanation": "Identical means exactly the same, with no differences at all."
+    },
+    {
+      "term": "muted",
+      "explanation": "Muted colours are softer, duller and less bright than usual."
+    },
+    {
+      "term": "performance",
+      "explanation": "Performance is how smoothly and quickly a game runs on a console."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did some players claim about the recent patches?",
+      "options": [
+        "They had made the game look worse.",
+        "They had removed the weather from the game.",
+        "They had made the game run much faster.",
+        "They had added new missions to the game."
+      ],
+      "correct_answer": "They had made the game look worse."
+    },
+    {
+      "question": "What did Digital Foundry compare to test the claim?",
+      "options": [
+        "The patch notes with player reviews",
+        "Launch footage on PS5 Pro, PS5 and Xbox Series X with the patched versions 1.002.001 and 1.002.002",
+        "Two consoles only, without the game",
+        "The game with a completely different game"
+      ],
+      "correct_answer": "Launch footage on PS5 Pro, PS5 and Xbox Series X with the patched versions 1.002.001 and 1.002.002"
+    },
+    {
+      "question": "What was the one real difference Digital Foundry found?",
+      "options": [
+        "The crowd density",
+        "The weather",
+        "The hair",
+        "The traffic"
+      ],
+      "correct_answer": "The weather"
+    },
+    {
+      "question": "What problem did the launch version of the game have with the weather?",
+      "options": [
+        "It rained all the time.",
+        "It was always sunny.",
+        "It changed too quickly.",
+        "It did not change for long stretches."
+      ],
+      "correct_answer": "It did not change for long stretches."
+    },
+    {
+      "question": "What did the first patch do?",
+      "options": [
+        "It made the game brighter.",
+        "It removed the clouds.",
+        "It fixed the weather so it now changes properly.",
+        "It made the shadows softer."
+      ],
+      "correct_answer": "It fixed the weather so it now changes properly."
+    },
+    {
+      "question": "How did Digital Foundry prove the point?",
+      "options": [
+        "They read the patch notes only.",
+        "They used missions where the weather and time of day are fixed in advance.",
+        "They asked players what they thought.",
+        "They looked at one screenshot."
+      ],
+      "correct_answer": "They used missions where the weather and time of day are fixed in advance."
+    }
+  ],
+  "background_read": [
+    "Grand Theft Auto VI is a big open-world video game where players explore a huge city and drive, walk and take part in missions.",
+    "After a game comes out, its makers often release patches, which are small updates that fix problems or change how the game works.",
+    "Digital Foundry is a group of technology experts who test games closely, comparing pictures and video to see what has really changed.",
+    "Players often compare screenshots after a patch to judge whether a game looks better or worse, but weather and lighting in a game can change how the same scene looks."
+  ],
+  "Article_Structure": [
+    "LEAD: Some players said patches had made Grand Theft Auto VI look worse, but a technical check found no downgrade — the clouds were the real cause.",
+    "KEY EVENT: Digital Foundry investigated the players' claims",
+    "  ├─ WHO: Digital Foundry, the technology experts",
+    "  ├─ WHAT: Compared launch footage on PS5 Pro, PS5 and Xbox Series X with patched versions 1.002.001 and 1.002.002",
+    "  └─ RESULT: The two versions were absolutely identical",
+    "EVIDENCE: Shadows, image quality, textures, crowd density and performance were all the same; only the weather had changed",
+    "  ├─ CAUSE: The launch version's weather did not change for long stretches, and the first patch fixed that",
+    "  └─ PROOF: Missions with fixed weather and time of day looked identical in both versions",
+    "CONCLUSION: The game was not secretly made worse; it has just learned how to be cloudy."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Some players",
+      "description": "They argued from screenshots that the patches had made textures, shadows, hair, traffic, crowd density and image quality worse."
+    },
+    {
+      "perspective": "Digital Foundry",
+      "description": "Its tests found the patched versions identical to the launch version, with the weather as the only real change."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 11:00:56 +0000",
+  "source_name": "Kotaku",
+  "source_url": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
+  "category": "Fun",
+  "source_word_count": 606,
+  "detail_status": "full"
+}

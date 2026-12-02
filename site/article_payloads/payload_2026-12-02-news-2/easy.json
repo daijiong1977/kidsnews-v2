@@ -1,0 +1,126 @@
+{
+  "title": "The U.S. May Lose People for the First Time Ever",
+  "summary": "For the first time since the United States began counting its people in 1790, the population may shrink in one year. A new Brookings study says it looks likely to fall in 2026.\n\nThe study says the main reason is the Trump administration's immigration policies. At worst, the country could lose 390,000 people in 2026, and 700,000 a year in 2027 and 2028.\n\nThere could be 890,000 fewer immigrants here by the end of 2026, because of deportations, refugees losing legal status, and fewer people moving here.\n\nBirthrates are another reason: U.S. birthrates have fallen to record lows, and study author Tara Watson said the declines will go on.\n\nWatson said fewer people could slow the economy. “That means fewer consumers, fewer people inventing new things,” she said. The White House disagrees: spokeswoman Lauren Bis said the crackdown is working, and deportations are lowering rent and raising wages.\n\nMany economists disagree: a 2024 Congressional Budget Office report found high immigration helped the economy and lowered the federal deficit. Watson said the effects are already showing up in schools, where some districts may close schools.",
+  "why_it_matters": "If fewer people live in the country, some schools may close, so your own school or class could change.",
+  "image_url": "/article_images/news-s93f52db1bd20cf82.webp",
+  "keywords": [
+    {
+      "term": "population",
+      "explanation": "The population is the number of people who live in a place."
+    },
+    {
+      "term": "immigration",
+      "explanation": "Immigration means people moving into a country to live there."
+    },
+    {
+      "term": "deportations",
+      "explanation": "A deportation is when a country makes people leave and go back to another country."
+    },
+    {
+      "term": "birthrates",
+      "explanation": "A birthrate is how many babies are born in a place over a period of time."
+    },
+    {
+      "term": "consumers",
+      "explanation": "Consumers are people who buy things."
+    },
+    {
+      "term": "deficit",
+      "explanation": "A deficit is when a government spends more money than it takes in."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What does the new study say may happen for the first time since the United States began counting its people?",
+      "options": [
+        "The country may stop counting its people",
+        "The population may shrink in one year",
+        "The population may double in one year",
+        "The country may count its people twice a year"
+      ],
+      "correct_answer": "The population may shrink in one year"
+    },
+    {
+      "question": "What does the study say is the main reason for the possible population drop?",
+      "options": [
+        "More people are moving to other countries to study",
+        "Schools are closing",
+        "The Trump administration's immigration policies",
+        "Fewer people are taking vacations"
+      ],
+      "correct_answer": "The Trump administration's immigration policies"
+    },
+    {
+      "question": "At worst, how many people could the country lose in 2026?",
+      "options": [
+        "9,000",
+        "390,000",
+        "3,900,000",
+        "39,000"
+      ],
+      "correct_answer": "390,000"
+    },
+    {
+      "question": "Why could there be 890,000 fewer immigrants by the end of 2026?",
+      "options": [
+        "Because of deportations, refugees losing legal status, and fewer people moving here",
+        "Because fewer people are being born",
+        "Because schools are closing",
+        "Because many immigrants are on vacation"
+      ],
+      "correct_answer": "Because of deportations, refugees losing legal status, and fewer people moving here"
+    },
+    {
+      "question": "What did study author Tara Watson say about birthrates?",
+      "options": [
+        "They have stopped changing",
+        "They have fallen to record lows and the declines will go on",
+        "They have risen to record highs",
+        "They will stay the same"
+      ],
+      "correct_answer": "They have fallen to record lows and the declines will go on"
+    },
+    {
+      "question": "What did the White House say about the crackdown?",
+      "options": [
+        "It is making rent higher",
+        "It is lowering rent and raising wages",
+        "It is stopping all immigration",
+        "It is closing schools"
+      ],
+      "correct_answer": "It is lowering rent and raising wages"
+    }
+  ],
+  "background_read": [
+    "A country's population is the number of people who live there, and it usually grows when more babies are born and new people move in.",
+    "Immigration means people moving from one country to live in another, and the rules a government sets can change how many people move in.",
+    "When fewer people move in and fewer babies are born, a country's population can stop growing or even shrink, which can change schools, shops, and jobs."
+  ],
+  "Article_Structure": [
+    "WHO: A Brookings study by Tara Watson, the White House, and many economists",
+    "WHAT: The U.S. population may shrink for the first time ever",
+    "WHERE: In the United States",
+    "WHY: Immigration policies are bringing in fewer people, and birthrates have fallen to record lows"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Tara Watson, the study author",
+      "description": "She says fewer people could slow the economy, with fewer consumers and fewer people inventing new things."
+    },
+    {
+      "perspective": "The White House",
+      "description": "It says the crackdown is working, and deportations are lowering rent and raising wages."
+    },
+    {
+      "perspective": "Many economists",
+      "description": "They say high immigration helped the economy and lowered the federal deficit."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 05:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+  "category": "News",
+  "source_word_count": 640,
+  "detail_status": "full"
+}

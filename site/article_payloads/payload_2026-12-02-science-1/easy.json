@@ -1,0 +1,114 @@
+{
+  "title": "Potatoes Might Grow in Moon Soil",
+  "summary": "Imagine eating a potato that grew in Moon dust. Scientists at Oregon State University say it might be possible. They grew potatoes in fake Moon soil mixed with vermicompost, a rich material made when earthworms break down food and plant waste. With it, the plants grew well and the potatoes were safe to eat.\n\nThe Moon is covered in dust and rock called lunar regolith. It has almost nothing to feed plants, so potatoes grown in it alone did badly. A little vermicompost helped, but the plants still grew less well than in Earth soil.\n\nThe compost may also protect the plants. Moon soil has heavy metals that can hurt roots, and the scientists think compost makes them less harmful. The potatoes kept their nutrients, with no big rise in glycoalkaloids, the natural toxins in potatoes.\n\nPotatoes suit space farming because they give more food energy from a small patch of ground than many other crops. The team is now testing 10 kinds of potato to find the best ones for Moon farming, work that could help NASA's Artemis program.",
+  "why_it_matters": "Learning to grow food on the Moon could one day let people living there eat fresh potatoes they grew themselves.",
+  "image_url": "/article_images/science-s22c917616dcae263.webp",
+  "keywords": [
+    {
+      "term": "vermicompost",
+      "explanation": "A rich material made when earthworms break down food and plant waste."
+    },
+    {
+      "term": "lunar regolith",
+      "explanation": "The dust and rock that cover the Moon."
+    },
+    {
+      "term": "glycoalkaloids",
+      "explanation": "The natural toxins in potatoes."
+    },
+    {
+      "term": "heavy metals",
+      "explanation": "Harmful metals in Moon soil that can hurt plant roots."
+    },
+    {
+      "term": "Artemis program",
+      "explanation": "NASA's program that this Moon potato work could help."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the scientists mix into fake Moon soil to help the potatoes grow?",
+      "options": [
+        "Sugar water",
+        "Moon rocks",
+        "Vermicompost",
+        "Sand"
+      ],
+      "correct_answer": "Vermicompost"
+    },
+    {
+      "question": "What is vermicompost made by?",
+      "options": [
+        "By earthworms breaking down food and plant waste",
+        "By heating rocks in the Sun",
+        "By mixing in Earth soil",
+        "By freezing Moon dust"
+      ],
+      "correct_answer": "By earthworms breaking down food and plant waste"
+    },
+    {
+      "question": "What is the dust and rock that covers the Moon called?",
+      "options": [
+        "Lunar regolith",
+        "Heavy metals",
+        "Glycoalkaloids",
+        "Earth soil"
+      ],
+      "correct_answer": "Lunar regolith"
+    },
+    {
+      "question": "How did potatoes grow in Moon soil alone, without any compost?",
+      "options": [
+        "They did badly",
+        "They grew better than in Earth soil",
+        "They grew well",
+        "They turned into a different plant"
+      ],
+      "correct_answer": "They did badly"
+    },
+    {
+      "question": "Why do potatoes suit space farming?",
+      "options": [
+        "They give more food energy from a small patch of ground than many other crops",
+        "They need no water at all",
+        "They grow fastest in the dark",
+        "They never need soil"
+      ],
+      "correct_answer": "They give more food energy from a small patch of ground than many other crops"
+    },
+    {
+      "question": "What did the scientists find about glycoalkaloids, the natural toxins in potatoes?",
+      "options": [
+        "They made the potatoes unsafe to eat",
+        "They disappeared completely",
+        "There was no big rise in them",
+        "They doubled in amount"
+      ],
+      "correct_answer": "There was no big rise in them"
+    }
+  ],
+  "background_read": [
+    "The Moon has no farms, so people who live there one day would need a way to grow their own food.",
+    "Moon dust, called lunar regolith, has almost nothing to feed plants, so scientists are testing ways to make it work for growing crops.",
+    "Potatoes are a good choice to test because they give a lot of food energy from a small patch of ground."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at Oregon State University.",
+    "WHAT: They grew potatoes in fake Moon soil mixed with vermicompost and found the plants grew well and the potatoes were safe to eat.",
+    "WHERE: In fake Moon soil, made to act like the dust and rock that covers the Moon.",
+    "WHY: To find the best potatoes for Moon farming, work that could help NASA's Artemis program."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Scientists at Oregon State University",
+      "description": "They say potatoes might grow in Moon soil when it is mixed with vermicompost, and they think the compost makes harmful heavy metals less harmful to roots."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Tue, 01 Dec 2026 22:25:23 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "category": "Science",
+  "source_word_count": 638,
+  "detail_status": "full"
+}

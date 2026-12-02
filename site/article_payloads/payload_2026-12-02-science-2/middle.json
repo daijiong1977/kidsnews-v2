@@ -1,0 +1,123 @@
+{
+  "title": "A Star That Survived Its Own Explosion",
+  "summary": "Nearly 850 years ago, a star exploded in the night sky. People in Japan, China and Arabia recorded the bright event in 1181. Now astronomers have taken the sharpest look yet at what is left behind, a cloud of gas called Pa 30, and they found something strange at its center: a star that survived its own explosion.\n\nUsing the Gemini North telescope, an international team studied the cloud and published their findings in The Astrophysical Journal. The long streaks of material turned out to be chains of gas knots, like pearls on a string. Each knot is more than ten times wider than the orbit of Neptune, the outermost planet in our solar system, and the knots are strikingly similar in size.\n\nPa 30 sits about 7,500 light-years from Earth. The center of the Milky Way is about 26,000 light-years away. A citizen scientist first spotted the nebula in 2013, and astronomers later linked it to the explosion recorded in 1181. It is one of only five supernovae recorded before the telescope was invented whose remains had long been hard to identify.\n\nThe explosion was a rare kind called a Type Iax supernova. Unlike most supernovae, which destroy the star completely, this type can leave a surviving stellar remnant behind, nicknamed a zombie star. One idea is that Pa 30 formed when two white dwarfs collided. White dwarfs are extremely dense leftover stars about the size of Earth. Pa 30 is the only known remnant of its kind in the Milky Way where telescopes can directly see the surviving star at its center.\n\nThe researchers think other zombie stars may be hiding in the Milky Way. As more powerful telescopes scan the sky, astronomers may spot more of these rare explosions.",
+  "why_it_matters": "This discovery shows that not every exploding star is fully destroyed, which changes how scientists understand the life and death of stars. Finding more zombie stars could help astronomers learn how these rare explosions work.",
+  "image_url": "/article_images/science-s52936ec31e34768c.webp",
+  "keywords": [
+    {
+      "term": "supernova",
+      "explanation": "A huge explosion that happens when a star dies."
+    },
+    {
+      "term": "nebula",
+      "explanation": "A big cloud of gas and dust in space."
+    },
+    {
+      "term": "remnant",
+      "explanation": "Something that is left behind after most of it is gone."
+    },
+    {
+      "term": "white dwarfs",
+      "explanation": "Very dense leftover stars about the size of Earth."
+    },
+    {
+      "term": "light-years",
+      "explanation": "The distance light travels in one year, used to measure how far away things in space are."
+    },
+    {
+      "term": "citizen scientist",
+      "explanation": "An ordinary person who helps real scientists by finding or studying things."
+    }
+  ],
+  "questions": [
+    {
+      "question": "In what year did people in Japan, China and Arabia record the bright explosion?",
+      "options": [
+        "1930",
+        "850",
+        "2013",
+        "1181"
+      ],
+      "correct_answer": "1181"
+    },
+    {
+      "question": "What did astronomers find at the center of Pa 30?",
+      "options": [
+        "A new planet",
+        "Nothing at all",
+        "A star that survived its own explosion",
+        "A black hole"
+      ],
+      "correct_answer": "A star that survived its own explosion"
+    },
+    {
+      "question": "About how far is Pa 30 from Earth?",
+      "options": [
+        "About 7,500 light-years",
+        "About 850 light-years",
+        "About 26,000 light-years",
+        "About 1,181 light-years"
+      ],
+      "correct_answer": "About 7,500 light-years"
+    },
+    {
+      "question": "What did the long streaks in Pa 30 turn out to be?",
+      "options": [
+        "Trails of dust from comets",
+        "Beams of light from the star",
+        "Chains of gas knots",
+        "Rings of ice"
+      ],
+      "correct_answer": "Chains of gas knots"
+    },
+    {
+      "question": "What kind of supernova was the explosion?",
+      "options": [
+        "Type Iax",
+        "Type Ia",
+        "Type II",
+        "Type Ib"
+      ],
+      "correct_answer": "Type Iax"
+    },
+    {
+      "question": "What is one idea about how Pa 30 formed?",
+      "options": [
+        "A black hole pulled the star apart",
+        "A planet crashed into the star",
+        "Two white dwarfs collided",
+        "The star slowly ran out of fuel"
+      ],
+      "correct_answer": "Two white dwarfs collided"
+    }
+  ],
+  "background_read": [
+    "A supernova is a huge explosion that marks the death of a star, throwing gas and dust out into space.",
+    "Astronomers study the glowing cloud left behind, called a nebula, to learn how the star died and what is left at its center.",
+    "A white dwarf is a small, extremely dense leftover star about the size of Earth, and one idea is that Pa 30 formed when two white dwarfs collided.",
+    "Pa 30 is the cloud left by such a blast, and the star still shining at its center is what scientists call a zombie star."
+  ],
+  "Article_Structure": [
+    "LEAD: Astronomers studying Pa 30 found a star that survived its own explosion at the center of the gas cloud.",
+    "KEY EVENT: A star exploded in 1181 and was recorded in Japan, China and Arabia.",
+    "  ├─ WHO: An international team using the Gemini North telescope",
+    "  ├─ WHEN: Nearly 850 years ago, in 1181",
+    "  └─ WHERE: Pa 30, about 7,500 light-years from Earth",
+    "EVIDENCE: The streaks are chains of gas knots like pearls on a string, each more than ten times wider than Neptune's orbit.",
+    "KEY IDEA: The blast was a rare Type Iax supernova, which can leave a surviving zombie star behind.",
+    "OPEN QUESTION: Other zombie stars may be hiding in the Milky Way, and more powerful telescopes may spot them."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The researchers",
+      "description": "They think other zombie stars may be hiding in the Milky Way and that more powerful telescopes may spot more of these rare explosions."
+    }
+  ],
+  "mined_at": "2026-12-02T11:13:57+00:00",
+  "source_published_at": "Tue, 01 Dec 2026 08:26:31 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+  "category": "Science",
+  "source_word_count": 862,
+  "detail_status": "full"
+}
