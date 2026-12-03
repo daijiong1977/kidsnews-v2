@@ -1,0 +1,121 @@
+{
+  "title": "A Powerful Storm Floods Southern California and Sparks Dramatic Rescues",
+  "summary": "Authorities in Southern California are assessing the damage from a powerful storm that left widespread destruction behind it. Heavy rain triggered dangerous flooding and mudslides, and rescue crews sprang into action across the region. At least 200 people have been rescued, and crews are still searching for a man missing in Ventura County who is presumed dead. First responders fought torrential rain and high winds while making simultaneous rescues on Tuesday. In Santa Clarita, a man and his dog were taken to safety after becoming stranded in powerful floodwaters. In Orange County, a man trapped in the rushing waters of the Santa Ana River was hoisted up by rope. Parts of Ventura County received more than 10 inches of rain, more than half the rain the region gets in a typical year. A flow of mud and debris there is suspected in the disappearance of a 72-year-old man. In Malibu, major roads were brought to a halt as flooding from Malibu Creek and mudslides left drivers stranded. Bystander Ian Winokur helped the driver of a white SUV reach safety. She was in complete shock, Winokur said. She had no idea what to do. And her car had literally started to float by the time I got there. The storm is passing, but some danger remains. Areas scarred by wildfires in recent years are at greater risk of mudslides. And while cleanup is under way in Southern California, this year's so-called Super El Nino promises further wet weather in the months ahead.",
+  "why_it_matters": "Storms can hit anyone's town, so it helps to know how rescues work and why people in low or fire-damaged areas need extra care.",
+  "image_url": "/article_images/news-sd91735c3e7ba0b94.webp",
+  "keywords": [
+    {
+      "term": "mudslides",
+      "explanation": "A rush of wet mud and rocks sliding quickly down a hill."
+    },
+    {
+      "term": "torrential",
+      "explanation": "Very, very heavy, used for rain that pours down hard."
+    },
+    {
+      "term": "debris",
+      "explanation": "Broken pieces of things left behind after damage."
+    },
+    {
+      "term": "stranded",
+      "explanation": "Stuck somewhere and unable to leave or get help."
+    },
+    {
+      "term": "simultaneous",
+      "explanation": "Happening at the same time."
+    },
+    {
+      "term": "bystander",
+      "explanation": "A person who happens to be nearby when something happens."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many people had been rescued from the storm?",
+      "options": [
+        "At least 20",
+        "At least 200",
+        "At least 2,000",
+        "At least 12"
+      ],
+      "correct_answer": "At least 200"
+    },
+    {
+      "question": "What happened to a man and his dog in Santa Clarita?",
+      "options": [
+        "They were stuck on a roof for a week",
+        "They were rescued from floodwaters",
+        "They were lost in the desert",
+        "They were caught in a wildfire"
+      ],
+      "correct_answer": "They were rescued from floodwaters"
+    },
+    {
+      "question": "How much rain did parts of Ventura County get?",
+      "options": [
+        "Exactly 5 inches",
+        "Less than 1 inch",
+        "About 2 inches",
+        "More than 10 inches"
+      ],
+      "correct_answer": "More than 10 inches"
+    },
+    {
+      "question": "Who helped the driver of a white SUV in Malibu?",
+      "options": [
+        "A fire truck",
+        "Bystander Ian Winokur",
+        "A police helicopter",
+        "The driver herself"
+      ],
+      "correct_answer": "Bystander Ian Winokur"
+    },
+    {
+      "question": "What is suspected in the disappearance of a 72-year-old man in Ventura County?",
+      "options": [
+        "A car crash",
+        "A fallen tree",
+        "A flow of mud and debris",
+        "A wildfire"
+      ],
+      "correct_answer": "A flow of mud and debris"
+    },
+    {
+      "question": "Why are areas hurt by wildfires at greater risk now?",
+      "options": [
+        "They are at risk of drought only",
+        "They are at risk of earthquakes",
+        "They are at greater risk of mudslides",
+        "They are at risk of snowstorms"
+      ],
+      "correct_answer": "They are at greater risk of mudslides"
+    }
+  ],
+  "background_read": [
+    "Heavy rain can turn into a flood when the ground cannot soak up all the water. The water then runs across streets and into homes and cars.",
+    "A mudslide happens when rain soaks a hillside until the soil turns soft and heavy, then slides downhill. It can block roads and damage houses.",
+    "First responders are trained workers, such as firefighters and rescue teams, who rush to help people when danger strikes."
+  ],
+  "Article_Structure": [
+    "LEAD: A powerful storm flooded Southern California, and at least 200 people were rescued.",
+    "KEY EVENT: Heavy rain caused flooding and mudslides across the region on Tuesday.",
+    "  ├─ WHO: First responders and residents such as Ian Winokur.",
+    "  ├─ WHEN: The rescues happened on Tuesday, and the storm was passing as cleanup began.",
+    "  └─ WHERE: Santa Clarita, Orange County, Ventura County and Malibu in Southern California.",
+    "EVIDENCE: Ventura County got more than 10 inches of rain, and a car in Malibu started to float.",
+    "OPEN QUESTION: Will the Super El Nino bring more wet weather in the months ahead?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Ian Winokur, a bystander in Malibu",
+      "description": "He helped a driver reach safety, saying she was in complete shock and her car had started to float."
+    }
+  ],
+  "mined_at": "2026-12-03T11:18:34+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 18:50:54 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
+  "category": "News",
+  "source_word_count": 497,
+  "detail_status": "full"
+}

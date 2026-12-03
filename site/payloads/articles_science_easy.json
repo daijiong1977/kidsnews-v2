@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-02-science-1",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 01 Dec 2026 22:25:23 EST",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 22:25:23 EST",
-      "image_url": "/article_images/science-s22c917616dcae263.webp",
+      "id": "2026-12-03-science-1",
+      "source": "Space.com",
+      "time_ago": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "image_url": "/article_images/science-sc316a1b8b4093dc0.webp",
       "category": "Science",
-      "title": "Potatoes Might Grow in Moon Soil",
-      "summary": "Oregon State scientists grew potatoes in fake Moon soil mixed with compost, and the potatoes grew well and were safe to eat."
+      "title": "A Spaceship Flies Past Earth on Its Way to Jupiter",
+      "summary": "A NASA spaceship will zoom past Earth today on its long trip to Jupiter's icy moon Europa."
     },
     {
-      "id": "2026-12-02-science-2",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 01 Dec 2026 08:26:31 EST",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 08:26:31 EST",
-      "image_url": "/article_images/science-s52936ec31e34768c.webp",
+      "id": "2026-12-03-science-2",
+      "source": "Popular Mechanics",
+      "time_ago": "Wed, 02 Dec 2026 17:58:15 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 17:58:15 +0000",
+      "image_url": "/article_images/science-s101d3333069efb31.webp",
       "category": "Science",
-      "title": "The Star That Lived After It Exploded",
-      "summary": "Astronomers studying Pa 30, the remains of a star that exploded in 1181, found giant gas knots like pearls on a string around a star that survived the blast."
+      "title": "The Tiny Virus That Saved a Dying Man",
+      "summary": "A dying man was saved by tiny viruses that hunt bacteria, and his recovery helped start a new kind of medicine."
     },
     {
-      "id": "2026-12-02-science-3",
-      "source": "Live Science",
-      "time_ago": "Wed, 02 Dec 2026 10:24:23 +0000",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 10:24:23 +0000",
-      "image_url": "/article_images/science-se1974b1f656416e2.webp",
+      "id": "2026-12-03-science-3",
+      "source": "Science News Explores",
+      "time_ago": "Wed, 02 Dec 2026 11:30:00 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 11:30:00 +0000",
+      "image_url": "/article_images/science-s74f6538322d630ec.webp",
       "category": "Science",
-      "title": "Only an Asteroid Changed Life on Earth Faster Than People",
-      "summary": "A new study finds that only the asteroid that killed the dinosaurs changed Earth's living world faster than people have in the past 175 years."
+      "title": "Using AI Too Much Can Make Work Harder",
+      "summary": "Just ten minutes with an AI helper made people worse at solving problems alone, unless they used it only for hints."
     }
   ]
 }

@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-02-news-1",
-      "source": "NPR World",
-      "time_ago": "Tue, 01 Dec 2026 19:05:37 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 19:05:37 -0500",
-      "image_url": "/article_images/news-s3cc61294527cfb6e.webp",
+      "id": "2026-12-03-news-1",
+      "source": "CBC World",
+      "time_ago": "Wed, 02 Dec 2026 11:00:00 EST",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 11:00:00 EST",
+      "image_url": "/article_images/news-sbd404d5022223792.webp",
       "category": "News",
-      "title": "Why Planes Across the Country Were Stopped",
-      "summary": "FAA chief Bryan Bedford told Congress that a faulty fiber line and a forced equipment change caused the Nov. 13 nationwide ground stop."
+      "title": "Stone Age People Had Friends Far Away",
+      "summary": "Long ago, a woman in France shared family DNA with a boy in Siberia. Stone Age people were linked across huge distances."
     },
     {
-      "id": "2026-12-02-news-2",
-      "source": "NPR World",
-      "time_ago": "Wed, 02 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-s93f52db1bd20cf82.webp",
-      "category": "News",
-      "title": "The U.S. May Lose People for the First Time Ever",
-      "summary": "A new Brookings study says the U.S. population may fall in 2026 for the first time since 1790, because of immigration policy and record-low birthrates."
-    },
-    {
-      "id": "2026-12-02-news-3",
+      "id": "2026-12-03-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Tue, 01 Dec 2026 19:22:42 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 19:22:42 -0500",
-      "image_url": "/article_images/news-s8d2f0cb6010ab2ea.webp",
+      "time_ago": "Wed, 02 Dec 2026 18:50:54 -0500",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 18:50:54 -0500",
+      "image_url": "/article_images/news-sd91735c3e7ba0b94.webp",
       "category": "News",
-      "title": "Baseball Owners Lock Out Players in Salary Cap Fight",
-      "summary": "Owners will lock out players early Wednesday in a fight over a salary cap, threatening opening day on March 24 and possibly the whole 2027 season."
+      "title": "Big Storm Floods Southern California",
+      "summary": "At least 200 people were rescued after a big storm brought floods and mudslides to Southern California."
+    },
+    {
+      "id": "2026-12-03-news-3",
+      "source": "BBC News",
+      "time_ago": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "image_url": "/article_images/news-sd8cd6bcf0c38cd7e.webp",
+      "category": "News",
+      "title": "The Strongest El Nino Ever Makes Earth Hotter",
+      "summary": "This year's El Nino is the strongest ever recorded, and it is pushing world temperatures to new highs."
     }
   ]
 }

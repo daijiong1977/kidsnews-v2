@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-02-news-1",
-      "source": "NPR World",
-      "time_ago": "Tue, 01 Dec 2026 19:05:37 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 19:05:37 -0500",
-      "image_url": "/article_images/news-s3cc61294527cfb6e.webp",
+      "id": "2026-12-03-news-1",
+      "source": "CBC World",
+      "time_ago": "Wed, 02 Dec 2026 11:00:00 EST",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 11:00:00 EST",
+      "image_url": "/article_images/news-sbd404d5022223792.webp",
       "category": "News",
-      "title": "FAA Chief Explains What Caused the Nationwide Ground Stop",
-      "summary": "FAA Administrator Bryan Bedford told Congress that a faulty fiber line and a forced equipment change triggered the November 13 nationwide ground stop."
+      "title": "Stone Age Social Networks Helped Humans Survive the Ice Age",
+      "summary": "A woman who lived in France 23,000 years ago shared DNA with a boy from Siberia, showing Stone Age people were connected across vast distances."
     },
     {
-      "id": "2026-12-02-news-2",
-      "source": "NPR World",
-      "time_ago": "Wed, 02 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-s93f52db1bd20cf82.webp",
-      "category": "News",
-      "title": "U.S. Population May Shrink for the First Time Ever",
-      "summary": "A new Brookings study says the U.S. population may fall in 2026 for the first time since census counts began in 1790, driven by immigration policy and record-low birthrates."
-    },
-    {
-      "id": "2026-12-02-news-3",
+      "id": "2026-12-03-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Tue, 01 Dec 2026 19:22:42 -0500",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 19:22:42 -0500",
-      "image_url": "/article_images/news-s8d2f0cb6010ab2ea.webp",
+      "time_ago": "Wed, 02 Dec 2026 18:50:54 -0500",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 18:50:54 -0500",
+      "image_url": "/article_images/news-sd91735c3e7ba0b94.webp",
       "category": "News",
-      "title": "Baseball Owners Lock Out Players as Labor Fight Escalates",
-      "summary": "Owners will lock out players early Wednesday in a fight over a salary cap, threatening opening day on March 24 and possibly the whole 2027 season."
+      "title": "A Powerful Storm Floods Southern California and Sparks Dramatic Rescues",
+      "summary": "At least 200 people were rescued as a powerful storm brought flooding and mudslides to Southern California."
+    },
+    {
+      "id": "2026-12-03-news-3",
+      "source": "BBC News",
+      "time_ago": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 09:49:12 GMT",
+      "image_url": "/article_images/news-sd8cd6bcf0c38cd7e.webp",
+      "category": "News",
+      "title": "Record-Breaking El Nino Heats the Planet to New Highs",
+      "summary": "The strongest El Nino on record is pushing global temperatures past new highs, with flooding in Peru and drought in Central America."
     }
   ]
 }

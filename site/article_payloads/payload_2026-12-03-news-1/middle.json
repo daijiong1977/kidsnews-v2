@@ -1,0 +1,121 @@
+{
+  "title": "Stone Age Social Networks Helped Humans Survive the Ice Age",
+  "summary": "Long before phones and the internet, humans were already building social networks, and those connections may have helped our species survive the last ice age. A new study published in the journal Nature found that prehistoric people were linked across huge distances, even during the coldest stretch of the ice age. The clue came from a woman who lived in what is now southwestern France about 23,000 years ago. Her DNA carried a genetic link to a boy who lived almost 7,000 kilometres away in Siberia. To learn how people coped, researchers analyzed DNA samples from six individuals who lived between 23,000 and 13,000 years ago in southwestern France, and compared them with previously published genetic data from 216 European hunter-gatherers. The oldest individual, a woman whose remains were found at the Cuzoul de Vers rock shelter, carried three distinct ancestries linked to populations in southwestern Europe, the Italian and Balkan peninsulas, and Siberia. She shared stretches of identical DNA with a 24,000-year-old boy from Mal'ta, near Lake Baikal in Siberia, showing that they had common ancestors. There are periods when people seem to be moving in ways that we did not particularly suspect before, said Emily Breslin, lead author of the study and a postdoctoral research associate at the University of York in England. Despite the harsh climate, Breslin said hunter-gatherers may have travelled beyond the safety of their usual territories while tracking large game, meeting other groups along the way. Such long-distance connections likely developed over several generations, said Bence Viola, a professor of evolutionary anthropology at the University of Toronto who was not involved in the study. ",
+  "why_it_matters": "It shows that friendship and teamwork are not new inventions: staying connected to other people has helped humans survive hard times for thousands of years.",
+  "image_url": "/article_images/news-sbd404d5022223792.webp",
+  "keywords": [
+    {
+      "term": "prehistoric",
+      "explanation": "From a very long time ago, before people wrote things down."
+    },
+    {
+      "term": "ancestries",
+      "explanation": "The family lines and peoples a person comes from."
+    },
+    {
+      "term": "hunter-gatherers",
+      "explanation": "People who find food by hunting animals and gathering plants."
+    },
+    {
+      "term": "genetic",
+      "explanation": "To do with genes and DNA, the code that is passed from parents to children."
+    },
+    {
+      "term": "peninsulas",
+      "explanation": "Pieces of land that stick out into the sea, joined to the mainland on one side."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the woman from France share with a boy from Siberia?",
+      "options": [
+        "A cave painting",
+        "The same stone tools",
+        "A pet dog",
+        "Matching bits of DNA"
+      ],
+      "correct_answer": "Matching bits of DNA"
+    },
+    {
+      "question": "About how far away did the boy in Siberia live from the woman in France?",
+      "options": [
+        "Almost 7,000 kilometres",
+        "About 70 kilometres",
+        "About 7 kilometres",
+        "About 700 kilometres"
+      ],
+      "correct_answer": "Almost 7,000 kilometres"
+    },
+    {
+      "question": "How many people's DNA did the researchers study from southwestern France?",
+      "options": [
+        "Sixteen",
+        "Six",
+        "Sixty",
+        "Six hundred"
+      ],
+      "correct_answer": "Six"
+    },
+    {
+      "question": "Where was the oldest woman's body found?",
+      "options": [
+        "On a mountain in Italy",
+        "In a Paris museum",
+        "At the Cuzoul de Vers rock shelter",
+        "In a Siberian lake"
+      ],
+      "correct_answer": "At the Cuzoul de Vers rock shelter"
+    },
+    {
+      "question": "Why might hunter-gatherers have travelled far from home?",
+      "options": [
+        "To find gold",
+        "While tracking large game",
+        "To build stone houses",
+        "To escape the sea"
+      ],
+      "correct_answer": "While tracking large game"
+    },
+    {
+      "question": "What did the study find about the six people from France?",
+      "options": [
+        "They wrote the first books",
+        "They were all from Siberia",
+        "They all lived in the same village",
+        "Their DNA was compared with data from 216 European hunter-gatherers"
+      ],
+      "correct_answer": "Their DNA was compared with data from 216 European hunter-gatherers"
+    }
+  ],
+  "background_read": [
+    "DNA is the set of instructions inside every living thing that helps decide how it grows and what it looks like. Children get half their DNA from each parent, so DNA can show who is related to whom.",
+    "Hunter-gatherers are people who live by hunting wild animals and gathering wild plants instead of farming. In the Stone Age, all people lived this way.",
+    "The last ice age was a very long cold time when thick ice sheets covered much of northern Europe. Life was hard, and people had to move around to find food and shelter."
+  ],
+  "Article_Structure": [
+    "LEAD: A woman who lived in France 23,000 years ago shared DNA with a boy from Siberia, showing Stone Age people were linked across huge distances.",
+    "KEY EVENT: A new study in Nature compared DNA from six ancient people in France with data from 216 European hunter-gatherers.",
+    "  ├─ WHO: Emily Breslin of the University of York led the study; Bence Viola of the University of Toronto commented on it.",
+    "  ├─ WHEN: The people studied lived 23,000 to 13,000 years ago, during and after the coldest part of the last ice age.",
+    "  └─ WHERE: Southwestern France, and as far away as Mal'ta near Lake Baikal in Siberia.",
+    "EVIDENCE: The oldest woman carried three ancestries and shared identical DNA stretches with a 24,000-year-old Siberian boy.",
+    "OPEN QUESTION: How exactly did these far-apart groups meet and keep in touch over generations?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Emily Breslin, lead author of the study",
+      "description": "Hunter-gatherers may have travelled beyond their usual territories while tracking large game, meeting other groups along the way."
+    },
+    {
+      "perspective": "Bence Viola, professor of evolutionary anthropology at the University of Toronto",
+      "description": "Long-distance connections likely developed over several generations."
+    }
+  ],
+  "mined_at": "2026-12-03T11:18:34+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 11:00:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/science/ancient-human-dna-ice-age-9.7438253?cmp=rss",
+  "category": "News",
+  "source_word_count": 540,
+  "detail_status": "full"
+}

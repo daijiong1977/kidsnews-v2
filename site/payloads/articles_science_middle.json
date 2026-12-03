@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-02-science-1",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 01 Dec 2026 22:25:23 EST",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 22:25:23 EST",
-      "image_url": "/article_images/science-s22c917616dcae263.webp",
+      "id": "2026-12-03-science-1",
+      "source": "Space.com",
+      "time_ago": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 11:00:00 +0000",
+      "image_url": "/article_images/science-sc316a1b8b4093dc0.webp",
       "category": "Science",
-      "title": "Potatoes Could Grow in Moon Soil",
-      "summary": "Oregon State scientists grew potatoes in simulated Moon soil mixed with compost, and the potatoes matched Earth-grown ones in growth, yield and safety."
+      "title": "NASA's Europa Clipper Zooms Past Earth on Its Way to Jupiter",
+      "summary": "NASA's Europa Clipper will swing past Earth today for a gravity boost and an instrument check on its long journey to Jupiter's icy moon Europa."
     },
     {
-      "id": "2026-12-02-science-2",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 01 Dec 2026 08:26:31 EST",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Tue, 01 Dec 2026 08:26:31 EST",
-      "image_url": "/article_images/science-s52936ec31e34768c.webp",
+      "id": "2026-12-03-science-2",
+      "source": "Popular Mechanics",
+      "time_ago": "Wed, 02 Dec 2026 17:58:15 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 17:58:15 +0000",
+      "image_url": "/article_images/science-s101d3333069efb31.webp",
       "category": "Science",
-      "title": "A Star That Survived Its Own Explosion",
-      "summary": "Astronomers studying Pa 30, the remains of a star that exploded in 1181, found giant gas knots like pearls on a string around a surviving zombie star."
+      "title": "The Virus That Saved a Dying Man, and Could Change Medicine",
+      "summary": "A dying man's wife found a cure in viruses that hunt bacteria, and his recovery helped launch a new era of phage therapy."
     },
     {
-      "id": "2026-12-02-science-3",
-      "source": "Live Science",
-      "time_ago": "Wed, 02 Dec 2026 10:24:23 +0000",
-      "mined_at": "2026-12-02T11:13:57+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 10:24:23 +0000",
-      "image_url": "/article_images/science-se1974b1f656416e2.webp",
+      "id": "2026-12-03-science-3",
+      "source": "Science News Explores",
+      "time_ago": "Wed, 02 Dec 2026 11:30:00 +0000",
+      "mined_at": "2026-12-03T11:18:34+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 11:30:00 +0000",
+      "image_url": "/article_images/science-s74f6538322d630ec.webp",
       "category": "Science",
-      "title": "Only an Asteroid Changed Life on Earth Faster Than Humans",
-      "summary": "A new study finds that only the asteroid that killed the dinosaurs changed Earth's biosphere faster than humans have in the past 175 years."
+      "title": "A Quick AI Shortcut Can Make the Next Problem Harder",
+      "summary": "Just ten minutes of using an AI assistant made people worse at solving problems on their own, a new study finds, unless they used it only for hints."
     }
   ]
 }

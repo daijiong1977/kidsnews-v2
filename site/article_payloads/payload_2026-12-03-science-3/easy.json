@@ -1,0 +1,114 @@
+{
+  "title": "Using AI Too Much Can Make Work Harder",
+  "summary": "AI helpers can make schoolwork fast and easy. But a new study says using them for just 10 minutes can make it harder to solve problems on your own. It can also make you less likely to try. Grace Liu, a researcher at Carnegie Mellon University, did a study. She gave adults math problems about fractions. Some people got an AI helper. The AI group used the helper for the first 12 problems. Then the helper suddenly disappeared. After that, they got three more problems to solve on their own. The people who had used AI did worse on those last three problems. About one in four people had used AI only to get hints or to ask questions. Those people did just as well as the people who never used AI. The way you use AI really matters, Liu says. Using it to understand better seems to help. Using it to get all the answers seems to hurt. So AI can help you learn, if you use it the right way.",
+  "why_it_matters": "Many kids use AI for homework, so using it for hints instead of answers can help you keep learning.",
+  "image_url": "/article_images/science-s74f6538322d630ec.webp",
+  "keywords": [
+    {
+      "term": "fractions",
+      "explanation": "Parts of a whole number, like one half or three quarters."
+    },
+    {
+      "term": "hints",
+      "explanation": "Small clues that help you find an answer yourself."
+    },
+    {
+      "term": "researcher",
+      "explanation": "A person whose job is to study things and find out new facts."
+    },
+    {
+      "term": "disappeared",
+      "explanation": "Went away suddenly so it could not be seen any more."
+    },
+    {
+      "term": "suddenly",
+      "explanation": "Very quickly, without warning."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long did people use the AI helper?",
+      "options": [
+        "About 10 days",
+        "About 10 hours",
+        "About 10 seconds",
+        "About 10 minutes"
+      ],
+      "correct_answer": "About 10 minutes"
+    },
+    {
+      "question": "What happened after the first 12 problems?",
+      "options": [
+        "Everyone got a prize",
+        "The problems got easier",
+        "The helper suddenly disappeared",
+        "The test ended"
+      ],
+      "correct_answer": "The helper suddenly disappeared"
+    },
+    {
+      "question": "How did the AI group do on the last three problems?",
+      "options": [
+        "They refused to answer",
+        "They finished first",
+        "They did better",
+        "They did worse"
+      ],
+      "correct_answer": "They did worse"
+    },
+    {
+      "question": "Which people in the AI group did just as well as the no-AI group?",
+      "options": [
+        "Those who asked AI for every answer",
+        "Those who used AI the longest",
+        "Those who used AI only for hints or to ask questions",
+        "Those who never looked at the problems"
+      ],
+      "correct_answer": "Those who used AI only for hints or to ask questions"
+    },
+    {
+      "question": "Who did the study?",
+      "options": [
+        "A team of teachers",
+        "A computer company",
+        "A group of students",
+        "Grace Liu, a researcher at Carnegie Mellon University"
+      ],
+      "correct_answer": "Grace Liu, a researcher at Carnegie Mellon University"
+    },
+    {
+      "question": "What does Liu say about using AI?",
+      "options": [
+        "The way you use AI really matters",
+        "AI should never be used",
+        "AI always makes you smarter",
+        "AI is only for adults"
+      ],
+      "correct_answer": "The way you use AI really matters"
+    }
+  ],
+  "background_read": [
+    "AI helpers are computer programs that can answer questions and help with schoolwork.",
+    "In a fair test, researchers split people into groups and treat each group differently, then compare them.",
+    "Practice helps your brain learn, so working through a hard problem yourself builds skills."
+  ],
+  "Article_Structure": [
+    "WHO: Grace Liu, a researcher at Carnegie Mellon University, and the adults in her study.",
+    "WHAT: Using an AI helper for just 10 minutes made it harder to solve problems alone.",
+    "WHERE: At Carnegie Mellon University, in math and reading tests.",
+    "WHY: To find out whether using AI makes it harder to do tasks on your own."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Grace Liu",
+      "description": "The way you use AI really matters: using it to understand better helps, while using it to get all the answers hurts."
+    }
+  ],
+  "mined_at": "2026-12-03T11:18:34+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 11:30:00 +0000",
+  "source_name": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/ai-help-long-term-costs",
+  "category": "Science",
+  "source_word_count": 703,
+  "detail_status": "full"
+}
