@@ -1,0 +1,118 @@
+{
+  "title": "No, AI Didn't Break Encryption — but Cryptographers Are Paying Attention",
+  "summary": "Rumors flew that an AI company had cracked the encryption protecting the world's secrets. It had not, but what its AI models did discover still matters to the people who design the codes that keep our data safe.\n\nOn November 30, Anthropic published four research papers describing mathematical discoveries made with an internal version of its Claude AI models. One of them found a new way to attack the math behind post-quantum cryptography, codes designed to stay safe even against future quantum computers.\n\nMuch of encryption relies on math problems that are easy in one direction and extremely hard in reverse. Multiplying two huge prime numbers is simple for a computer, but working backward from the answer to find the original numbers is enormously hard.\n\nQuantum computers could change that. In 1994, mathematician Peter Shor showed that a powerful enough quantum computer could crack RSA in hours or minutes. No such computer exists yet, but replacing encryption takes years, so experts have been preparing new codes. In 2024, the U.S. National Institute of Standards and Technology finalized its first three post-quantum standards. Two of them rely on structures called lattices, giant grids of dots in spaces with hundreds of dimensions.\n\nAnthropic's discovery found a new way to exploit the structure of those lattices. Previously, the best-known quantum attacks grew exponentially harder as the problem got bigger, but the new method grows much more slowly, at a rate mathematicians call quasi-polynomial.\n\nYour messages are still safe: the new method would need a quantum computer far more powerful than any that exists today. Researchers Victor Mateu and Andre Esser called it mathematically major, but said it has no effect on systems in use today. Still, it suggests some trusted math may be easier to solve than thought, which is why cryptographers are watching closely.",
+  "why_it_matters": "Encryption protects the messages, photos, and accounts kids and families use every day, so new discoveries about its safety affect everyone.",
+  "image_url": "/article_images/science-sfe8ebcf47a6110b9.webp",
+  "keywords": [
+    {
+      "term": "encryption",
+      "explanation": "Math that scrambles information so only the right people can read it."
+    },
+    {
+      "term": "quantum computers",
+      "explanation": "A new kind of computer that uses the strange rules of tiny particles to solve some problems much faster."
+    },
+    {
+      "term": "lattices",
+      "explanation": "Giant grids of dots used in math, here in spaces with hundreds of dimensions."
+    },
+    {
+      "term": "prime numbers",
+      "explanation": "Numbers that can only be divided by one and by themselves, like 7 or 13."
+    },
+    {
+      "term": "post-quantum cryptography",
+      "explanation": "Codes made to stay safe even against future quantum computers."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did Anthropic publish on November 30?",
+      "options": [
+        "Four research papers describing math discoveries made with its Claude AI models",
+        "A movie about AI",
+        "A new phone",
+        "A book of poems"
+      ],
+      "correct_answer": "Four research papers describing math discoveries made with its Claude AI models"
+    },
+    {
+      "question": "What did the AI models find a new way to attack?",
+      "options": [
+        "A bank vault",
+        "The internet itself",
+        "A satellite",
+        "The math behind post-quantum cryptography"
+      ],
+      "correct_answer": "The math behind post-quantum cryptography"
+    },
+    {
+      "question": "Why is encryption hard to break?",
+      "options": [
+        "The codes are written in secret languages no one can read",
+        "The computers are hidden underground",
+        "The passwords change every second",
+        "It uses math problems that are easy one way and very hard in reverse"
+      ],
+      "correct_answer": "It uses math problems that are easy one way and very hard in reverse"
+    },
+    {
+      "question": "What did Peter Shor show in 1994?",
+      "options": [
+        "Encryption is impossible",
+        "The first computer was built",
+        "AI would take over the world",
+        "A powerful enough quantum computer could crack RSA in hours or minutes"
+      ],
+      "correct_answer": "A powerful enough quantum computer could crack RSA in hours or minutes"
+    },
+    {
+      "question": "What are lattices?",
+      "options": [
+        "Giant grids of dots in spaces with hundreds of dimensions",
+        "A kind of fence for gardens",
+        "The wires inside a computer",
+        "A type of puzzle for kids"
+      ],
+      "correct_answer": "Giant grids of dots in spaces with hundreds of dimensions"
+    },
+    {
+      "question": "Why are your messages still safe?",
+      "options": [
+        "The papers were a joke",
+        "No one uses encryption anymore",
+        "The new method would need a quantum computer far more powerful than any that exists today",
+        "Anthropic deleted the discovery"
+      ],
+      "correct_answer": "The new method would need a quantum computer far more powerful than any that exists today"
+    }
+  ],
+  "background_read": [
+    "Encryption is the math that scrambles messages and data so only the right people can read them, like a lock on a diary.",
+    "Quantum computers are a new kind of computer that could one day solve certain math problems far faster than today's computers.",
+    "Post-quantum cryptography is a family of codes designed to stay safe even when powerful quantum computers arrive.",
+    "The U.S. National Institute of Standards and Technology is the agency that sets official standards for technology such as encryption."
+  ],
+  "Article_Structure": [
+    "LEAD: Rumors said AI had cracked encryption. It had not, but the real discovery still matters.",
+    "KEY EVENT: Anthropic's AI found a new way to attack the math behind post-quantum cryptography.",
+    "  ├─ WHO: Anthropic and its Claude AI models; researchers Victor Mateu and Andre Esser.",
+    "  ├─ WHAT: A new attack on lattice-based codes that grows much more slowly than old attacks.",
+    "  └─ WHY IT MATTERS: Some math experts trusted may be easier to solve than they thought.",
+    "EVIDENCE: The 1994 Shor result; the 2024 NIST standards; the new quasi-polynomial method.",
+    "OPEN QUESTION: How soon quantum computers could become powerful enough to matter."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Victor Mateu and Andre Esser, cryptography researchers",
+      "description": "Say the result is mathematically major, but has no effect on systems in use today."
+    }
+  ],
+  "mined_at": "2026-12-04T11:26:27+00:00",
+  "source_published_at": "Thu, 03 Dec 2026 17:40:05 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/technology/artificial-intelligence/no-anthropic-didnt-break-encryption-heres-why-cryptographers-are-still-worried",
+  "category": "Science",
+  "source_word_count": 782,
+  "detail_status": "full"
+}

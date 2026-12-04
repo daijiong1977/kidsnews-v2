@@ -1,0 +1,122 @@
+{
+  "title": "Tech Companies Warn: AI Could One Day Crack Internet Locks",
+  "summary": "Some of the biggest tech companies in the world are warning of a new danger. OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon say artificial intelligence is getting so strong that it could one day crack the codes that keep the internet safe.\n\nThese codes, called encryption, work like locks. They protect bank accounts, passwords, and private messages. The warning came just hours after the U.S. National Security Agency gave its own warning. The agency said AI is growing so fast that today's safety rules may soon be out of date.\n\nCybersecurity expert Chris Krebs compared AI to a super calculator that gets better every day. It is now looking at the math behind the locks, where scientists have found signs of weak spots.\n\nExperts say the danger is not near or widespread. The new tricks would only work for the most skilled hackers, using computers far stronger than any that exist today. Still, both the companies and the NSA say businesses should start moving now to stronger locks, called post-quantum cryptography, because changing the locks on the whole internet takes years.",
+  "why_it_matters": "Encryption protects your passwords and messages, so stronger locks keep your private stuff safe.",
+  "image_url": "/article_images/news-s6514bb9b0c182858.webp",
+  "keywords": [
+    {
+      "term": "encryption",
+      "explanation": "Math that scrambles information so only the right people can read it."
+    },
+    {
+      "term": "post-quantum cryptography",
+      "explanation": "A newer, stronger kind of encryption made to stay safe against future super-powerful computers."
+    },
+    {
+      "term": "National Security Agency",
+      "explanation": "The U.S. agency that works on secret codes and computer safety."
+    },
+    {
+      "term": "Cybersecurity",
+      "explanation": "The work of keeping computers and the internet safe from hackers."
+    },
+    {
+      "term": "super calculator",
+      "explanation": "A way of describing AI as a machine that is very, very good at math."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is encryption?",
+      "options": [
+        "A new app",
+        "A kind of password book",
+        "A computer virus",
+        "Codes that work like locks to keep information safe"
+      ],
+      "correct_answer": "Codes that work like locks to keep information safe"
+    },
+    {
+      "question": "Which companies gave the warning?",
+      "options": [
+        "Only the NSA",
+        "OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon",
+        "Only Google",
+        "Facebook and TikTok"
+      ],
+      "correct_answer": "OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon"
+    },
+    {
+      "question": "What did the NSA say?",
+      "options": [
+        "AI should be banned",
+        "The internet will stop tomorrow",
+        "All passwords are stolen",
+        "AI is growing so fast that today's safety rules may soon be out of date"
+      ],
+      "correct_answer": "AI is growing so fast that today's safety rules may soon be out of date"
+    },
+    {
+      "question": "How did Chris Krebs describe AI?",
+      "options": [
+        "An old computer",
+        "A robot with feelings",
+        "A super calculator that gets better every day",
+        "A new lock"
+      ],
+      "correct_answer": "A super calculator that gets better every day"
+    },
+    {
+      "question": "Why is the danger not near?",
+      "options": [
+        "The new tricks would only work for the most skilled hackers with far stronger computers",
+        "The warning was a joke",
+        "AI cannot do math",
+        "No one uses encryption"
+      ],
+      "correct_answer": "The new tricks would only work for the most skilled hackers with far stronger computers"
+    },
+    {
+      "question": "What should companies do now?",
+      "options": [
+        "Start moving to stronger locks called post-quantum cryptography",
+        "Turn off computers",
+        "Stop using the internet",
+        "Delete all passwords"
+      ],
+      "correct_answer": "Start moving to stronger locks called post-quantum cryptography"
+    }
+  ],
+  "background_read": [
+    "Encryption is like a lock that scrambles messages so only the right people can read them.",
+    "It keeps bank accounts, passwords, and private messages safe.",
+    "The National Security Agency is the U.S. agency that works on secret codes and computer safety."
+  ],
+  "Article_Structure": [
+    "WHO: Big tech companies, the National Security Agency, and expert Chris Krebs.",
+    "WHAT: They warn that AI could one day crack the codes that keep the internet safe.",
+    "WHERE: On the internet, where encryption protects bank accounts, passwords, and messages.",
+    "WHY: AI is getting stronger fast, and scientists found weak spots in the math behind the locks."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The tech companies",
+      "description": "Say businesses should move to stronger locks now."
+    },
+    {
+      "perspective": "The National Security Agency",
+      "description": "Says today's safety rules may soon be out of date."
+    },
+    {
+      "perspective": "Experts",
+      "description": "Say the danger is not near."
+    }
+  ],
+  "mined_at": "2026-12-04T11:26:27+00:00",
+  "source_published_at": "Thu, 03 Dec 2026 18:40:00 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+  "category": "News",
+  "source_word_count": 725,
+  "detail_status": "full"
+}

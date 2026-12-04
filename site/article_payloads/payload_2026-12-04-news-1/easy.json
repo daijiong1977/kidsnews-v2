@@ -1,0 +1,118 @@
+{
+  "title": "Nvidia Boss Faces Hard Questions About Smuggled Chips",
+  "summary": "Lawmakers in the U.S. Congress asked Jensen Huang, the boss of the chip company Nvidia, some hard questions. They wanted to know how Nvidia's top AI chips, called Blackwell chips, reached China even though the U.S. has banned selling them there.\n\nHuang used to say he did not think smuggling was possible. At the hearing, he said something different: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" He said Nvidia sells chips to buyers, who sell them to others, so it is hard to know where they end up. One lawmaker called that \"completely and totally unacceptable.\"\n\nSenator Elizabeth Warren asked about a time he had said every chip had been counted. She reminded him he was under oath, which means he must tell the truth. Lawmakers also asked about Alice Huang, a businesswoman whose company is said to have sent banned chips to China. Huang said he had no reason to think she was a spy. Lawmakers from both parties were still not happy with his answers.",
+  "why_it_matters": "The chips in phones and games come from companies like Nvidia, so rules about them affect the technology kids use every day.",
+  "image_url": "/article_images/news-sc4deed7edeb3cbcb.webp",
+  "keywords": [
+    {
+      "term": "Blackwell",
+      "explanation": "The name of Nvidia's newest and most powerful AI chips."
+    },
+    {
+      "term": "smuggled",
+      "explanation": "Moved secretly into a place, breaking the law."
+    },
+    {
+      "term": "under oath",
+      "explanation": "Having promised to tell the truth."
+    },
+    {
+      "term": "Congress",
+      "explanation": "The part of the U.S. government that makes laws."
+    },
+    {
+      "term": "Senator",
+      "explanation": "A person who is a member of the Senate, part of Congress."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who is Jensen Huang?",
+      "options": [
+        "The boss of the chip company Nvidia",
+        "A U.S. senator",
+        "A movie star",
+        "A teacher"
+      ],
+      "correct_answer": "The boss of the chip company Nvidia"
+    },
+    {
+      "question": "What are Blackwell chips?",
+      "options": [
+        "A new game",
+        "A kind of phone",
+        "A snack",
+        "Nvidia's top AI chips"
+      ],
+      "correct_answer": "Nvidia's top AI chips"
+    },
+    {
+      "question": "What did Huang say at the hearing?",
+      "options": [
+        "Computers with Nvidia chips are being smuggled",
+        "Smuggling is not real",
+        "The ban should end",
+        "He counted every chip"
+      ],
+      "correct_answer": "Computers with Nvidia chips are being smuggled"
+    },
+    {
+      "question": "What does 'under oath' mean?",
+      "options": [
+        "He must tell the truth",
+        "He is in trouble with the police",
+        "He is leaving his job",
+        "He is on TV"
+      ],
+      "correct_answer": "He must tell the truth"
+    },
+    {
+      "question": "Who is Alice Huang?",
+      "options": [
+        "Huang's sister",
+        "Nvidia's lawyer",
+        "A businesswoman whose company is said to have sent banned chips to China",
+        "A senator"
+      ],
+      "correct_answer": "A businesswoman whose company is said to have sent banned chips to China"
+    },
+    {
+      "question": "How did lawmakers feel about his answers?",
+      "options": [
+        "They gave him a prize",
+        "They asked him to leave",
+        "They praised him",
+        "They were still not happy"
+      ],
+      "correct_answer": "They were still not happy"
+    }
+  ],
+  "background_read": [
+    "Nvidia makes powerful computer chips that help run artificial intelligence.",
+    "The U.S. does not allow its best chips to be sold to China, because they matter for safety.",
+    "Congress makes laws, and it can ask people hard questions in public hearings."
+  ],
+  "Article_Structure": [
+    "WHO: Jensen Huang, the boss of Nvidia, and lawmakers in Congress.",
+    "WHAT: Huang admits computers with banned Nvidia chips are being smuggled to China.",
+    "WHERE: In a hearing in the U.S. Congress.",
+    "WHY: Lawmakers want to know how the banned chips reached China and whether Huang told the truth."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jensen Huang",
+      "description": "Says Nvidia is still looking into the leaks and that he had no reason to think Alice Huang was a spy."
+    },
+    {
+      "perspective": "Lawmakers",
+      "description": "Say the smuggling is not acceptable and are still not happy with Huang's answers."
+    }
+  ],
+  "mined_at": "2026-12-04T11:26:27+00:00",
+  "source_published_at": "Thu, 03 Dec 2026 18:55:55 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+  "category": "News",
+  "source_word_count": 466,
+  "detail_status": "full"
+}

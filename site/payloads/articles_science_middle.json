@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-03-science-1",
+      "id": "2026-12-04-science-1",
       "source": "Space.com",
-      "time_ago": "Thu, 03 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Thu, 03 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-sc316a1b8b4093dc0.webp",
+      "time_ago": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "image_url": "/article_images/science-sebf6cc23d335eb63.webp",
       "category": "Science",
-      "title": "NASA's Europa Clipper Zooms Past Earth on Its Way to Jupiter",
-      "summary": "NASA's Europa Clipper will swing past Earth today for a gravity boost and an instrument check on its long journey to Jupiter's icy moon Europa."
+      "title": "The Geminid Meteor Shower Has Begun — Look Up!",
+      "summary": "The Geminid meteor shower runs Dec 4-20 and peaks Dec 13-14, with up to 150 shooting stars an hour under dark skies."
     },
     {
-      "id": "2026-12-03-science-2",
-      "source": "Popular Mechanics",
-      "time_ago": "Wed, 02 Dec 2026 17:58:15 +0000",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 17:58:15 +0000",
-      "image_url": "/article_images/science-s101d3333069efb31.webp",
+      "id": "2026-12-04-science-2",
+      "source": "ScienceDaily Top Environment",
+      "time_ago": "Thu, 03 Dec 2026 14:37:21 EST",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 14:37:21 EST",
+      "image_url": "/article_images/science-s69884ad5603e4935.webp",
       "category": "Science",
-      "title": "The Virus That Saved a Dying Man, and Could Change Medicine",
-      "summary": "A dying man's wife found a cure in viruses that hunt bacteria, and his recovery helped launch a new era of phage therapy."
+      "title": "Eagles Hunted Baboons as Big as Early Humans, Scientists Find",
+      "summary": "Eagles killed baboons over 26 kg in Chad, twice the old size limit for eagle prey, suggesting early humans may also have feared attacks from above."
     },
     {
-      "id": "2026-12-03-science-3",
-      "source": "Science News Explores",
-      "time_ago": "Wed, 02 Dec 2026 11:30:00 +0000",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 11:30:00 +0000",
-      "image_url": "/article_images/science-s74f6538322d630ec.webp",
+      "id": "2026-12-04-science-3",
+      "source": "Live Science",
+      "time_ago": "Thu, 03 Dec 2026 17:40:05 +0000",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 17:40:05 +0000",
+      "image_url": "/article_images/science-sfe8ebcf47a6110b9.webp",
       "category": "Science",
-      "title": "A Quick AI Shortcut Can Make the Next Problem Harder",
-      "summary": "Just ten minutes of using an AI assistant made people worse at solving problems on their own, a new study finds, unless they used it only for hints."
+      "title": "No, AI Didn't Break Encryption — but Cryptographers Are Paying Attention",
+      "summary": "Anthropic's AI found a new way to attack the math behind future-proof encryption, but it would need a quantum computer far beyond today's, so current systems are safe."
     }
   ]
 }

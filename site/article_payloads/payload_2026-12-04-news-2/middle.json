@@ -1,0 +1,126 @@
+{
+  "title": "Big Tech Companies Warn That AI Could Weaken the Locks Protecting the Internet",
+  "summary": "Some of the biggest technology companies in the world have joined together to sound an alarm: artificial intelligence is getting so powerful that it could one day crack the codes that keep the internet safe.\n\nThe warning came from a group including OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon. The companies urged other businesses to move quickly toward new encryption standards. Encryption is the math that scrambles information, like a lock on a diary, so that only the right people can read it. It protects bank accounts, passwords, and private messages.\n\nThe warning arrived just hours after the National Security Agency, the U.S. agency that works on secret codes and cybersecurity, issued its own alert. The agency said AI's abilities have grown so fast that current cybersecurity standards may soon be outdated, leaving companies more open to hacking.\n\nChris Krebs, a cybersecurity expert, explained the problem in an interview. He compared AI to a super calculator that keeps getting better every day. That calculator is now looking at the math behind encryption, and researchers have found signs that some of that math may have weak spots.\n\nThe good news is that experts say the danger is not immediate or widespread. The new methods would only work for the most skilled hackers, and only with computers far more powerful than the ones that exist today. Still, both the tech companies and the NSA say businesses should start switching now to a stronger kind of encryption, called post-quantum cryptography, because changing the locks on the whole internet takes years.\n\nThe message is simple: the locks still work today, but it is time to build stronger ones for tomorrow.",
+  "why_it_matters": "Encryption protects the passwords, messages, and bank accounts kids and families use every day, so stronger locks keep everyone's private information safe.",
+  "image_url": "/article_images/news-s6514bb9b0c182858.webp",
+  "keywords": [
+    {
+      "term": "encryption",
+      "explanation": "Math that scrambles information so only the right people can read it."
+    },
+    {
+      "term": "post-quantum cryptography",
+      "explanation": "A newer, stronger kind of encryption made to stay safe against future super-powerful computers."
+    },
+    {
+      "term": "National Security Agency",
+      "explanation": "The U.S. agency that works on secret codes and keeping the country's computer systems safe."
+    },
+    {
+      "term": "cybersecurity",
+      "explanation": "The work of keeping computers and the internet safe from hackers."
+    },
+    {
+      "term": "super calculator",
+      "explanation": "A way of describing AI as a machine that is very, very good at math."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which companies issued the joint warning?",
+      "options": [
+        "Only the NSA",
+        "Facebook and TikTok",
+        "OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon",
+        "Only Google and Apple"
+      ],
+      "correct_answer": "OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon"
+    },
+    {
+      "question": "What is encryption?",
+      "options": [
+        "A new social media app",
+        "The math that scrambles information so only the right people can read it",
+        "A kind of computer virus",
+        "A password manager sold in stores"
+      ],
+      "correct_answer": "The math that scrambles information so only the right people can read it"
+    },
+    {
+      "question": "What did the NSA warn?",
+      "options": [
+        "AI should be banned",
+        "The internet will shut down tomorrow",
+        "AI's abilities have grown so fast current cybersecurity standards may soon be outdated",
+        "All passwords have already been stolen"
+      ],
+      "correct_answer": "AI's abilities have grown so fast current cybersecurity standards may soon be outdated"
+    },
+    {
+      "question": "How did Chris Krebs describe AI?",
+      "options": [
+        "A super calculator that keeps getting better every day",
+        "A robot that can think like a person",
+        "A supercomputer from the 1980s",
+        "A new kind of lock"
+      ],
+      "correct_answer": "A super calculator that keeps getting better every day"
+    },
+    {
+      "question": "Why do experts say the danger is not immediate?",
+      "options": [
+        "The new methods would only work for the most skilled hackers with computers far more powerful than today's",
+        "The warning was a joke",
+        "AI cannot do math",
+        "No one uses encryption anymore"
+      ],
+      "correct_answer": "The new methods would only work for the most skilled hackers with computers far more powerful than today's"
+    },
+    {
+      "question": "What are companies urged to do?",
+      "options": [
+        "Move quickly to post-quantum cryptography",
+        "Delete all their passwords",
+        "Turn off their computers",
+        "Stop using the internet"
+      ],
+      "correct_answer": "Move quickly to post-quantum cryptography"
+    }
+  ],
+  "background_read": [
+    "Encryption is the math that scrambles messages and data so only the right people can read them, like a lock on a diary.",
+    "It protects everyday things such as bank accounts, passwords, and private messages.",
+    "The National Security Agency is the U.S. agency that works on secret codes and keeping the country's computer systems safe.",
+    "Post-quantum cryptography is a newer, stronger kind of encryption designed to stay safe even against future super-powerful computers."
+  ],
+  "Article_Structure": [
+    "LEAD: Big tech companies and the NSA warn that AI could one day weaken internet encryption.",
+    "KEY EVENT: A rare joint warning urges businesses to switch to stronger, post-quantum locks.",
+    "  ├─ WHO: OpenAI, Anthropic, Google, Microsoft, Apple, and Amazon; the National Security Agency; Chris Krebs.",
+    "  ├─ WHAT: AI is getting powerful enough to challenge the math behind encryption.",
+    "  └─ WHY NOW: AI abilities have grown fast, and researchers found signs of weak spots.",
+    "EVIDENCE: The NSA's own warning hours earlier; Krebs's 'super calculator' explanation.",
+    "OPEN QUESTION: How soon the threat could become real, and how fast companies will switch."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The tech companies",
+      "description": "Say businesses should move quickly toward new encryption standards."
+    },
+    {
+      "perspective": "The National Security Agency",
+      "description": "Says AI's abilities have grown so fast that current cybersecurity standards may soon be outdated."
+    },
+    {
+      "perspective": "Experts",
+      "description": "Say the danger is not immediate or widespread, and would only work for the most skilled hackers."
+    }
+  ],
+  "mined_at": "2026-12-04T11:26:27+00:00",
+  "source_published_at": "Thu, 03 Dec 2026 18:40:00 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+  "category": "News",
+  "source_word_count": 725,
+  "detail_status": "full"
+}

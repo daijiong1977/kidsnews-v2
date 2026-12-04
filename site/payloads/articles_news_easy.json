@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-03-news-1",
-      "source": "CBC World",
-      "time_ago": "Wed, 02 Dec 2026 11:00:00 EST",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 11:00:00 EST",
-      "image_url": "/article_images/news-sbd404d5022223792.webp",
-      "category": "News",
-      "title": "Stone Age People Had Friends Far Away",
-      "summary": "Long ago, a woman in France shared family DNA with a boy in Siberia. Stone Age people were linked across huge distances."
-    },
-    {
-      "id": "2026-12-03-news-2",
+      "id": "2026-12-04-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Wed, 02 Dec 2026 18:50:54 -0500",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 18:50:54 -0500",
-      "image_url": "/article_images/news-sd91735c3e7ba0b94.webp",
+      "time_ago": "Thu, 03 Dec 2026 18:55:55 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 18:55:55 -0500",
+      "image_url": "/article_images/news-sc4deed7edeb3cbcb.webp",
       "category": "News",
-      "title": "Big Storm Floods Southern California",
-      "summary": "At least 200 people were rescued after a big storm brought floods and mudslides to Southern California."
+      "title": "Nvidia Boss Faces Hard Questions About Smuggled Chips",
+      "summary": "Nvidia boss Jensen Huang told Congress that computers with banned AI chips are being smuggled to China, but lawmakers were not happy with his answers."
     },
     {
-      "id": "2026-12-03-news-3",
-      "source": "BBC News",
-      "time_ago": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "image_url": "/article_images/news-sd8cd6bcf0c38cd7e.webp",
+      "id": "2026-12-04-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Thu, 03 Dec 2026 18:40:00 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 18:40:00 -0500",
+      "image_url": "/article_images/news-s6514bb9b0c182858.webp",
       "category": "News",
-      "title": "The Strongest El Nino Ever Makes Earth Hotter",
-      "summary": "This year's El Nino is the strongest ever recorded, and it is pushing world temperatures to new highs."
+      "title": "Tech Companies Warn: AI Could One Day Crack Internet Locks",
+      "summary": "Big tech companies and the NSA warn that AI could one day weaken internet encryption, and say firms should switch to stronger locks now."
+    },
+    {
+      "id": "2026-12-04-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Thu, 03 Dec 2026 19:27:56 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 19:27:56 -0500",
+      "image_url": "/article_images/news-sf6ca264de3c5ec06.webp",
+      "category": "News",
+      "title": "Judge Pauses New Rule on Girls' School Sports in Washington",
+      "summary": "A Washington judge paused a voter-approved rule on transgender girls in girls' school sports while a legal challenge goes on."
     }
   ]
 }

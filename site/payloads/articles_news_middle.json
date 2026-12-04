@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-03-news-1",
-      "source": "CBC World",
-      "time_ago": "Wed, 02 Dec 2026 11:00:00 EST",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 11:00:00 EST",
-      "image_url": "/article_images/news-sbd404d5022223792.webp",
-      "category": "News",
-      "title": "Stone Age Social Networks Helped Humans Survive the Ice Age",
-      "summary": "A woman who lived in France 23,000 years ago shared DNA with a boy from Siberia, showing Stone Age people were connected across vast distances."
-    },
-    {
-      "id": "2026-12-03-news-2",
+      "id": "2026-12-04-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Wed, 02 Dec 2026 18:50:54 -0500",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Wed, 02 Dec 2026 18:50:54 -0500",
-      "image_url": "/article_images/news-sd91735c3e7ba0b94.webp",
+      "time_ago": "Thu, 03 Dec 2026 18:55:55 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 18:55:55 -0500",
+      "image_url": "/article_images/news-sc4deed7edeb3cbcb.webp",
       "category": "News",
-      "title": "A Powerful Storm Floods Southern California and Sparks Dramatic Rescues",
-      "summary": "At least 200 people were rescued as a powerful storm brought flooding and mudslides to Southern California."
+      "title": "Nvidia Chief Faces Tough Questions in Congress Over Smuggled Chips",
+      "summary": "Nvidia CEO Jensen Huang faced sharp questions in Congress about smuggled AI chips reaching China and his ties to a businesswoman accused of spying."
     },
     {
-      "id": "2026-12-03-news-3",
-      "source": "BBC News",
-      "time_ago": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "mined_at": "2026-12-03T20:23:51+00:00",
-      "source_published_at": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "image_url": "/article_images/news-sd8cd6bcf0c38cd7e.webp",
+      "id": "2026-12-04-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Thu, 03 Dec 2026 18:40:00 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 18:40:00 -0500",
+      "image_url": "/article_images/news-s6514bb9b0c182858.webp",
       "category": "News",
-      "title": "Record-Breaking El Nino Heats the Planet to New Highs",
-      "summary": "The strongest El Nino on record is pushing global temperatures past new highs, with flooding in Peru and drought in Central America."
+      "title": "Big Tech Companies Warn That AI Could Weaken the Locks Protecting the Internet",
+      "summary": "Tech giants and the NSA warn that powerful AI could one day challenge internet encryption, and urge companies to switch to stronger post-quantum locks now."
+    },
+    {
+      "id": "2026-12-04-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Thu, 03 Dec 2026 19:27:56 -0500",
+      "mined_at": "2026-12-04T11:26:27+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 19:27:56 -0500",
+      "image_url": "/article_images/news-sf6ca264de3c5ec06.webp",
+      "category": "News",
+      "title": "Washington Judge Pauses New Rule on Transgender Girls in School Sports",
+      "summary": "A Washington judge paused a voter-approved ban on transgender girls in girls' school sports, focusing on its requirement that all girl athletes provide medical proof of their sex assigned at birth."
     }
   ]
 }
