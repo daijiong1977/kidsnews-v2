@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-04-science-1",
-      "source": "Space.com",
-      "time_ago": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-04T11:26:27+00:00",
-      "source_published_at": "Fri, 04 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-sebf6cc23d335eb63.webp",
+      "id": "2026-12-05-science-1",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Fri, 04 Dec 2026 12:53:21 EST",
+      "mined_at": "2026-12-05T11:20:22+00:00",
+      "source_published_at": "Fri, 04 Dec 2026 12:53:21 EST",
+      "image_url": "/article_images/science-sf11542436ca8cc7d.webp",
       "category": "Science",
-      "title": "The Geminid Meteor Shower Has Begun — Look Up!",
-      "summary": "The Geminid meteor shower runs Dec 4-20 and peaks Dec 13-14, with up to 150 shooting stars an hour under dark skies."
+      "title": "Fish From the 1800s Are Still Swimming in a Montana River",
+      "summary": "Blue suckers in Montana's Missouri River can live about 130 years, scientists found by counting growth rings in tiny earstones."
     },
     {
-      "id": "2026-12-04-science-2",
-      "source": "ScienceDaily Top Environment",
-      "time_ago": "Thu, 03 Dec 2026 14:37:21 EST",
-      "mined_at": "2026-12-04T11:26:27+00:00",
-      "source_published_at": "Thu, 03 Dec 2026 14:37:21 EST",
-      "image_url": "/article_images/science-s69884ad5603e4935.webp",
+      "id": "2026-12-05-science-2",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Thu, 03 Dec 2026 09:58:39 EST",
+      "mined_at": "2026-12-05T11:20:22+00:00",
+      "source_published_at": "Thu, 03 Dec 2026 09:58:39 EST",
+      "image_url": "/article_images/science-s821680a398f69e16.webp",
       "category": "Science",
-      "title": "Eagles Hunted Baboons as Big as Early Humans, Scientists Find",
-      "summary": "Eagles killed baboons over 26 kg in Chad, twice the old size limit for eagle prey, suggesting early humans may also have feared attacks from above."
+      "title": "Your DNA Helps Shape Your Personality, a Giant Study Finds",
+      "summary": "A study of up to 1.1 million people found more than 1,000 genetic variants linked to personality, though genes explain only a small share."
     },
     {
-      "id": "2026-12-04-science-3",
-      "source": "Live Science",
-      "time_ago": "Thu, 03 Dec 2026 17:40:05 +0000",
-      "mined_at": "2026-12-04T11:26:27+00:00",
-      "source_published_at": "Thu, 03 Dec 2026 17:40:05 +0000",
-      "image_url": "/article_images/science-sfe8ebcf47a6110b9.webp",
+      "id": "2026-12-05-science-3",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Wed, 02 Dec 2026 07:58:22 EST",
+      "mined_at": "2026-12-05T11:20:22+00:00",
+      "source_published_at": "Wed, 02 Dec 2026 07:58:22 EST",
+      "image_url": "/article_images/science-s0b2ccd12724d6e7a.webp",
       "category": "Science",
-      "title": "No, AI Didn't Break Encryption — but Cryptographers Are Paying Attention",
-      "summary": "Anthropic's AI found a new way to attack the math behind future-proof encryption, but it would need a quantum computer far beyond today's, so current systems are safe."
+      "title": "The Milky Way Appears to Stare Back at Earth",
+      "summary": "A photo from Brazil frames the Milky Way above a dark lagoon so the galaxy looks like a giant eye staring back at Earth."
     }
   ]
 }

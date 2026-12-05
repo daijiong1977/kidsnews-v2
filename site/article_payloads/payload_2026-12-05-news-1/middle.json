@@ -1,0 +1,130 @@
+{
+  "title": "Cities Use Disaster Plans to Help People Keep Medicaid",
+  "summary": "Boston is treating a big change to health insurance like an emergency. The city has set up an \"incident command\" team, the same kind of system used to plan for marathons, wildfires and the COVID-19 pandemic, to help people understand new Medicaid work requirements that start on January 1. Medicaid is the government health insurance program for people with low incomes. In Massachusetts it is called MassHealth. Under the new federal law, many people on Medicaid will need to show they work, volunteer or go to school at least 80 hours a month to keep their coverage. Boston estimates that about 40,000 of its residents could be affected. The worry is not that these people no longer qualify. It is that they might lose coverage because they do not know about the new paperwork or cannot complete it. Tom Fitzgerald, the city's director of public health preparedness, is leading the effort as incident commander. The team brings together hospitals, clinics, city agencies, the mayor's office and others. They have met twice so far and plan to keep meeting every two weeks. \"We're in a planning or preparedness phase,\" Fitzgerald said, which mostly means telling the public that changes are coming. Boston is not the only city taking this approach. Portland, Oregon, set up a similar system last spring. Its public health director, Kirsten Aird, called the changes an emergency because of their large effect on people's health. The idea has spread to other cities through the Big Cities Health Coalition, a group of health officials from 36 of the country's largest metro areas. Many details are still changing because of legal challenges. The federal government has allowed states to choose a six-month period in which they can hold off on removing people who do not meet the new rules. Massachusetts is one of the states that has chosen that option. Even so, the grace period adds another layer to explain. For now, Boston's message is simple: watch the mail. If a letter about work requirements arrives, residents can call the Mayor's Health Line for free, private help in several languages. The goal, officials say, is to keep as many people as possible covered.",
+  "why_it_matters": "Health insurance helps people see a doctor when they are sick, and confusing new rules could leave thousands of families without coverage.",
+  "image_url": "/article_images/news-scbde0685cbd7c1b4.webp",
+  "keywords": [
+    {
+      "explanation": "A team that brings many groups together to plan and respond to an emergency.",
+      "term": "incident command"
+    },
+    {
+      "explanation": "A government program that pays for health care for people with low incomes.",
+      "term": "Medicaid"
+    },
+    {
+      "explanation": "The name for Medicaid in the state of Massachusetts.",
+      "term": "MassHealth"
+    },
+    {
+      "explanation": "Being ready for something before it happens.",
+      "term": "preparedness"
+    },
+    {
+      "explanation": "A group of people or organizations that work together for a shared goal.",
+      "term": "Coalition"
+    },
+    {
+      "explanation": "Extra time given before a new rule starts to be enforced.",
+      "term": "grace period"
+    }
+  ],
+  "questions": [
+    {
+      "correct_answer": "A government health insurance program for people with low incomes",
+      "options": [
+        "A government health insurance program for people with low incomes",
+        "A private company that sells medicine",
+        "A hospital in Boston",
+        "A kind of vaccine"
+      ],
+      "question": "What is Medicaid?"
+    },
+    {
+      "correct_answer": "80 hours",
+      "options": [
+        "40 hours",
+        "80 hours",
+        "20 hours",
+        "100 hours"
+      ],
+      "question": "How many hours a month must people show they work, volunteer or go to school?"
+    },
+    {
+      "correct_answer": "About 40,000",
+      "options": [
+        "About 400,000",
+        "About 4,000",
+        "About 40,000",
+        "About 400"
+      ],
+      "question": "About how many Boston residents could be affected by the new rules?"
+    },
+    {
+      "correct_answer": "MassHealth",
+      "options": [
+        "Boston Health",
+        "Medicare",
+        "MassHealth",
+        "Health Line"
+      ],
+      "question": "What is Medicaid called in Massachusetts?"
+    },
+    {
+      "correct_answer": "Portland, Oregon",
+      "options": [
+        "Los Angeles",
+        "New York",
+        "Chicago",
+        "Portland, Oregon"
+      ],
+      "question": "Which other city set up a similar system last spring?"
+    },
+    {
+      "correct_answer": "Call the Mayor's Health Line",
+      "options": [
+        "Stop going to the doctor",
+        "Move to another state",
+        "Call the Mayor's Health Line",
+        "Ignore the letter"
+      ],
+      "question": "What should Boston residents do if a letter about work requirements arrives?"
+    }
+  ],
+  "background_read": [
+    "Medicaid is a government health insurance program for people with low incomes, and each state runs its own version of it.",
+    "An incident command team is a way to organize many different groups, such as hospitals, clinics and city offices, so they can plan and act together.",
+    "Cities use this system for big events and disasters, and now some are using it to help residents understand a major change in health insurance rules.",
+    "The goal is to make sure people get clear answers and do not lose their coverage because of confusing paperwork."
+  ],
+  "Article_Structure": [
+    "LEAD: Boston sets up an incident command team to help residents keep their Medicaid coverage",
+    "KEY EVENT: New Medicaid work requirements start on January 1",
+    "  ├─ WHO: About 40,000 Boston residents could be affected",
+    "  ├─ WHAT: People must show 80 hours a month of work, volunteering or school",
+    "  └─ RISK: People may lose coverage because of confusing paperwork",
+    "EVIDENCE: Portland set up a similar system, and the idea spread through the Big Cities Health Coalition",
+    "OPEN QUESTION: Many details are still changing because of legal challenges"
+  ],
+  "perspectives": [
+    {
+      "description": "The team is in a planning phase, mostly telling the public that changes are coming.",
+      "perspective": "Tom Fitzgerald, the city's director of public health preparedness"
+    },
+    {
+      "description": "Calls the changes an emergency because of their large effect on people's health.",
+      "perspective": "Kirsten Aird, Portland's public health director"
+    },
+    {
+      "description": "The goal is to keep as many people as possible covered.",
+      "perspective": "City officials"
+    }
+  ],
+  "mined_at": "2026-12-05T11:20:22+00:00",
+  "source_published_at": "Sat, 05 Dec 2026 05:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+  "category": "News",
+  "source_word_count": 1297,
+  "detail_status": "full"
+}
