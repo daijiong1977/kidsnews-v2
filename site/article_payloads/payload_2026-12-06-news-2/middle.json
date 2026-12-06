@@ -1,0 +1,123 @@
+{
+  "title": "Judge Cancels Policy That Could Have Detained Refugees Waiting for Green Cards",
+  "summary": "A federal judge in Boston has struck down a government policy that could have put tens of thousands of refugees in detention, even though they were living in the United States legally.\n\nThe policy, announced in February by the Department of Homeland Security, said refugees applying for a green card had to return to federal custody one year after arriving in the U.S., so officials could review their applications. A green card is the document that lets someone live and work in the country permanently.\n\nOn Friday, U.S. District Judge Richard Stearns ruled that the policy was against the law and cancelled it. He pointed to the Refugee Act of 1980, the law that set the rules for welcoming refugees, and said the government had never before read that law as permission to detain refugees while they waited for permanent residency. \"The new policy adopted by the Government is contrary to law and must be vacated,\" he wrote.\n\nThe case was brought by six refugees and two groups that help refugees settle in New England. The court had already paused the policy in March while the case went on.\n\nJeff Thielman, who leads the International Institute of New England, one of the groups in the case, said he was grateful the court blocked what he called a \"cruel, illogical policy.\" Rabbi James Greene, who leads Jewish Family Service of Western Massachusetts, said families had been coming to his group in fear since the policy was announced.\n\nThe government had argued that refugee admission was \"conditional\" and that a return to custody after one year was needed to check each person again and protect public safety. A Homeland Security spokesperson did not immediately respond to a request for comment.",
+  "why_it_matters": "The ruling decides whether people who came to the United States for safety can stay free with their families while they wait for the papers that let them live here for good.",
+  "image_url": "/article_images/news-s1e27ce5d65365837.webp",
+  "keywords": [
+    {
+      "term": "detention",
+      "explanation": "Being held in a locked place by the government while officials decide what happens next."
+    },
+    {
+      "term": "permanent residency",
+      "explanation": "The right to live in a country for good, not just for a visit."
+    },
+    {
+      "term": "vacated",
+      "explanation": "Cancelled by a judge, so it no longer counts as law."
+    },
+    {
+      "term": "Refugee Act",
+      "explanation": "The 1980 U.S. law that sets the rules for welcoming refugees."
+    },
+    {
+      "term": "conditional",
+      "explanation": "Something that is only true if certain rules are met."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the judge in Boston do?",
+      "options": [
+        "He closed the Boston courthouse",
+        "He gave green cards to six refugees",
+        "He cancelled the policy",
+        "He wrote a new immigration law"
+      ],
+      "correct_answer": "He cancelled the policy"
+    },
+    {
+      "question": "What did the policy say refugees had to do one year after arriving?",
+      "options": [
+        "Leave the United States",
+        "Return to federal custody",
+        "Pay a large fine",
+        "Move to Boston"
+      ],
+      "correct_answer": "Return to federal custody"
+    },
+    {
+      "question": "What is a green card?",
+      "options": [
+        "A card for free school meals",
+        "A ticket for a bus to New England",
+        "A passport from another country",
+        "A document that lets a person live and work in the U.S. permanently"
+      ],
+      "correct_answer": "A document that lets a person live and work in the U.S. permanently"
+    },
+    {
+      "question": "Which law did the judge point to?",
+      "options": [
+        "The Boston Court Act",
+        "The Homeland Security Act",
+        "The Green Card Act of 2001",
+        "The Refugee Act of 1980"
+      ],
+      "correct_answer": "The Refugee Act of 1980"
+    },
+    {
+      "question": "Who brought the case?",
+      "options": [
+        "The Boston city council",
+        "The Department of Homeland Security",
+        "Six refugees and two groups that help refugees",
+        "Six judges from New England"
+      ],
+      "correct_answer": "Six refugees and two groups that help refugees"
+    },
+    {
+      "question": "What did the government say the policy was needed for?",
+      "options": [
+        "To stop refugees from working",
+        "To check people again and protect public safety",
+        "To build new courthouses",
+        "To close the border with Canada"
+      ],
+      "correct_answer": "To check people again and protect public safety"
+    }
+  ],
+  "background_read": [
+    "A refugee is a person who had to leave their home country because it was not safe for them, and who was allowed to come to the United States.",
+    "A green card is the document that lets a person live and work in the country for good, and refugees usually apply for one after they arrive.",
+    "When the government and other groups disagree about what a law means, a federal judge can be asked to decide, and the judge's ruling can cancel a government policy.",
+    "In this case, the question was whether refugees waiting for a green card could be sent back into custody while they waited."
+  ],
+  "Article_Structure": [
+    "LEAD: A federal judge in Boston cancels a policy that could have detained refugees waiting for green cards.",
+    "KEY EVENT: Judge Richard Stearns rules the policy breaks the law.",
+    "  ├─ WHO: Six refugees and two refugee aid groups brought the case; the Department of Homeland Security defended the policy.",
+    "  ├─ WHEN: The policy was announced in February and paused in March; the ruling came on Friday.",
+    "  ├─ WHAT THE POLICY SAID: Refugees applying for green cards had to return to federal custody one year after arriving.",
+    "  └─ WHY IT WAS STRUCK DOWN: The judge said the Refugee Act of 1980 was never read as permission to detain refugees waiting for residency.",
+    "EVIDENCE: The judge's written words and the aid groups' statements of relief.",
+    "OPEN QUESTION: What the government will do next, since its spokesperson did not immediately respond."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The refugee aid groups",
+      "description": "They say the policy was cruel and illogical, and that families lived in fear while it stood."
+    },
+    {
+      "perspective": "The government",
+      "description": "It says refugee admission is conditional and that a return to custody after one year was needed to check people again and protect public safety."
+    }
+  ],
+  "mined_at": "2026-12-06T14:23:29+00:00",
+  "source_published_at": "Sat, 05 Dec 2026 11:49:09 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+  "category": "News",
+  "source_word_count": 539,
+  "detail_status": "full"
+}

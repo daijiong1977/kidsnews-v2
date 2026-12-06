@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-05-news-1",
-      "source": "NPR World",
-      "time_ago": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-scbde0685cbd7c1b4.webp",
+      "id": "2026-12-06-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 05 Dec 2026 14:12:06 -0500",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 14:12:06 -0500",
+      "image_url": "/article_images/news-s7dcec74ddb486a86.webp",
       "category": "News",
-      "title": "Boston Uses a Disaster Team to Help People Keep Health Insurance",
-      "summary": "Boston set up a special team to help about 40,000 people understand new Medicaid work rules starting January 1."
+      "title": "Does This Weed Killer Cause Cancer? Scientists Disagree",
+      "summary": "New draft reports say glyphosate may cause cancer, but the evidence is small and mixed, and agencies still disagree."
     },
     {
-      "id": "2026-12-05-news-2",
-      "source": "NPR World",
-      "time_ago": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-s051e2cb6a706a576.webp",
+      "id": "2026-12-06-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 05 Dec 2026 11:49:09 -0500",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 11:49:09 -0500",
+      "image_url": "/article_images/news-s1e27ce5d65365837.webp",
       "category": "News",
-      "title": "A Man Was Sent to the Wrong Country",
-      "summary": "A man from Nicaragua was sent to the Central African Republic even though his paperwork said Mexico."
+      "title": "Judge Stops Rule That Could Have Locked Up Refugees",
+      "summary": "A judge in Boston has cancelled a rule that would have sent refugees waiting for green cards back into custody after one year."
     },
     {
-      "id": "2026-12-05-news-3",
-      "source": "NPR World",
-      "time_ago": "Fri, 04 Dec 2026 15:55:52 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Fri, 04 Dec 2026 15:55:52 -0500",
-      "image_url": "/article_images/news-s8a9f445f04e9acc8.webp",
+      "id": "2026-12-06-news-3",
+      "source": "CBC World",
+      "time_ago": "Sat, 05 Dec 2026 04:00:00 EST",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 04:00:00 EST",
+      "image_url": "/article_images/news-s0be57575ce91b1f9.webp",
       "category": "News",
-      "title": "Judge Lets Kennedy Center Close for Repairs",
-      "summary": "A judge ruled the Kennedy Center's main building can close for two years of repairs, and said it cannot be renamed or torn down."
+      "title": "Canada Pitches Its Case on Tariffs at Disneyland",
+      "summary": "Canada hosted U.S. state politicians at a Disneyland brewery to argue that Trump's tariffs hurt both countries."
     }
   ]
 }

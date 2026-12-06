@@ -1,0 +1,122 @@
+{
+  "title": "Does This Weed Killer Cause Cancer? Scientists Disagree",
+  "summary": "Does the world's most used weed killer cause cancer? Scientists still disagree.\n\nGlyphosate kills weeds and grass, and farmers spray it on fields of soybeans, corn, wheat and cotton. Monsanto made it in 1974, and it went into the weed killer Roundup. Since 2022, home garden Roundup no longer has glyphosate in it.\n\nScientists have split over the chemical for at least twenty years. In 2015, the World Health Organization's cancer group called it \"probably carcinogenic to humans.\" But in 2017, the U.S. Environmental Protection Agency said it was \"not likely to be carcinogenic to humans\" when used as told.\n\nNow scientists at the National Institutes of Health have written three papers, not yet checked by other scientists. They say glyphosate \"may be a human carcinogen,\" but the effects were small and not the same in every study. They worried most about farm workers.\n\n\"It's OK for the science to be unsettled,\" said Jess Steier, a public health expert. The EPA must look at the chemical again, with a new review expected in early 2027.",
+  "why_it_matters": "The food on your plate grows on farms where weed killers are sprayed, so knowing what scientists think about them helps you understand how food is grown.",
+  "image_url": "/article_images/news-s7dcec74ddb486a86.webp",
+  "keywords": [
+    {
+      "term": "Glyphosate",
+      "explanation": "The chemical in some weed killers that farmers spray on fields."
+    },
+    {
+      "term": "carcinogenic",
+      "explanation": "Something that may cause cancer."
+    },
+    {
+      "term": "Roundup",
+      "explanation": "A weed killer that used to contain glyphosate."
+    },
+    {
+      "term": "soybeans",
+      "explanation": "A crop grown for food, with beans that grow in pods."
+    },
+    {
+      "term": "farm workers",
+      "explanation": "People whose job is to work on farms."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What does glyphosate do?",
+      "options": [
+        "It kills weeds and grass.",
+        "It helps rain fall on fields.",
+        "It keeps insects away from fruit.",
+        "It makes crops grow taller overnight."
+      ],
+      "correct_answer": "It kills weeds and grass."
+    },
+    {
+      "question": "Which crops do farmers spray glyphosate on?",
+      "options": [
+        "Rice, oats and barley only",
+        "Soybeans, corn, wheat and cotton",
+        "Potatoes, carrots and onions",
+        "Apples, oranges and grapes"
+      ],
+      "correct_answer": "Soybeans, corn, wheat and cotton"
+    },
+    {
+      "question": "What did the World Health Organization's cancer group say about glyphosate in 2015?",
+      "options": [
+        "It is safe for everyone to drink.",
+        "It is probably carcinogenic to humans.",
+        "It only harms insects.",
+        "It should never be studied again."
+      ],
+      "correct_answer": "It is probably carcinogenic to humans."
+    },
+    {
+      "question": "What did the U.S. Environmental Protection Agency say about glyphosate in 2017?",
+      "options": [
+        "It should be banned from all farms at once.",
+        "It is the same as plain water.",
+        "It was not likely to be carcinogenic to humans when used as told.",
+        "It causes cancer in every person who touches it."
+      ],
+      "correct_answer": "It was not likely to be carcinogenic to humans when used as told."
+    },
+    {
+      "question": "What did the National Institutes of Health scientists say in their three papers?",
+      "options": [
+        "Glyphosate has no effect on anyone at all.",
+        "Glyphosate is proven to cause cancer in all people.",
+        "Glyphosate may be a human carcinogen, but the effects were small.",
+        "Glyphosate only affects garden plants."
+      ],
+      "correct_answer": "Glyphosate may be a human carcinogen, but the effects were small."
+    },
+    {
+      "question": "Who did the scientists worry about most?",
+      "options": [
+        "Office workers in big cities",
+        "Farm workers",
+        "Children who stay indoors",
+        "People who never go outside"
+      ],
+      "correct_answer": "Farm workers"
+    }
+  ],
+  "background_read": [
+    "Glyphosate is a chemical that kills weeds and grass so crops can grow better.",
+    "Farmers spray it on fields of crops such as soybeans, corn, wheat and cotton.",
+    "Scientists study chemicals like this to learn whether they can harm people's health, and different groups of scientists have reached different answers about glyphosate."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at the World Health Organization's cancer group, the U.S. Environmental Protection Agency and the National Institutes of Health, and public health expert Jess Steier.",
+    "WHAT: Scientists disagree about whether glyphosate, the world's most used weed killer, causes cancer.",
+    "WHERE: On farms in fields of soybeans, corn, wheat and cotton, and in science studies.",
+    "WHY: New papers from the National Institutes of Health say glyphosate may be a human carcinogen, while earlier groups gave different answers."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The World Health Organization's cancer group",
+      "description": "Called glyphosate probably carcinogenic to humans."
+    },
+    {
+      "perspective": "The U.S. Environmental Protection Agency",
+      "description": "Said glyphosate was not likely to be carcinogenic to humans when used as told."
+    },
+    {
+      "perspective": "Scientists at the National Institutes of Health",
+      "description": "Said glyphosate may be a human carcinogen, but the effects were small and not the same in every study."
+    }
+  ],
+  "mined_at": "2026-12-06T14:23:29+00:00",
+  "source_published_at": "Sat, 05 Dec 2026 14:12:06 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/health/does-this-weed-killer-cause-cancer-answering-questions-on-glyphosate-after-new-scientific-reports",
+  "category": "News",
+  "source_word_count": 580,
+  "detail_status": "full"
+}

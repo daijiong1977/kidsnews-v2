@@ -1,0 +1,114 @@
+{
+  "title": "Engineers Plug a Power Plant Into an Underwater Volcano",
+  "summary": "Three hundred miles off the coast of Oregon, deep under the sea, sits an active volcano called Axial Seamount. On September 27, engineers did something no one had tried before: they plugged a power plant into it to make electricity.\n\nThe volcano rises about 2,300 feet above the sea floor. Seawater seeps into cracks, gets super-hot from magma below, and shoots back out through openings called hydrothermal vents.\n\nThe team's three-ton machine, named Adélie, turns that heat into electricity right on the sea floor. Instead of piping hot water up to the surface, it sends electricity to land through undersea cables.\n\nIt was not easy. The crew worked from the research ship Ocean Guardian for nearly three weeks. They even lost contact with Adélie as it sank, but lowered it anyway and used a robot submarine to plug it in.\n\nInside Adélie, hot water warmed a second fluid until it turned to vapour. The vapour drove a turbine that spun at 26,000 revolutions per minute, making electricity.\n\nScientists say undersea vents could one day support 1,000 gigawatts of power, but that number is highly uncertain.",
+  "why_it_matters": "If heat from under the sea can make electricity, it could one day help power the lights and devices in your home.",
+  "image_url": "/article_images/science-s74cd194a9716337f.webp",
+  "keywords": [
+    {
+      "term": "hydrothermal vents",
+      "explanation": "Hydrothermal vents are openings in the sea floor where super-hot water shoots back out."
+    },
+    {
+      "term": "magma",
+      "explanation": "Magma is hot melted rock deep below the ground that heats the water around it."
+    },
+    {
+      "term": "turbine",
+      "explanation": "A turbine is a machine with spinning blades that turns moving vapour into electricity."
+    },
+    {
+      "term": "vapour",
+      "explanation": "Vapour is a gas made when a liquid gets hot enough to turn into a misty form."
+    },
+    {
+      "term": "gigawatts",
+      "explanation": "Gigawatts measure a very large amount of electric power."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where is the underwater volcano Axial Seamount?",
+      "options": [
+        "Off the coast of Florida",
+        "In the middle of the Atlantic Ocean",
+        "Near the coast of Japan",
+        "Three hundred miles off the coast of Oregon"
+      ],
+      "correct_answer": "Three hundred miles off the coast of Oregon"
+    },
+    {
+      "question": "What is the name of the machine the engineers plugged into the volcano?",
+      "options": [
+        "Magma One",
+        "Axial",
+        "Ocean Guardian",
+        "Adélie"
+      ],
+      "correct_answer": "Adélie"
+    },
+    {
+      "question": "How does the volcano make the seawater hot?",
+      "options": [
+        "The machine heats the water with fire",
+        "Hot rocks fall from the sky",
+        "Seawater seeps into cracks and gets heated by magma below",
+        "The sun warms the sea floor"
+      ],
+      "correct_answer": "Seawater seeps into cracks and gets heated by magma below"
+    },
+    {
+      "question": "How does Adélie send its electricity to land?",
+      "options": [
+        "By radio signals",
+        "Through pipes of hot water",
+        "By carrying it in boats",
+        "Through undersea cables"
+      ],
+      "correct_answer": "Through undersea cables"
+    },
+    {
+      "question": "How fast did the turbine inside Adélie spin?",
+      "options": [
+        "26,000 revolutions per minute",
+        "300 revolutions per minute",
+        "2,300 revolutions per minute",
+        "1,000 revolutions per minute"
+      ],
+      "correct_answer": "26,000 revolutions per minute"
+    },
+    {
+      "question": "What problem did the crew face while lowering Adélie?",
+      "options": [
+        "They lost contact with it as it sank",
+        "The cables broke in half",
+        "The volcano erupted",
+        "It caught fire on the ship"
+      ],
+      "correct_answer": "They lost contact with it as it sank"
+    }
+  ],
+  "background_read": [
+    "A volcano is an opening in the ground where hot melted rock, called magma, sits deep below.",
+    "Under the sea, cold water seeps into cracks in the rock, heats up, and shoots back out through openings called hydrothermal vents.",
+    "Engineers can use that heat to make electricity, just as a power plant on land uses heat to spin machines that make power."
+  ],
+  "Article_Structure": [
+    "WHO: Engineers working from the research ship Ocean Guardian, using a robot submarine.",
+    "WHAT: They plugged a three-ton machine called Adélie into an underwater volcano to make electricity for the first time.",
+    "WHERE: At Axial Seamount, an active volcano deep under the sea, three hundred miles off the coast of Oregon.",
+    "WHY: To test whether heat from undersea volcano vents can be turned into electricity that powers homes on land."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Scientists",
+      "description": "They say undersea vents could one day support 1,000 gigawatts of power, but that number is highly uncertain."
+    }
+  ],
+  "mined_at": "2026-12-06T14:23:29+00:00",
+  "source_published_at": "Fri, 04 Dec 2026 21:06:35 +0000",
+  "source_name": "Popular Mechanics",
+  "source_url": "https://www.popularmechanics.com/science/energy/a74612651/scientists-plugged-a-power-plant-into-an-underwater-volcano/",
+  "category": "Science",
+  "source_word_count": 885,
+  "detail_status": "full"
+}

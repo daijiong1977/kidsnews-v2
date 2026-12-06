@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-05-news-1",
-      "source": "NPR World",
-      "time_ago": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-scbde0685cbd7c1b4.webp",
+      "id": "2026-12-06-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 05 Dec 2026 14:12:06 -0500",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 14:12:06 -0500",
+      "image_url": "/article_images/news-s7dcec74ddb486a86.webp",
       "category": "News",
-      "title": "Cities Use Disaster Plans to Help People Keep Medicaid",
-      "summary": "Boston has set up a disaster-style response team to help about 40,000 residents understand new Medicaid work requirements starting January 1."
+      "title": "Does This Common Weed Killer Cause Cancer? Scientists Still Disagree",
+      "summary": "New draft reports from U.S. government scientists say glyphosate may cause cancer in humans, but the evidence is small and mixed, and agencies still disagree."
     },
     {
-      "id": "2026-12-05-news-2",
-      "source": "NPR World",
-      "time_ago": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-s051e2cb6a706a576.webp",
+      "id": "2026-12-06-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Sat, 05 Dec 2026 11:49:09 -0500",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 11:49:09 -0500",
+      "image_url": "/article_images/news-s1e27ce5d65365837.webp",
       "category": "News",
-      "title": "Deported to the Wrong Country, a Man's Case Reaches the Courts",
-      "summary": "A man from Nicaragua was sent to the Central African Republic even though his paperwork said Mexico, and his case is now part of a Supreme Court debate."
+      "title": "Judge Cancels Policy That Could Have Detained Refugees Waiting for Green Cards",
+      "summary": "A federal judge in Boston has cancelled a policy that would have sent refugees applying for green cards back into federal custody after one year in the U.S., ruling it breaks the law."
     },
     {
-      "id": "2026-12-05-news-3",
-      "source": "NPR World",
-      "time_ago": "Fri, 04 Dec 2026 15:55:52 -0500",
-      "mined_at": "2026-12-05T11:20:22+00:00",
-      "source_published_at": "Fri, 04 Dec 2026 15:55:52 -0500",
-      "image_url": "/article_images/news-s8a9f445f04e9acc8.webp",
+      "id": "2026-12-06-news-3",
+      "source": "CBC World",
+      "time_ago": "Sat, 05 Dec 2026 04:00:00 EST",
+      "mined_at": "2026-12-06T14:23:29+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 04:00:00 EST",
+      "image_url": "/article_images/news-s0be57575ce91b1f9.webp",
       "category": "News",
-      "title": "Judge Allows Kennedy Center to Close for Two Years of Repairs",
-      "summary": "A judge ruled the Kennedy Center's main building can close for two years of renovations, while confirming it cannot be renamed or demolished."
+      "title": "Canada Makes Its Case Against Tariffs, Over Maple Syrup at Disneyland",
+      "summary": "Canada hosted U.S. state politicians at a Disneyland brew pub, handing out maple syrup and fact sheets to argue that Trump's tariffs hurt both countries."
     }
   ]
 }
