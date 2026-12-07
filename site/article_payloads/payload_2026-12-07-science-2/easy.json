@@ -1,0 +1,109 @@
+{
+  "title": "A New Material Could Make Solar Panels Work Better",
+  "summary": "Solar panels turn sunlight into power, but they waste a lot of it. Inside a solar cell, sunlight frees tiny charged bits called electrons, leaving behind gaps called holes. The cell must collect these charges before they snap back together and disappear, a wasteful process called recombination.\n\nNow scientists led by the University of Oxford have found a material that may break that rule. It is called bismuth sulfide, and their work was published in the journal Nature. Its special structure lets it soak up light strongly while keeping charges alive much longer.\n\nTo study it, the team shone short laser pulses on thin layers of the material and tracked the charges, from room temperature down to near absolute zero. Calculations by Professor Marina Filip's group at Oxford helped explain the trick: the material has two close pathways, and the lower one acts like a safe store sheltering charges from vanishing quickly.\n\nAt room temperature, the team thinks this cuts charge loss by about 75 percent. Longer-lived charges could lead to better solar panels, and fuel from sunlight.",
+  "why_it_matters": "Better solar panels could one day give your home cleaner power from sunlight.",
+  "image_url": "/article_images/science-s30d364db09799fc6.webp",
+  "keywords": [
+    {
+      "term": "electrons",
+      "explanation": "Tiny charged bits inside atoms that can carry power."
+    },
+    {
+      "term": "recombination",
+      "explanation": "When freed charges snap back together and their energy is wasted."
+    },
+    {
+      "term": "bismuth sulfide",
+      "explanation": "A material that soaks up light strongly and keeps charges alive longer."
+    },
+    {
+      "term": "laser pulses",
+      "explanation": "Short bursts of bright laser light used to study the material."
+    },
+    {
+      "term": "absolute zero",
+      "explanation": "The coldest temperature possible, where almost all movement stops."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do solar panels turn into power?",
+      "options": [
+        "Sunlight",
+        "Wind",
+        "Water",
+        "Heat from the ground"
+      ],
+      "correct_answer": "Sunlight"
+    },
+    {
+      "question": "What is recombination?",
+      "options": [
+        "Electrons leaving a panel",
+        "Sunlight turning into heat",
+        "A laser heating a panel",
+        "Charges snapping back together and disappearing"
+      ],
+      "correct_answer": "Charges snapping back together and disappearing"
+    },
+    {
+      "question": "What is the new material called?",
+      "options": [
+        "Silicon",
+        "Fusion",
+        "Bismuth sulfide",
+        "Plasma"
+      ],
+      "correct_answer": "Bismuth sulfide"
+    },
+    {
+      "question": "Which university led the scientists?",
+      "options": [
+        "Harvard",
+        "MIT",
+        "The University of Oxford",
+        "EPFL"
+      ],
+      "correct_answer": "The University of Oxford"
+    },
+    {
+      "question": "Where was their work published?",
+      "options": [
+        "On television",
+        "In the journal Nature",
+        "In a storybook",
+        "In a newspaper"
+      ],
+      "correct_answer": "In the journal Nature"
+    },
+    {
+      "question": "By about how much does the material cut charge loss at room temperature?",
+      "options": [
+        "About 75 percent",
+        "About 100 percent",
+        "About 10 percent",
+        "About 25 percent"
+      ],
+      "correct_answer": "About 75 percent"
+    }
+  ],
+  "background_read": [
+    "Solar panels turn sunlight into power, but they waste a lot of it when freed charges snap back together and disappear.",
+    "Scientists test new materials by shining short bursts of laser light on them and tracking the charges.",
+    "A material that keeps charges alive longer could lead to better solar panels."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists led by the University of Oxford, with Professor Marina Filip's group.",
+    "WHAT: They found a material, bismuth sulfide, that may make solar panels work better.",
+    "WHERE: At the University of Oxford, studying thin layers of the material.",
+    "WHY: Solar panels waste a lot of sunlight when charges snap back together, and this material keeps charges alive much longer."
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-07T14:13:16+00:00",
+  "source_published_at": "Wed, 02 Dec 2026 22:23:42 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+  "category": "Science",
+  "source_word_count": 723,
+  "detail_status": "full"
+}

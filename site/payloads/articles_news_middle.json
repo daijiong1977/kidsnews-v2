@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-06-news-1",
-      "source": "PBS NewsHour",
-      "time_ago": "Sat, 05 Dec 2026 14:12:06 -0500",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 14:12:06 -0500",
-      "image_url": "/article_images/news-s7dcec74ddb486a86.webp",
+      "id": "2026-12-07-news-1",
+      "source": "BBC News",
+      "time_ago": "Mon, 07 Dec 2026 07:39:15 GMT",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 07:39:15 GMT",
+      "image_url": "/article_images/news-s9ddf6a8b1a0dacab.webp",
       "category": "News",
-      "title": "Does This Common Weed Killer Cause Cancer? Scientists Still Disagree",
-      "summary": "New draft reports from U.S. government scientists say glyphosate may cause cancer in humans, but the evidence is small and mixed, and agencies still disagree."
+      "title": "The Search for Flight MH370 Begins Again",
+      "summary": "The search for missing flight MH370 has resumed in the southern Indian Ocean, led by Ocean Infinity, as families hope the 12-year-old mystery will finally be solved."
     },
     {
-      "id": "2026-12-06-news-2",
+      "id": "2026-12-07-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Sat, 05 Dec 2026 11:49:09 -0500",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 11:49:09 -0500",
-      "image_url": "/article_images/news-s1e27ce5d65365837.webp",
+      "time_ago": "Sun, 06 Dec 2026 15:45:04 -0500",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Sun, 06 Dec 2026 15:45:04 -0500",
+      "image_url": "/article_images/news-scb30d361e4adc2b5.webp",
       "category": "News",
-      "title": "Judge Cancels Policy That Could Have Detained Refugees Waiting for Green Cards",
-      "summary": "A federal judge in Boston has cancelled a policy that would have sent refugees applying for green cards back into federal custody after one year in the U.S., ruling it breaks the law."
+      "title": "A Powerful Tornado Tears Through a Small Arkansas City",
+      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging more than 200 buildings and injuring at least 25 people. No deaths were reported."
     },
     {
-      "id": "2026-12-06-news-3",
-      "source": "CBC World",
-      "time_ago": "Sat, 05 Dec 2026 04:00:00 EST",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 04:00:00 EST",
-      "image_url": "/article_images/news-s0be57575ce91b1f9.webp",
+      "id": "2026-12-07-news-3",
+      "source": "NPR World",
+      "time_ago": "Sat, 05 Dec 2026 13:25:34 -0500",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 13:25:34 -0500",
+      "image_url": "/article_images/news-s01ab6a0f07a8e0aa.webp",
       "category": "News",
-      "title": "Canada Makes Its Case Against Tariffs, Over Maple Syrup at Disneyland",
-      "summary": "Canada hosted U.S. state politicians at a Disneyland brew pub, handing out maple syrup and fact sheets to argue that Trump's tariffs hurt both countries."
+      "title": "Billie Holiday Receives a Pardon, Nearly 80 Years Later",
+      "summary": "President Trump posthumously pardoned jazz legend Billie Holiday for a 1947 drug conviction, and also pardoned the late boxer Joe Louis, as part of a week of clemency grants."
     }
   ]
 }

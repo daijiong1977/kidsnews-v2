@@ -1,0 +1,109 @@
+{
+  "title": "Scientists Crack a 44-Year-Old Fusion Puzzle",
+  "summary": "The Sun makes energy by squeezing tiny atoms together. This is called nuclear fusion. To make it work on Earth, scientists must heat a gas until it becomes plasma, a super-hot, electrically charged state of matter. Keeping that plasma hot and steady is hard.\n\nOne machine that tries to do this is the tokamak, a doughnut-shaped ring that uses strong magnets to hold the plasma in place. But swirling turbulence lets heat escape, like steam from a pot. In 1982, scientists found that when heating power passes a certain level, the turbulence near the plasma's edge calms down, and the plasma holds its heat better. They call this change the switch from low confinement (L-mode) to high confinement (H-mode).\n\nNow scientists at EPFL's Swiss Plasma Center, led by Brenno De Lucca, have built a new theory that explains how much heating power the switch needs. Their model says ITER, the world's biggest fusion project, would need at least 43 megawatts, less than its planned 73, while SPARC would need at least 26, a little more than its planned 25.",
+  "why_it_matters": "It brings us closer to clean energy like the Sun's, which could one day power your home.",
+  "image_url": "/article_images/science-s72e6d83a45890368.webp",
+  "keywords": [
+    {
+      "term": "nuclear fusion",
+      "explanation": "Joining tiny atoms together to make energy, like the Sun does."
+    },
+    {
+      "term": "plasma",
+      "explanation": "A super-hot gas that carries an electric charge."
+    },
+    {
+      "term": "tokamak",
+      "explanation": "A doughnut-shaped machine that uses magnets to hold hot plasma in place."
+    },
+    {
+      "term": "turbulence",
+      "explanation": "Wild swirling movement that lets heat escape."
+    },
+    {
+      "term": "confinement",
+      "explanation": "Keeping the hot plasma held in place so it stays hot."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How does the Sun make energy?",
+      "options": [
+        "By burning coal",
+        "By squeezing tiny atoms together",
+        "By spinning magnets",
+        "By cooling gas"
+      ],
+      "correct_answer": "By squeezing tiny atoms together"
+    },
+    {
+      "question": "What is plasma?",
+      "options": [
+        "A kind of magnet",
+        "A super-hot, electrically charged state of matter",
+        "A doughnut-shaped ring",
+        "A cold gas"
+      ],
+      "correct_answer": "A super-hot, electrically charged state of matter"
+    },
+    {
+      "question": "What shape is a tokamak?",
+      "options": [
+        "Flat",
+        "Triangular",
+        "Square",
+        "Doughnut-shaped"
+      ],
+      "correct_answer": "Doughnut-shaped"
+    },
+    {
+      "question": "What did scientists find in 1982?",
+      "options": [
+        "When heating power passes a certain level, the turbulence near the plasma's edge calms down",
+        "Plasma freezes when it gets hot",
+        "Magnets break in a tokamak",
+        "The Sun stops shining"
+      ],
+      "correct_answer": "When heating power passes a certain level, the turbulence near the plasma's edge calms down"
+    },
+    {
+      "question": "What is the switch from L-mode to H-mode?",
+      "options": [
+        "From low confinement to high confinement",
+        "From hot to cold",
+        "From the Sun to the Earth",
+        "From plasma to gas"
+      ],
+      "correct_answer": "From low confinement to high confinement"
+    },
+    {
+      "question": "How much heating power would ITER need, according to the new model?",
+      "options": [
+        "25 megawatts",
+        "73 megawatts",
+        "26 megawatts",
+        "At least 43 megawatts"
+      ],
+      "correct_answer": "At least 43 megawatts"
+    }
+  ],
+  "background_read": [
+    "The Sun makes energy by squeezing tiny atoms together, and scientists want to do the same thing on Earth.",
+    "To do it, they heat a gas until it becomes plasma, a super-hot state of matter.",
+    "Big machines called tokamaks use strong magnets to hold the plasma, but swirling turbulence lets heat escape."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at EPFL's Swiss Plasma Center, led by Brenno De Lucca.",
+    "WHAT: They built a new theory that explains how much heating power is needed to switch plasma from low confinement to high confinement.",
+    "WHERE: At EPFL's Swiss Plasma Center, for fusion machines like ITER and SPARC.",
+    "WHY: Keeping plasma hot and steady is hard because swirling turbulence lets heat escape, and the new theory helps fusion machines work better."
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-07T14:13:16+00:00",
+  "source_published_at": "Sat, 05 Dec 2026 16:29:51 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+  "category": "Science",
+  "source_word_count": 761,
+  "detail_status": "full"
+}

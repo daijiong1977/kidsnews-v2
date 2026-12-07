@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-06-news-1",
-      "source": "PBS NewsHour",
-      "time_ago": "Sat, 05 Dec 2026 14:12:06 -0500",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 14:12:06 -0500",
-      "image_url": "/article_images/news-s7dcec74ddb486a86.webp",
+      "id": "2026-12-07-news-1",
+      "source": "BBC News",
+      "time_ago": "Mon, 07 Dec 2026 07:39:15 GMT",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 07:39:15 GMT",
+      "image_url": "/article_images/news-s9ddf6a8b1a0dacab.webp",
       "category": "News",
-      "title": "Does This Weed Killer Cause Cancer? Scientists Disagree",
-      "summary": "New draft reports say glyphosate may cause cancer, but the evidence is small and mixed, and agencies still disagree."
+      "title": "The Search for Flight MH370 Starts Again",
+      "summary": "The search for missing flight MH370 has started again in the southern Indian Ocean. Families hope the new search will finally bring answers."
     },
     {
-      "id": "2026-12-06-news-2",
+      "id": "2026-12-07-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Sat, 05 Dec 2026 11:49:09 -0500",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 11:49:09 -0500",
-      "image_url": "/article_images/news-s1e27ce5d65365837.webp",
+      "time_ago": "Sun, 06 Dec 2026 15:45:04 -0500",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Sun, 06 Dec 2026 15:45:04 -0500",
+      "image_url": "/article_images/news-scb30d361e4adc2b5.webp",
       "category": "News",
-      "title": "Judge Stops Rule That Could Have Locked Up Refugees",
-      "summary": "A judge in Boston has cancelled a rule that would have sent refugees waiting for green cards back into custody after one year."
+      "title": "A Strong Tornado Hits a Small City in Arkansas",
+      "summary": "A strong EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging more than 200 buildings and injuring at least 25 people. No one was killed."
     },
     {
-      "id": "2026-12-06-news-3",
-      "source": "CBC World",
-      "time_ago": "Sat, 05 Dec 2026 04:00:00 EST",
-      "mined_at": "2026-12-06T14:23:29+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 04:00:00 EST",
-      "image_url": "/article_images/news-s0be57575ce91b1f9.webp",
+      "id": "2026-12-07-news-3",
+      "source": "NPR World",
+      "time_ago": "Sat, 05 Dec 2026 13:25:34 -0500",
+      "mined_at": "2026-12-07T14:13:16+00:00",
+      "source_published_at": "Sat, 05 Dec 2026 13:25:34 -0500",
+      "image_url": "/article_images/news-s01ab6a0f07a8e0aa.webp",
       "category": "News",
-      "title": "Canada Pitches Its Case on Tariffs at Disneyland",
-      "summary": "Canada hosted U.S. state politicians at a Disneyland brewery to argue that Trump's tariffs hurt both countries."
+      "title": "Billie Holiday Gets a Pardon, Nearly 80 Years Later",
+      "summary": "President Trump pardoned jazz singer Billie Holiday for a 1947 drug crime, almost 80 years later, and also pardoned boxer Joe Louis."
     }
   ]
 }
