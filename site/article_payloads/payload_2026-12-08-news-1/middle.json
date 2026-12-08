@@ -1,0 +1,121 @@
+{
+  "title": "NASA's Roman Telescope Shares Its First Giant Pictures of the Universe",
+  "summary": "NASA's newest space telescope just shared its first pictures, and they are huge in every sense. The Nancy Grace Roman Space Telescope, launched on August 30, released its first images on Monday, December 7, after just over three months in space. It is named after NASA's first chief astronomer, Nancy Grace Roman, who is also known as the 'mother of the Hubble Space Telescope.' Roman has a special talent. Its Wide Field Instrument lets it photograph enormous stretches of sky in fine detail, and over its first five years it will image more than 50 times as much sky as Hubble has in 30 years. Its 300-megapixel infrared camera can peer through dust that blocks other telescopes. One first image shows the Carina Nebula, a cloud of dust and gas about 7,500 light-years away where new stars are born. The James Webb Space Telescope photographed the same 'cosmic cliffs' in 2022, but Roman's version goes much bigger: its billion-pixel picture holds 2.5 million stars, and Roman put it together in just nine hours, work that would have taken earlier telescopes over a month. Another image shows two galaxies about 65 million light-years away, the spiral galaxy NGC 1317 and its neighbour Fornax A. Fornax A has no spiral arms and holds mostly old stars, and its hazy shells and arcs turn out to be multitudes of single stars spread across hundreds of thousands of light-years, signs that it merged with other galaxies long ago. Roman will also hunt for planets outside our solar system and study dark matter and dark energy, invisible stuff that makes up about 95 per cent of the universe. NASA chief Jared Isaacman said the images are so large and detailed that no screen on Earth can show them at full resolution. Scientists call Roman a cosmic archaeologist: its pictures of nearby galaxies are windows into their histories, reaching billions of years into the past.",
+  "why_it_matters": "Roman can photograph far more sky than earlier telescopes, so it may help scientists answer big questions about planets, dark matter and how galaxies formed.",
+  "image_url": "/article_images/news-sb521a4d37c44ac6a.webp",
+  "keywords": [
+    {
+      "term": "nebula",
+      "explanation": "A cloud of dust and gas in space where new stars are born."
+    },
+    {
+      "term": "infrared",
+      "explanation": "A kind of light our eyes cannot see, which can pass through dust."
+    },
+    {
+      "term": "megapixel",
+      "explanation": "A measure of how much detail a camera picture holds."
+    },
+    {
+      "term": "astronomer",
+      "explanation": "A scientist who studies stars, planets and space."
+    },
+    {
+      "term": "archaeologist",
+      "explanation": "Someone who studies the past by looking at old objects and remains."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who is the telescope named after?",
+      "options": [
+        "Nancy Grace Roman",
+        "Fornax A",
+        "James Webb",
+        "Jared Isaacman"
+      ],
+      "correct_answer": "Nancy Grace Roman"
+    },
+    {
+      "question": "What does Roman's Wide Field Instrument let it do?",
+      "options": [
+        "Show pictures at full resolution on any screen",
+        "Hunt for planets outside our solar system",
+        "Photograph enormous stretches of sky in fine detail",
+        "Peer through dust that blocks other telescopes"
+      ],
+      "correct_answer": "Photograph enormous stretches of sky in fine detail"
+    },
+    {
+      "question": "What does one of Roman's first images show?",
+      "options": [
+        "A planet outside our solar system",
+        "Dark matter",
+        "The Hubble Space Telescope",
+        "The Carina Nebula"
+      ],
+      "correct_answer": "The Carina Nebula"
+    },
+    {
+      "question": "How many stars does Roman's billion-pixel picture of the Carina Nebula hold?",
+      "options": [
+        "95 per cent",
+        "300 million",
+        "2.5 million",
+        "65 million"
+      ],
+      "correct_answer": "2.5 million"
+    },
+    {
+      "question": "What will Roman also hunt for?",
+      "options": [
+        "Spiral arms in Fornax A",
+        "New stars in the Carina Nebula",
+        "Dust that blocks other telescopes",
+        "Planets outside our solar system"
+      ],
+      "correct_answer": "Planets outside our solar system"
+    },
+    {
+      "question": "What did NASA chief Jared Isaacman say about the images?",
+      "options": [
+        "They took over a month to put together",
+        "They were photographed by the James Webb Space Telescope",
+        "They hold mostly old stars",
+        "No screen on Earth can show them at full resolution"
+      ],
+      "correct_answer": "No screen on Earth can show them at full resolution"
+    }
+  ],
+  "background_read": [
+    "A space telescope is a telescope that orbits Earth, above the air that blurs the view from the ground.",
+    "The Nancy Grace Roman Space Telescope is named after NASA's first chief astronomer, who is also known as the mother of the Hubble Space Telescope.",
+    "Its special talent is photographing huge stretches of sky in fine detail, and its infrared camera can peer through dust that blocks other telescopes.",
+    "Its pictures of nearby galaxies are windows into their histories, reaching billions of years into the past."
+  ],
+  "Article_Structure": [
+    "LEAD: NASA's newest space telescope shared its first pictures, and they are huge in every sense.",
+    "KEY EVENT: The Roman Space Telescope released its first images on Monday, December 7.",
+    "  ├─ WHO: It is named after Nancy Grace Roman, NASA's first chief astronomer.",
+    "  └─ WHAT: One image shows the Carina Nebula, and another shows two galaxies about 65 million light-years away.",
+    "EVIDENCE: Roman put together its billion-pixel picture of the Carina Nebula in just nine hours, work that would have taken earlier telescopes over a month.",
+    "OPEN QUESTION: What will Roman discover as it hunts for planets and studies dark matter and dark energy?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA chief Jared Isaacman",
+      "description": "He said the images are so large and detailed that no screen on Earth can show them at full resolution."
+    },
+    {
+      "perspective": "Scientists",
+      "description": "They call Roman a cosmic archaeologist, because its pictures of nearby galaxies are windows into their histories."
+    }
+  ],
+  "mined_at": "2026-12-08T11:19:21+00:00",
+  "source_published_at": "Mon, 07 Dec 2026 16:57:31 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss",
+  "category": "News",
+  "source_word_count": 805,
+  "detail_status": "full"
+}

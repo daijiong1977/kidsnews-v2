@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-07-news-1",
-      "source": "BBC News",
-      "time_ago": "Mon, 07 Dec 2026 07:39:15 GMT",
-      "mined_at": "2026-12-07T14:13:16+00:00",
-      "source_published_at": "Mon, 07 Dec 2026 07:39:15 GMT",
-      "image_url": "/article_images/news-s9ddf6a8b1a0dacab.webp",
+      "id": "2026-12-08-news-1",
+      "source": "CBC World",
+      "time_ago": "Mon, 07 Dec 2026 16:57:31 EST",
+      "mined_at": "2026-12-08T11:19:21+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 16:57:31 EST",
+      "image_url": "/article_images/news-sb521a4d37c44ac6a.webp",
       "category": "News",
-      "title": "The Search for Flight MH370 Begins Again",
-      "summary": "The search for missing flight MH370 has resumed in the southern Indian Ocean, led by Ocean Infinity, as families hope the 12-year-old mystery will finally be solved."
+      "title": "NASA's Roman Telescope Shares Its First Giant Pictures of the Universe",
+      "summary": "NASA's new Roman Space Telescope released its first images, including a billion-pixel view of the Carina Nebula holding 2.5 million stars."
     },
     {
-      "id": "2026-12-07-news-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Sun, 06 Dec 2026 15:45:04 -0500",
-      "mined_at": "2026-12-07T14:13:16+00:00",
-      "source_published_at": "Sun, 06 Dec 2026 15:45:04 -0500",
-      "image_url": "/article_images/news-scb30d361e4adc2b5.webp",
-      "category": "News",
-      "title": "A Powerful Tornado Tears Through a Small Arkansas City",
-      "summary": "An EF3 tornado hit Siloam Springs, Arkansas, early Sunday, damaging more than 200 buildings and injuring at least 25 people. No deaths were reported."
-    },
-    {
-      "id": "2026-12-07-news-3",
+      "id": "2026-12-08-news-2",
       "source": "NPR World",
-      "time_ago": "Sat, 05 Dec 2026 13:25:34 -0500",
-      "mined_at": "2026-12-07T14:13:16+00:00",
-      "source_published_at": "Sat, 05 Dec 2026 13:25:34 -0500",
-      "image_url": "/article_images/news-s01ab6a0f07a8e0aa.webp",
+      "time_ago": "Mon, 07 Dec 2026 16:38:10 -0500",
+      "mined_at": "2026-12-08T11:19:21+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 16:38:10 -0500",
+      "image_url": "/article_images/news-s577cc939b1cdc33e.webp",
       "category": "News",
-      "title": "Billie Holiday Receives a Pardon, Nearly 80 Years Later",
-      "summary": "President Trump posthumously pardoned jazz legend Billie Holiday for a 1947 drug conviction, and also pardoned the late boxer Joe Louis, as part of a week of clemency grants."
+      "title": "White House Says TikTok Settlement Money Will Pay for D.C. Arch; Critics Call It Illegal",
+      "summary": "The White House confirmed it plans to use $300 million from a TikTok children's-privacy settlement to build a triumphal arch in Washington, D.C., a move critics call unlawful."
+    },
+    {
+      "id": "2026-12-08-news-3",
+      "source": "CBC World",
+      "time_ago": "Mon, 07 Dec 2026 07:45:00 EST",
+      "mined_at": "2026-12-08T11:19:21+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 07:45:00 EST",
+      "image_url": "/article_images/news-sf5c2d1adc4d2b403.webp",
+      "category": "News",
+      "title": "The Odyssey Leads Golden Globe Nominations With Nine",
+      "summary": "Christopher Nolan's The Odyssey leads the 84th Golden Globe nominations with nine, ahead of The Invite and La Bola Negra with seven each."
     }
   ]
 }
