@@ -1,0 +1,118 @@
+{
+  "title": "Meet the 'Fire Amoeba,' Which Thrives in Record-Breaking Heat",
+  "summary": "Imagine a hot spring so steamy it could cook an egg. Picture a tiny blob living in it — and splitting into two new cells. Meet the 'fire amoeba,' the new heat champion of all life with a nucleus.\n\nThe amoeba, named Incendiamoeba cascadensis, lives in the hot springs of Lassen Volcanic National Park in California. Its name means 'fire amoeba from the Cascades,' a nod to the mountain range where scientists found it. It can grow at 63 degrees Celsius (145 degrees Fahrenheit). That is hotter than any other known eukaryote — living things whose cells have a nucleus and organelles, a group that includes all plants, animals, and fungi. Any other known eukaryote would die at that temperature.\n\nThe discovery took patience. From 2023 to 2025, a team collected hot-spring water and tried to grow the amoebas in a lab at Syracuse University in New York. First they tested 57 degrees Celsius (135 degrees Fahrenheit), the hottest temperature ever recorded for an amoeba. The mystery microbe thrived. So the scientists kept turning up the heat. It kept growing — all the way to 63 degrees, three degrees hotter than the eukaryote record held by some algae and fungi. In a dormant state, it could survive 70 degrees Celsius (158 degrees Fahrenheit).\n\nHow does it do it? The fire amoeba shares some tricks with heat-loving bacteria and archaea, such as chemicals on the outside of its proteins that limit the harmful clumping heat usually causes. It can also switch between two body shapes: one suited to foraging, and a speedier one that might help it escape heat it does not like.\n\nEven more heat-tolerant eukaryotes may be out there. As microbiologist Angela Oliverio of Syracuse puts it, 'We don't really know what the upper temperature limits are.'",
+  "why_it_matters": "Finding life that thrives in record-breaking heat stretches what scientists thought living things could survive, and it may lead to the discovery of even more heat-tolerant life. As Angela Oliverio puts it, we do not really know what the upper temperature limits are.",
+  "image_url": "/article_images/science-s0a87c01570e50f94.webp",
+  "keywords": [
+    {
+      "term": "eukaryote",
+      "explanation": "A living thing whose cells have a nucleus, including plants, animals and fungi."
+    },
+    {
+      "term": "nucleus",
+      "explanation": "The control center inside a cell that holds its instructions."
+    },
+    {
+      "term": "organelles",
+      "explanation": "Tiny parts inside a cell that each do a different job."
+    },
+    {
+      "term": "dormant",
+      "explanation": "In a resting state, not growing or active."
+    },
+    {
+      "term": "archaea",
+      "explanation": "Tiny single-celled living things that often survive in extreme places."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the fire amoeba's scientific name?",
+      "options": [
+        "Amoeba cascadensis",
+        "Incendiamoeba cascadensis",
+        "Incendiamoeba lassenensis",
+        "Fireamoeba californiensis"
+      ],
+      "correct_answer": "Incendiamoeba cascadensis"
+    },
+    {
+      "question": "Where does the fire amoeba live?",
+      "options": [
+        "In a lab freezer at Syracuse University",
+        "In the ocean near Syracuse",
+        "In the hot springs of Yellowstone",
+        "In the hot springs of Lassen Volcanic National Park in California"
+      ],
+      "correct_answer": "In the hot springs of Lassen Volcanic National Park in California"
+    },
+    {
+      "question": "At what temperature can the fire amoeba grow?",
+      "options": [
+        "70 degrees Celsius (158 degrees Fahrenheit)",
+        "63 degrees Celsius (145 degrees Fahrenheit)",
+        "57 degrees Celsius (135 degrees Fahrenheit)",
+        "45 degrees Celsius (113 degrees Fahrenheit)"
+      ],
+      "correct_answer": "63 degrees Celsius (145 degrees Fahrenheit)"
+    },
+    {
+      "question": "What is a eukaryote?",
+      "options": [
+        "A bacterium with no nucleus",
+        "A virus",
+        "A rock that looks alive",
+        "A living thing whose cells have a nucleus and organelles"
+      ],
+      "correct_answer": "A living thing whose cells have a nucleus and organelles"
+    },
+    {
+      "question": "Over what period did the team collect hot-spring water and try to grow the amoebas in a lab?",
+      "options": [
+        "A single week",
+        "From 2019 to 2020",
+        "One summer",
+        "From 2023 to 2025"
+      ],
+      "correct_answer": "From 2023 to 2025"
+    },
+    {
+      "question": "What did microbiologist Angela Oliverio say about the upper temperature limits of life?",
+      "options": [
+        "No other heat-tolerant eukaryotes exist",
+        "We don't really know what the upper temperature limits are.",
+        "This is the hottest life possible",
+        "The amoeba cannot survive above 63 degrees"
+      ],
+      "correct_answer": "We don't really know what the upper temperature limits are."
+    }
+  ],
+  "background_read": [
+    "Eukaryotes are living things whose cells have a nucleus, a group that includes all plants, animals, and fungi.",
+    "Most eukaryotes cannot survive extreme heat, because heat damages the proteins inside their cells.",
+    "Hot springs are naturally heated pools of water where only specially adapted microbes, called extremophiles, can live.",
+    "Scientists study these heat-loving microbes to learn how life can survive in places that seem too harsh for it."
+  ],
+  "Article_Structure": [
+    "LEAD: Scientists found a 'fire amoeba' that can grow at 63 degrees Celsius, hotter than any other known eukaryote, a living thing whose cells have a nucleus and organelles.",
+    "KEY EVENT: The amoeba, named Incendiamoeba cascadensis, was found in the hot springs of Lassen Volcanic National Park in California.",
+    "  ├─ WHO: A team of scientists working in a lab at Syracuse University in New York, including microbiologist Angela Oliverio.",
+    "  ├─ WHEN: The team collected hot-spring water from 2023 to 2025.",
+    "  └─ HOW HOT: It grows at 63 degrees Celsius, three degrees hotter than the eukaryote record held by some algae and fungi, and can survive 70 degrees Celsius in a dormant state.",
+    "EVIDENCE: It shares tricks with heat-loving bacteria and archaea, such as chemicals on the outside of its proteins that limit harmful clumping, and it can switch between two body shapes, one for foraging and a speedier one that might help it escape heat it does not like.",
+    "OPEN QUESTION: Are there even more heat-tolerant eukaryotes still out there, and what are the true upper temperature limits of life?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Microbiologist Angela Oliverio of Syracuse",
+      "description": "We don't really know what the upper temperature limits are, so even more heat-tolerant eukaryotes may be out there."
+    }
+  ],
+  "mined_at": "2026-12-09T11:23:51+00:00",
+  "source_published_at": "Tue, 08 Dec 2026 11:30:00 +0000",
+  "source_name": "Science News Explores",
+  "source_url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+  "category": "Science",
+  "source_word_count": 752,
+  "detail_status": "full"
+}

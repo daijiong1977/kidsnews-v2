@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-08-news-1",
-      "source": "CBC World",
-      "time_ago": "Mon, 07 Dec 2026 16:57:31 EST",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Mon, 07 Dec 2026 16:57:31 EST",
-      "image_url": "/article_images/news-sb521a4d37c44ac6a.webp",
-      "category": "News",
-      "title": "NASA's Roman Telescope Shares Its First Giant Pictures of the Universe",
-      "summary": "NASA's new Roman Space Telescope released its first images, including a billion-pixel view of the Carina Nebula holding 2.5 million stars."
-    },
-    {
-      "id": "2026-12-08-news-2",
+      "id": "2026-12-09-news-1",
       "source": "NPR World",
-      "time_ago": "Mon, 07 Dec 2026 16:38:10 -0500",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Mon, 07 Dec 2026 16:38:10 -0500",
-      "image_url": "/article_images/news-s577cc939b1cdc33e.webp",
+      "time_ago": "Tue, 08 Dec 2026 14:00:00 -0500",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Tue, 08 Dec 2026 14:00:00 -0500",
+      "image_url": "/article_images/news-se59b666469b0072a.webp",
       "category": "News",
-      "title": "White House Says TikTok Settlement Money Will Pay for D.C. Arch; Critics Call It Illegal",
-      "summary": "The White House confirmed it plans to use $300 million from a TikTok children's-privacy settlement to build an arch in Washington, D.C., a move critics call unlawful."
+      "title": "Scientists Saved the Arctic Report Card",
+      "summary": "Scientists saved this year's Arctic Report Card after federal funding was cut, and it shows record-low sea ice, melting Greenland ice, and record wildfires — with a few bright spots for polar bears."
     },
     {
-      "id": "2026-12-08-news-3",
-      "source": "CBC World",
-      "time_ago": "Mon, 07 Dec 2026 07:45:00 EST",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Mon, 07 Dec 2026 07:45:00 EST",
-      "image_url": "/article_images/news-sf5c2d1adc4d2b403.webp",
+      "id": "2026-12-09-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Tue, 08 Dec 2026 18:55:39 -0500",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Tue, 08 Dec 2026 18:55:39 -0500",
+      "image_url": "/article_images/news-se8518a9905b8a71a.webp",
       "category": "News",
-      "title": "The Odyssey Leads Golden Globe Nominations With Nine",
-      "summary": "Christopher Nolan's The Odyssey leads the 84th Golden Globe nominations with nine, ahead of The Invite and La Bola Negra with seven each."
+      "title": "Congress Races to Avoid a Government Shutdown",
+      "summary": "With federal funding set to run out on Friday, House and Senate Republicans disagree over how to keep the government open: a short-term bill, or one giant package covering five big items."
+    },
+    {
+      "id": "2026-12-09-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Tue, 08 Dec 2026 18:40:29 -0500",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Tue, 08 Dec 2026 18:40:29 -0500",
+      "image_url": "/article_images/news-sc38bc2729e4831c7.webp",
+      "category": "News",
+      "title": "Supreme Court Weighs New Rules for Registering to Vote",
+      "summary": "The Supreme Court heard arguments on an Arizona law that could let states require proof of citizenship to register to vote and remove suspected noncitizens from voter rolls close to an election."
     }
   ]
 }

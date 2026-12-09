@@ -1,0 +1,130 @@
+{
+  "title": "Supreme Court Weighs New Rules for Registering to Vote",
+  "summary": "On Tuesday, the U.S. Supreme Court heard arguments in a case that could let states add new rules for registering to vote. The case centers on two parts of Arizona's election law.\n\nFirst, proof of citizenship. Arizona's law asks people to show documents proving they are U.S. citizens when they register. The federal form does not ask for that proof. The justices must decide whether states can demand more.\n\nThe second question is about timing. Arizona's law also lets the state remove suspected noncitizens from the voter rolls close to an election. A 2002 law, the Help America Vote Act, bans removals within 90 days of a federal election. That rule protects legally registered voters removed by mistake who might not have time to sign up again.\n\nThe two sides disagree. President Trump and the Republican National Committee say the steps are needed to prevent voter fraud. The law was passed by Arizona's Republican-led legislature after President Trump's false claims about widespread fraud in the 2020 election. Voting rights advocates argue the rules could keep millions of people from voting.\n\nVoting by noncitizens is rare, election experts say. Ohio and Georgia searched their voter rolls and found very few. The Trump administration has brought cases against about 200 people, far less than 0.1 percent of voters, experts say. Records are not always accurate: immigration officers have detained naturalized citizens and U.S.-born people in some high-profile cases.\n\nThe court gave an early hint in 2024, when the justices voted 5-4 to let Arizona enforce the proof-of-citizenship rule while the case moved through lower courts. Justice Amy Coney Barrett joined the three Democratic appointees in dissent. Supreme Court analyst Amy Howe said Tuesday's arguments gave no sign the justices will change course, though no one can be sure until the ruling comes.",
+  "why_it_matters": "The ruling could decide what states may ask voters to prove before they register, and whether eligible voters can be removed from the rolls close to an election. That affects who gets to vote in future elections.",
+  "image_url": "/article_images/news-sc38bc2729e4831c7.webp",
+  "keywords": [
+    {
+      "term": "citizenship",
+      "explanation": "The legal status of being a citizen of a country, with its rights and duties."
+    },
+    {
+      "term": "voter rolls",
+      "explanation": "The official lists of people who are allowed to vote."
+    },
+    {
+      "term": "legislature",
+      "explanation": "The group of elected officials that makes laws for a state or country."
+    },
+    {
+      "term": "dissent",
+      "explanation": "Disagreement with a decision, stated formally by a judge."
+    },
+    {
+      "term": "naturalized",
+      "explanation": "Made a citizen of a country after being born somewhere else."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What two parts of Arizona's election law are at issue in the case?",
+      "options": [
+        "Proof of citizenship and the timing of voter-roll removals",
+        "Voter ID cards and mail-in ballots",
+        "Campaign funding and the voting age",
+        "Polling hours and ballot counting"
+      ],
+      "correct_answer": "Proof of citizenship and the timing of voter-roll removals"
+    },
+    {
+      "question": "What does the Help America Vote Act ban?",
+      "options": [
+        "Same-day registration",
+        "Voting by mail",
+        "Removals from voter rolls within 90 days of a federal election",
+        "Proof-of-citizenship requirements"
+      ],
+      "correct_answer": "Removals from voter rolls within 90 days of a federal election"
+    },
+    {
+      "question": "In 2024, how did the justices vote on letting Arizona enforce the proof-of-citizenship rule while the case moved through lower courts?",
+      "options": [
+        "4-5",
+        "6-3",
+        "9-0",
+        "5-4"
+      ],
+      "correct_answer": "5-4"
+    },
+    {
+      "question": "How many people has the Trump administration brought cases against for voting as noncitizens?",
+      "options": [
+        "Millions of people",
+        "About 200 people",
+        "About 2,000 people",
+        "About 20 people"
+      ],
+      "correct_answer": "About 200 people"
+    },
+    {
+      "question": "Who joined the three Democratic appointees in dissent in the 2024 vote?",
+      "options": [
+        "President Trump",
+        "Justice Amy Coney Barrett",
+        "Supreme Court analyst Amy Howe",
+        "Senator Thune"
+      ],
+      "correct_answer": "Justice Amy Coney Barrett"
+    },
+    {
+      "question": "What did Supreme Court analyst Amy Howe say about Tuesday's arguments?",
+      "options": [
+        "They gave no sign the justices will change course",
+        "They proved voter fraud is widespread",
+        "They showed the justices will strike down the law",
+        "They showed the court will expand voting rights"
+      ],
+      "correct_answer": "They gave no sign the justices will change course"
+    }
+  ],
+  "background_read": [
+    "In the United States, each state runs its own elections, but federal law sets some rules that states must follow.",
+    "Before voting, people must register, and states keep lists called voter rolls of everyone who is registered.",
+    "The Supreme Court is the highest court in the country, and it decides when a state law and a federal law disagree.",
+    "This case asks whether states can demand extra proof of citizenship and remove names from the rolls close to an election."
+  ],
+  "Article_Structure": [
+    "LEAD: The U.S. Supreme Court heard arguments in a case that could let states add new rules for registering to vote.",
+    "KEY EVENT: The case centers on two parts of Arizona's election law: proof of citizenship and the timing of voter-roll removals.",
+    "  ├─ WHO: The U.S. Supreme Court, Arizona, President Trump, the Republican National Committee, and voting rights advocates.",
+    "  ├─ WHAT: Arizona asks people to show documents proving U.S. citizenship when they register, and lets the state remove suspected noncitizens from the voter rolls close to an election.",
+    "  └─ WHEN: Arguments were heard on Tuesday; the court gave an early hint in 2024 with a 5-4 vote to let Arizona enforce the proof-of-citizenship rule while the case moved through lower courts.",
+    "EVIDENCE: The Help America Vote Act bans removals within 90 days of a federal election; Ohio and Georgia searched their voter rolls and found very few noncitizen voters, and cases were brought against about 200 people, far less than 0.1 percent of voters.",
+    "OPEN QUESTION: Will the justices change course from their 2024 hint, and how will the ruling affect who can vote?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "President Trump and the Republican National Committee",
+      "description": "The steps are needed to prevent voter fraud."
+    },
+    {
+      "perspective": "Voting rights advocates",
+      "description": "The rules could keep millions of people from voting."
+    },
+    {
+      "perspective": "Election experts",
+      "description": "Voting by noncitizens is rare."
+    },
+    {
+      "perspective": "Supreme Court analyst Amy Howe",
+      "description": "Tuesday's arguments gave no sign the justices will change course from their 2024 hint."
+    }
+  ],
+  "mined_at": "2026-12-09T11:23:51+00:00",
+  "source_published_at": "Tue, 08 Dec 2026 18:40:29 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+  "category": "News",
+  "source_word_count": 904,
+  "detail_status": "full"
+}

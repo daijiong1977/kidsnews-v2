@@ -1,0 +1,126 @@
+{
+  "title": "Congress Races to Avoid a Government Shutdown",
+  "summary": "Congress is racing the clock again. Federal funding runs out this Friday, December 11, and if lawmakers do not pass a spending bill by then, parts of the government could shut down.\n\nEveryone in Congress says they want to keep the government funded. The big fight is over how to do it.\n\nHouse Republicans have a plan: pass a short-term spending bill that keeps most of the government running through mid-March. Then deal with everything else separately.\n\nSenate Republicans have a different idea. Senator Thune wants to bundle the top five items on Congress's to-do list into one giant bill, a so-called 'megabill.' That list includes funding the government, passing the defense bill known as the NDAA, a five-year farm bill, renewing FISA, the law covering government spying powers, and limits on Nvidia. A sixth item, fixing college sports, could go separately.\n\nThune worries that if these items wait until next year, hard-won deals like the farm bill compromise could fall apart. 'This gets significantly harder with time,' he said. 'All these issues don't benefit from getting kicked down the road into next year.'\n\nBut the Senate plan would give the House little say over the final bill, and Speaker Johnson is pushing back. He wants the funding bill passed on its own, and to let the rest rise or fall separately. 'I have got to do my job and lead the House,' Johnson said, 'and we're not going to be held responsible for the government shutting down.'\n\nThe stakes are high. If the farm bill does not pass, more than a million people could lose their SNAP benefits. President Trump has also threatened to cut off aid to Ukraine if the government shuts down. Both sides want a deal. They just cannot agree on the shape of it.",
+  "why_it_matters": "A shutdown would affect parts of the government, and if the farm bill does not pass, more than a million people could lose their SNAP benefits. The fight shows how the shape of a bill, not just its contents, can decide whether a deal gets done.",
+  "image_url": "/article_images/news-se8518a9905b8a71a.webp",
+  "keywords": [
+    {
+      "term": "spending bill",
+      "explanation": "A law that decides how the government spends its money."
+    },
+    {
+      "term": "megabill",
+      "explanation": "One giant bill that bundles many different laws together."
+    },
+    {
+      "term": "compromise",
+      "explanation": "An agreement where both sides give up a little to reach a deal."
+    },
+    {
+      "term": "NDAA",
+      "explanation": "The defense bill that funds the U.S. military each year."
+    },
+    {
+      "term": "FISA",
+      "explanation": "A law that sets the rules for government spying powers."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When does federal funding run out?",
+      "options": [
+        "Next year",
+        "Friday, December 18",
+        "Friday, December 11",
+        "Mid-March"
+      ],
+      "correct_answer": "Friday, December 11"
+    },
+    {
+      "question": "What do House Republicans propose?",
+      "options": [
+        "A short-term spending bill keeping most of the government running through mid-March",
+        "A five-year farm bill on its own",
+        "One giant megabill with five items",
+        "Shutting down the government"
+      ],
+      "correct_answer": "A short-term spending bill keeping most of the government running through mid-March"
+    },
+    {
+      "question": "What does Senator Thune want to bundle into one giant bill?",
+      "options": [
+        "Only funding the government",
+        "The top five items on Congress's to-do list",
+        "Only the defense bill",
+        "Six items including fixing college sports"
+      ],
+      "correct_answer": "The top five items on Congress's to-do list"
+    },
+    {
+      "question": "Which item is NOT one of the top five in Thune's megabill?",
+      "options": [
+        "Funding the government",
+        "Fixing college sports",
+        "A five-year farm bill",
+        "The defense bill known as the NDAA"
+      ],
+      "correct_answer": "Fixing college sports"
+    },
+    {
+      "question": "What could happen if the farm bill does not pass?",
+      "options": [
+        "The NDAA would pass automatically",
+        "Nvidia limits would end",
+        "FISA would be renewed",
+        "More than a million people could lose their SNAP benefits"
+      ],
+      "correct_answer": "More than a million people could lose their SNAP benefits"
+    },
+    {
+      "question": "What has President Trump threatened?",
+      "options": [
+        "To shut down Congress",
+        "To cut off SNAP benefits",
+        "To veto the farm bill",
+        "To cut off aid to Ukraine if the government shuts down"
+      ],
+      "correct_answer": "To cut off aid to Ukraine if the government shuts down"
+    }
+  ],
+  "background_read": [
+    "Congress must pass spending bills to keep the federal government funded, and if the money runs out, parts of the government shut down.",
+    "The House and the Senate are the two chambers of Congress, and both must agree on a bill before it becomes law.",
+    "Lawmakers sometimes pass short-term funding to buy more time, while bigger bills like the farm bill and the defense bill are debated separately.",
+    "A shutdown can halt government services and cut off aid programs, so both sides usually want a deal even when they disagree on the shape of it."
+  ],
+  "Article_Structure": [
+    "LEAD: Congress is racing the clock because federal funding runs out on Friday, December 11, and parts of the government could shut down without a spending bill.",
+    "KEY EVENT: The House and Senate disagree on how to keep the government funded.",
+    "  ├─ WHO: House Republicans, Senate Republicans led by Senator Thune, Speaker Johnson, and President Trump.",
+    "  ├─ HOUSE PLAN: Pass a short-term spending bill keeping most of the government running through mid-March, then deal with everything else separately.",
+    "  └─ SENATE PLAN: Bundle the top five items into one giant megabill, including government funding, the defense bill known as the NDAA, a five-year farm bill, renewing FISA, and limits on Nvidia.",
+    "EVIDENCE: Thune worries hard-won deals like the farm bill compromise could fall apart if they wait until next year; Johnson wants the funding bill passed on its own and the rest to rise or fall separately.",
+    "OPEN QUESTION: Will Congress agree on the shape of a deal before funding runs out on Friday, December 11?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Senator Thune",
+      "description": "Bundling the top five items into one bill is better because waiting until next year makes hard-won deals fall apart; the issues do not benefit from getting kicked down the road into next year."
+    },
+    {
+      "perspective": "Speaker Johnson",
+      "description": "The funding bill should be passed on its own and the rest should rise or fall separately; the House should not be held responsible for the government shutting down."
+    },
+    {
+      "perspective": "President Trump",
+      "description": "He has threatened to cut off aid to Ukraine if the government shuts down."
+    }
+  ],
+  "mined_at": "2026-12-09T11:23:51+00:00",
+  "source_published_at": "Tue, 08 Dec 2026 18:55:39 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
+  "category": "News",
+  "source_word_count": 776,
+  "detail_status": "full"
+}

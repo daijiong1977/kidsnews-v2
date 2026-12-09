@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-08-science-1",
-      "source": "Live Science",
-      "time_ago": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-s38126595f15fd047.webp",
+      "id": "2026-12-09-science-1",
+      "source": "Science News Explores",
+      "time_ago": "Mon, 07 Dec 2026 11:30:00 +0000",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Mon, 07 Dec 2026 11:30:00 +0000",
+      "image_url": "/article_images/science-s263da0b63f4e57de.webp",
       "category": "Science",
-      "title": "China's Probe Grabs Samples From Earth's Mysterious 'Quasi-Moon'",
-      "summary": "China's Tianwen-2 spacecraft collected its first samples from the asteroid Kamo'oalewa, which may be a lost chunk of the moon, or a visitor from the asteroid belt."
+      "title": "AI Team Beats Minecraft's Final Boss After 605 Tries",
+      "summary": "Four general-purpose AI agents teamed up to defeat Minecraft's Ender Dragon in just over 27 hours — with no special training and 605 deaths along the way."
     },
     {
-      "id": "2026-12-08-science-2",
-      "source": "MIT News",
-      "time_ago": "Mon, 07 Dec 2026 16:45:00 -0500",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Mon, 07 Dec 2026 16:45:00 -0500",
-      "image_url": "/article_images/science-s3dfda7f273d8ce6d.webp",
+      "id": "2026-12-09-science-2",
+      "source": "Science News Explores",
+      "time_ago": "Tue, 08 Dec 2026 11:30:00 +0000",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Tue, 08 Dec 2026 11:30:00 +0000",
+      "image_url": "/article_images/science-s0a87c01570e50f94.webp",
       "category": "Science",
-      "title": "Slow 'Theta' Brain Waves Organize Our Thinking, Study Finds",
-      "summary": "MIT researchers found that slow theta waves act as a master organizer of thought, directing faster brain waves and shifting their role as a task changes."
+      "title": "Meet the 'Fire Amoeba,' Which Thrives in Record-Breaking Heat",
+      "summary": "A single-celled amoeba found in a California hot spring can grow at 63 degrees Celsius (145 degrees Fahrenheit), setting a new heat record for eukaryotes — living things with a nucleus. In a dormant state, it can even survive 70 degrees Celsius."
     },
     {
-      "id": "2026-12-08-science-3",
-      "source": "Live Science",
-      "time_ago": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "mined_at": "2026-12-08T11:19:21+00:00",
-      "source_published_at": "Tue, 08 Dec 2026 08:00:00 +0000",
-      "image_url": "/article_images/science-s6926b84e044e4eb5.webp",
+      "id": "2026-12-09-science-3",
+      "source": "Popular Mechanics",
+      "time_ago": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "mined_at": "2026-12-09T11:23:51+00:00",
+      "source_published_at": "Tue, 08 Dec 2026 14:00:00 +0000",
+      "image_url": "/article_images/science-s2fcbe1ff479ee2da.webp",
       "category": "Science",
-      "title": "Twin Spirals Spin Side by Side in a Canadian Fjord",
-      "summary": "A satellite photo shows two near-identical spirals swirling in an Arctic fjord, one made of sea-ice chunks, the other of green glacial flour."
+      "title": "Ancient Tablets Tell a 3,400-Year-Old Story of a Kingdom",
+      "summary": "Archaeologists found 131 clay tablets at Kayalipinar in Türkiye that reveal royal life, a fever, a war warning, and bird-watching fortune-tellers from the Hittite kingdom 3,400 years ago."
     }
   ]
 }

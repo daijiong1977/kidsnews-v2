@@ -1,0 +1,109 @@
+{
+  "title": "Scientists Saved the Arctic Report Card",
+  "summary": "Every year, scientists give the Arctic a report card. This year, they almost didn't get to hand it in. For twenty years, the science agency NOAA paid for it, but in August the agency ended the partnership.\n\nBut the scientists refused to quit. About 100 researchers kept working, and the American Geophysical Union stepped in to help. The new edition came out on Tuesday.\n\nThe Arctic is still warming faster than anywhere else on Earth. Melting ice and ground can push up sea levels and add heat-trapping gases to the air.\n\nPolar bears are feeling the squeeze. They need sea ice to travel, raise their young, and hunt seals. This year, the sea ice reached its smallest maximum since 1979. One bright spot: a few bear groups are holding steady where food is plentiful.\n\nGreenland's ice sheet kept melting, losing about 228 gigatons of ice in 2026. Wildfires flared across the Arctic, with record fires in Canada and Siberia, plus one in Tok, Alaska, that damaged or destroyed 40 homes.\n\nThe report's future is still uncertain, but private funding will cover the next two years.",
+  "why_it_matters": "The warming Arctic matters to you because melting ice can push up sea levels and change the weather where you live.",
+  "image_url": "/article_images/news-se59b666469b0072a.webp",
+  "keywords": [
+    {
+      "term": "report card",
+      "explanation": "A yearly check-up that grades how something is doing."
+    },
+    {
+      "term": "partnership",
+      "explanation": "When two groups work together on a project."
+    },
+    {
+      "term": "gigatons",
+      "explanation": "A huge unit for measuring weight, equal to one billion tons."
+    },
+    {
+      "term": "heat-trapping",
+      "explanation": "Something that holds heat in the air instead of letting it escape."
+    },
+    {
+      "term": "uncertain",
+      "explanation": "Not known for sure, and it might still change."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who paid for the Arctic report card for twenty years?",
+      "options": [
+        "Private funders",
+        "NOAA",
+        "The American Geophysical Union",
+        "Greenland's government"
+      ],
+      "correct_answer": "NOAA"
+    },
+    {
+      "question": "What happened in August?",
+      "options": [
+        "The Arctic stopped warming",
+        "The report came out",
+        "NOAA ended the partnership",
+        "The American Geophysical Union quit"
+      ],
+      "correct_answer": "NOAA ended the partnership"
+    },
+    {
+      "question": "About how many researchers kept working on the report?",
+      "options": [
+        "About 20",
+        "About 200",
+        "About 50",
+        "About 100"
+      ],
+      "correct_answer": "About 100"
+    },
+    {
+      "question": "What do polar bears need sea ice for?",
+      "options": [
+        "To hide from wildfires",
+        "To travel, raise their young, and hunt seals",
+        "To stay warm in winter",
+        "To swim to Greenland"
+      ],
+      "correct_answer": "To travel, raise their young, and hunt seals"
+    },
+    {
+      "question": "How much ice did Greenland's ice sheet lose in 2026?",
+      "options": [
+        "About 40 gigatons",
+        "About 100 gigatons",
+        "About 228 gigatons",
+        "About 1979 gigatons"
+      ],
+      "correct_answer": "About 228 gigatons"
+    },
+    {
+      "question": "How many homes did the fire in Tok, Alaska, damage or destroy?",
+      "options": [
+        "100",
+        "20",
+        "228",
+        "40"
+      ],
+      "correct_answer": "40"
+    }
+  ],
+  "background_read": [
+    "The Arctic is the cold region around the North Pole, home to polar bears, sea ice and huge sheets of ice.",
+    "Each year scientists study the Arctic's ice, animals and weather to see how it is changing.",
+    "When Arctic ice melts, sea levels can rise and the warming can speed up."
+  ],
+  "Article_Structure": [
+    "WHO: About 100 researchers, the science agency NOAA, and the American Geophysical Union",
+    "WHAT: The scientists saved the Arctic report card and published a new edition on Tuesday after NOAA ended its partnership in August",
+    "WHERE: The Arctic, including Greenland, Canada, Siberia, and Tok, Alaska",
+    "WHY: The scientists refused to quit because the yearly report card tracks how fast the Arctic is warming and what that means for sea levels, wildlife, and the planet"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-09T11:23:51+00:00",
+  "source_published_at": "Tue, 08 Dec 2026 14:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+  "category": "News",
+  "source_word_count": 882,
+  "detail_status": "full"
+}
