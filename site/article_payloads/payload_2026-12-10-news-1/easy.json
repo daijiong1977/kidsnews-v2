@@ -1,0 +1,122 @@
+{
+  "title": "Fed Raises Interest Rates Again",
+  "summary": "On Wednesday, the Federal Reserve voted unanimously to raise its benchmark interest rate by a quarter of a percentage point. It was the second rate hike this year, and it pushed the rate above 4 percent.\n\nThe White House had pressed hard for lower rates instead. But Fed Chair Kevin Warsh said inflation, the general rise in prices, is still too high. He said inflation makes everyday life harder and burdens people unfairly. The Fed also expects more rate hikes next year.\n\nHigher rates make borrowing cost more. That can cool spending and slow price rises, like tapping the brakes on a car rolling downhill too fast.\n\nStacey Vanek Smith of Bloomberg Businessweek said Warsh was mostly positive about the economy, and consumers kept spending. Still, inflation worried him. Home loans now cost more, home sales in November were the lowest in 16 years, and people with variable-rate debt may pay more too.",
+  "why_it_matters": "Higher interest rates can make it cost more for families to borrow for a home or other big needs.",
+  "image_url": "/article_images/news-se9af1670377fab48.webp",
+  "keywords": [
+    {
+      "term": "unanimously",
+      "explanation": "When everyone voting agrees on the same choice."
+    },
+    {
+      "term": "benchmark",
+      "explanation": "A main level used as a guide for other rates."
+    },
+    {
+      "term": "inflation",
+      "explanation": "The general rise in prices over time."
+    },
+    {
+      "term": "consumers",
+      "explanation": "People who buy goods and services."
+    },
+    {
+      "term": "variable-rate",
+      "explanation": "Having an interest rate that can go up or down."
+    }
+  ],
+  "questions": [
+    {
+      "question": "By how much did the Federal Reserve raise its benchmark interest rate?",
+      "options": [
+        "By two percentage points",
+        "By half a percentage point",
+        "By a full percentage point",
+        "By a quarter of a percentage point"
+      ],
+      "correct_answer": "By a quarter of a percentage point"
+    },
+    {
+      "question": "What had the White House pressed hard for?",
+      "options": [
+        "Lower interest rates",
+        "More borrowing",
+        "A slower economy",
+        "Higher home sales"
+      ],
+      "correct_answer": "Lower interest rates"
+    },
+    {
+      "question": "Why did Kevin Warsh support raising rates?",
+      "options": [
+        "Inflation was still too high",
+        "Borrowing was already too expensive",
+        "Consumers had stopped spending",
+        "Home sales were too high"
+      ],
+      "correct_answer": "Inflation was still too high"
+    },
+    {
+      "question": "How can higher rates help slow price rises?",
+      "options": [
+        "They make borrowing cost more, which can cool spending",
+        "They stop people from buying homes forever",
+        "They lower prices in every store at once",
+        "They make every loan free"
+      ],
+      "correct_answer": "They make borrowing cost more, which can cool spending"
+    },
+    {
+      "question": "What happened to home sales in November?",
+      "options": [
+        "They rose above 4 percent",
+        "They stayed exactly the same",
+        "They were the highest in 16 years",
+        "They were the lowest in 16 years"
+      ],
+      "correct_answer": "They were the lowest in 16 years"
+    },
+    {
+      "question": "Who may pay more because of the rate hike?",
+      "options": [
+        "Only people selling homes",
+        "People with no debt at all",
+        "Only the White House",
+        "People with variable-rate debt"
+      ],
+      "correct_answer": "People with variable-rate debt"
+    }
+  ],
+  "background_read": [
+    "The Federal Reserve is the central bank of the United States, and it helps guide the country's money and economy.",
+    "Its benchmark interest rate affects how much banks charge people and businesses to borrow money.",
+    "Raising that rate can slow spending and help cool inflation, but it also makes loans more expensive."
+  ],
+  "Article_Structure": [
+    "WHO: The Federal Reserve, led by Fed Chair Kevin Warsh, with the White House pressing for a different choice.",
+    "WHAT: A unanimous vote to raise the benchmark interest rate by a quarter of a percentage point, pushing it above 4 percent.",
+    "WHERE: At the Federal Reserve, in a decision affecting home loans and borrowing costs.",
+    "WHY: Because inflation is still too high, and higher borrowing costs can cool spending and slow price rises."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The White House",
+      "description": "It had pressed hard for lower rates instead of a hike."
+    },
+    {
+      "perspective": "Kevin Warsh",
+      "description": "He said inflation is still too high and makes everyday life harder and burdens people unfairly."
+    },
+    {
+      "perspective": "Stacey Vanek Smith",
+      "description": "She said Warsh was mostly positive about the economy and consumers kept spending, but inflation worried him."
+    }
+  ],
+  "mined_at": "2026-12-10T11:08:54+00:00",
+  "source_published_at": "Wed, 09 Dec 2026 18:55:22 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+  "category": "News",
+  "source_word_count": 581,
+  "detail_status": "full"
+}

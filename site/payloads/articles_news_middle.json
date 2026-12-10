@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-09-news-1",
-      "source": "NPR World",
-      "time_ago": "Tue, 08 Dec 2026 14:00:00 -0500",
-      "mined_at": "2026-12-09T11:23:51+00:00",
-      "source_published_at": "Tue, 08 Dec 2026 14:00:00 -0500",
-      "image_url": "/article_images/news-se59b666469b0072a.webp",
+      "id": "2026-12-10-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Wed, 09 Dec 2026 18:55:22 -0500",
+      "mined_at": "2026-12-10T11:08:54+00:00",
+      "source_published_at": "Wed, 09 Dec 2026 18:55:22 -0500",
+      "image_url": "/article_images/news-se9af1670377fab48.webp",
       "category": "News",
-      "title": "Scientists Saved the Arctic Report Card — and It Has a Lot to Say",
-      "summary": "Scientists saved this year's Arctic Report Card after federal funding was cut, and it shows record-low sea ice, melting Greenland ice, and record wildfires — with a few bright spots for polar bears."
+      "title": "Fed Raises Interest Rates Again to Fight Inflation",
+      "summary": "The Federal Reserve raised its benchmark rate above 4 percent despite White House pressure to lower it."
     },
     {
-      "id": "2026-12-09-news-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Tue, 08 Dec 2026 18:55:39 -0500",
-      "mined_at": "2026-12-09T11:23:51+00:00",
-      "source_published_at": "Tue, 08 Dec 2026 18:55:39 -0500",
-      "image_url": "/article_images/news-se8518a9905b8a71a.webp",
+      "id": "2026-12-10-news-2",
+      "source": "CBC World",
+      "time_ago": "Wed, 09 Dec 2026 16:32:31 EST",
+      "mined_at": "2026-12-10T11:08:54+00:00",
+      "source_published_at": "Wed, 09 Dec 2026 16:32:31 EST",
+      "image_url": "/article_images/news-sac07ed7ceab044da.webp",
       "category": "News",
-      "title": "Congress Races to Avoid a Government Shutdown",
-      "summary": "With federal funding set to run out on Friday, House and Senate Republicans disagree over how to keep the government open: a short-term bill, or one giant package covering five big items."
+      "title": "Canada Awaits Its Women's World Cup Draw",
+      "summary": "Canada reached the top pot for Friday's draw in Rio, but as its lowest-ranked team it may be a popular opponent to face."
     },
     {
-      "id": "2026-12-09-news-3",
-      "source": "PBS NewsHour",
-      "time_ago": "Tue, 08 Dec 2026 18:40:29 -0500",
-      "mined_at": "2026-12-09T11:23:51+00:00",
-      "source_published_at": "Tue, 08 Dec 2026 18:40:29 -0500",
-      "image_url": "/article_images/news-sc38bc2729e4831c7.webp",
+      "id": "2026-12-10-news-3",
+      "source": "BBC News",
+      "time_ago": "Thu, 10 Dec 2026 00:27:23 GMT",
+      "mined_at": "2026-12-10T11:08:54+00:00",
+      "source_published_at": "Thu, 10 Dec 2026 00:27:23 GMT",
+      "image_url": "/article_images/news-sb4b556fb4ee2933b.webp",
       "category": "News",
-      "title": "Supreme Court Weighs New Rules for Registering to Vote",
-      "summary": "The Supreme Court heard arguments on an Arizona law that could let states require proof of citizenship to register to vote and remove suspected noncitizens from voter rolls close to an election."
+      "title": "A Super El Niño Raises Big Climate Questions",
+      "summary": "This El Niño may be the strongest in decades, and scientists are asking whether a warming planet is making such events stronger."
     }
   ]
 }
