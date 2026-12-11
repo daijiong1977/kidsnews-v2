@@ -1,0 +1,122 @@
+{
+  "title": "Lawmaker Says Hackers Took Data of 100,000 People",
+  "summary": "A lawmaker says hackers broke into an FBI website this fall and took personal information from at least 100,000 people. The website was FBIJobs.gov, where people learn about FBI jobs and begin applying.\n\nRepresentative Jamie Raskin of Maryland made the claim in a letter dated Wednesday. He said a group called ShinyHunters carried out the September breach. According to Raskin, the FBI told Congress that at least 100,000 people were affected, and the total will likely be much higher. They included agents, other law enforcement officers, White House personnel, federal judges and congressional staff.\n\nRaskin called the breach the result of extreme negligence. He said hackers used a software weakness the FBI already knew about. He asked FBI Director Kash Patel to testify before Congress and explain what happened. The FBI said it was investigating and that Patel had spoken to select members of Congress.",
+  "why_it_matters": "Keeping personal information safe matters because stolen details can be misused against people and their families.",
+  "image_url": "/article_images/news-sb20cc0e1360b77a0.webp",
+  "keywords": [
+    {
+      "term": "breach",
+      "explanation": "A breach is a break-in to a computer system or protected place."
+    },
+    {
+      "term": "personal information",
+      "explanation": "Personal information is private details about a person, such as contact or identity details."
+    },
+    {
+      "term": "law enforcement",
+      "explanation": "Law enforcement means people and agencies whose job is to enforce laws and investigate crimes."
+    },
+    {
+      "term": "negligence",
+      "explanation": "Negligence means failing to take proper care when you should."
+    },
+    {
+      "term": "testify",
+      "explanation": "To testify means to give evidence or answer questions officially."
+    },
+    {
+      "term": "congressional",
+      "explanation": "Congressional means connected with Congress, the lawmaking body of the United States."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which website does the lawmaker say hackers broke into?",
+      "options": [
+        "A White House shopping site",
+        "FBIJobs.gov",
+        "A school website",
+        "A Maryland court site"
+      ],
+      "correct_answer": "FBIJobs.gov"
+    },
+    {
+      "question": "At least how many people were affected, according to the claim?",
+      "options": [
+        "10 million",
+        "100",
+        "100,000",
+        "1,000"
+      ],
+      "correct_answer": "100,000"
+    },
+    {
+      "question": "Who made the claim in a letter dated Wednesday?",
+      "options": [
+        "A federal judge",
+        "Kash Patel",
+        "Jamie Raskin",
+        "ShinyHunters"
+      ],
+      "correct_answer": "Jamie Raskin"
+    },
+    {
+      "question": "What group did Raskin say carried out the September breach?",
+      "options": [
+        "ShinyHunters",
+        "White House personnel",
+        "Maryland lawmakers",
+        "Congressional staff"
+      ],
+      "correct_answer": "ShinyHunters"
+    },
+    {
+      "question": "Why did Raskin call the breach extreme negligence?",
+      "options": [
+        "Congress refused to meet Patel.",
+        "Hackers used a software weakness the FBI already knew about.",
+        "The FBI had no website.",
+        "The total number of people was already final."
+      ],
+      "correct_answer": "Hackers used a software weakness the FBI already knew about."
+    },
+    {
+      "question": "What did the FBI say it was doing?",
+      "options": [
+        "Investigating",
+        "Closing FBIJobs.gov forever",
+        "Ignoring the claim",
+        "Asking hackers to testify"
+      ],
+      "correct_answer": "Investigating"
+    }
+  ],
+  "background_read": [
+    "The FBI is a national law enforcement agency, and its jobs website helps people learn about work there and begin applying.",
+    "A breach happens when outsiders break into a computer system and take information they should not have.",
+    "Members of Congress can question agency leaders to learn what went wrong and how people will be protected."
+  ],
+  "Article_Structure": [
+    "WHO: Representative Jamie Raskin, the FBI, Kash Patel and a group called ShinyHunters",
+    "WHAT: Raskin says hackers took personal information from at least 100,000 people",
+    "WHERE: The FBIJobs.gov website",
+    "WHY: Raskin says hackers used a known software weakness and wants Patel to explain what happened to Congress"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jamie Raskin",
+      "description": "He called the breach extreme negligence and asked Kash Patel to testify before Congress."
+    },
+    {
+      "perspective": "The FBI",
+      "description": "It said it was investigating and that Patel had spoken to select members of Congress."
+    }
+  ],
+  "mined_at": "2026-12-11T11:14:35+00:00",
+  "source_published_at": "Thu, 10 Dec 2026 19:47:37 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+  "category": "News",
+  "source_word_count": 670,
+  "detail_status": "full"
+}

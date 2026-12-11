@@ -1,0 +1,126 @@
+{
+  "title": "Lawmaker Says FBI Website Hack Exposed 100,000 People",
+  "summary": "A lawmaker says hackers broke into an FBI website this fall and took personal information belonging to at least 100,000 people. The website was FBIJobs.gov, the main portal where people learn about FBI jobs and begin applying.\n\nRepresentative Jamie Raskin of Maryland made the claim in a letter dated Wednesday. He said the September breach was carried out by a hacking group that calls itself ShinyHunters. According to Raskin, the FBI told Congress the hack affected at least 100,000 people, and the total will likely be significantly higher. Those affected included agents and other law enforcement officers, as well as White House personnel, federal judges and congressional staff whose security-clearance investigation materials were involved.\n\nRaskin called the breach the result of extreme negligence. He said the hackers used a software weakness that the FBI already knew about but did not adequately address, leaving sensitive files unprotected for months. He asked FBI Director Kash Patel to testify before Congress and explain why the failures happened and how they will be prevented.\n\nThe FBI had acknowledged the intrusion in September and said it was investigating claims that very sensitive data about thousands of agents and applicants had been stolen. ShinyHunters said it acted because of what it claimed were false allegations in an FBI advisory from May. That advisory had described the group as specializing in large-scale data breaches and extortion.\n\nThis was one of several digital breaches affecting the FBI over the past year, Raskin said. The bureau is also investigating a recent hack of a criminal-justice database, but has not publicly said how large that one was. The FBI said Patel had spoken to select members of Congress and offered phone briefings.",
+  "why_it_matters": "Stolen personal and security-clearance information can put officials and applicants at risk. The case also raises questions about whether agencies fix known software weaknesses quickly enough.",
+  "image_url": "/article_images/news-sb20cc0e1360b77a0.webp",
+  "keywords": [
+    {
+      "term": "breach",
+      "explanation": "A breach is a break-in or opening that lets someone reach protected information."
+    },
+    {
+      "term": "negligence",
+      "explanation": "Negligence means failing to take proper care when you have a duty to do so."
+    },
+    {
+      "term": "security-clearance",
+      "explanation": "Security clearance is official permission, after checks, to see secret government information."
+    },
+    {
+      "term": "extortion",
+      "explanation": "Extortion is getting money or something else by threatening someone."
+    },
+    {
+      "term": "intrusion",
+      "explanation": "An intrusion is entering a place or system without permission."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which website does the lawmaker say was hacked?",
+      "options": [
+        "A court website",
+        "A Maryland state site",
+        "FBIJobs.gov",
+        "A White House jobs page"
+      ],
+      "correct_answer": "FBIJobs.gov"
+    },
+    {
+      "question": "Who made the claim in a letter dated Wednesday?",
+      "options": [
+        "A federal judge",
+        "ShinyHunters",
+        "Jamie Raskin",
+        "Kash Patel"
+      ],
+      "correct_answer": "Jamie Raskin"
+    },
+    {
+      "question": "At least how many people were affected, according to Raskin?",
+      "options": [
+        "1,000",
+        "1,000,000",
+        "100,000",
+        "10,000"
+      ],
+      "correct_answer": "100,000"
+    },
+    {
+      "question": "What did Raskin say hackers used?",
+      "options": [
+        "A software weakness the FBI already knew about",
+        "An open office door",
+        "A fake job fair",
+        "A stolen password list only"
+      ],
+      "correct_answer": "A software weakness the FBI already knew about"
+    },
+    {
+      "question": "Why did ShinyHunters say it acted?",
+      "options": [
+        "It lost a court case",
+        "It claimed an FBI advisory contained false allegations",
+        "It wanted FBI jobs",
+        "It was hired by Congress"
+      ],
+      "correct_answer": "It claimed an FBI advisory contained false allegations"
+    },
+    {
+      "question": "What did the FBI say about Patel and Congress?",
+      "options": [
+        "He had spoken to select members and offered phone briefings",
+        "He resigned",
+        "He refused all contact",
+        "He testified on Wednesday"
+      ],
+      "correct_answer": "He had spoken to select members and offered phone briefings"
+    }
+  ],
+  "background_read": [
+    "Government job websites collect personal details from applicants, so they must protect that information carefully.",
+    "Hackers look for software weaknesses, and unpatched flaws can leave files exposed even when an agency knows about them.",
+    "People in sensitive public roles may have security-clearance files, which can contain especially private material.",
+    "Congress can ask agency leaders to testify, meaning explain events under questioning and say how similar failures will be prevented."
+  ],
+  "Article_Structure": [
+    "LEAD: Lawmaker says an FBI website hack exposed many people's information",
+    "KEY EVENT: September breach of FBIJobs.gov",
+    "  ├─ WHO: Jamie Raskin reports the claim; ShinyHunters is named",
+    "  └─ SCALE: At least 100,000 people, likely significantly more",
+    "EVIDENCE AND BLAME: Raskin cites a known software weakness and calls it extreme negligence",
+    "RESPONSE: FBI says it is investigating; Patel spoke to select members of Congress",
+    "OPEN QUESTION: How large is the full breach, and how will failures be prevented?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jamie Raskin",
+      "description": "Called the breach the result of extreme negligence and asked the FBI director to testify before Congress."
+    },
+    {
+      "perspective": "ShinyHunters",
+      "description": "Said it acted because of what it claimed were false allegations in an FBI advisory."
+    },
+    {
+      "perspective": "The FBI",
+      "description": "Acknowledged the intrusion, said it was investigating, and said Patel had spoken to select members of Congress."
+    }
+  ],
+  "mined_at": "2026-12-11T11:14:35+00:00",
+  "source_published_at": "Thu, 10 Dec 2026 19:47:37 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+  "category": "News",
+  "source_word_count": 670,
+  "detail_status": "full"
+}

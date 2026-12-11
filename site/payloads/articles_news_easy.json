@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-10-news-1",
+      "id": "2026-12-11-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Wed, 09 Dec 2026 18:55:22 -0500",
-      "mined_at": "2026-12-10T11:08:54+00:00",
-      "source_published_at": "Wed, 09 Dec 2026 18:55:22 -0500",
-      "image_url": "/article_images/news-se9af1670377fab48.webp",
+      "time_ago": "Thu, 10 Dec 2026 18:55:59 -0500",
+      "mined_at": "2026-12-11T11:14:35+00:00",
+      "source_published_at": "Thu, 10 Dec 2026 18:55:59 -0500",
+      "image_url": "/article_images/news-s76b12298b4244a20.webp",
       "category": "News",
-      "title": "Fed Raises Interest Rates Again",
-      "summary": "The Federal Reserve raised its benchmark rate above 4 percent despite White House pressure to lower it."
+      "title": "Israel Chooses a New Leader After a Long Era",
+      "summary": "Parliament approved Gadi Eisenkot as Israel's new prime minister on Thursday, ending Benjamin Netanyahu's long time in power."
     },
     {
-      "id": "2026-12-10-news-2",
-      "source": "CBC World",
-      "time_ago": "Wed, 09 Dec 2026 16:32:31 EST",
-      "mined_at": "2026-12-10T11:08:54+00:00",
-      "source_published_at": "Wed, 09 Dec 2026 16:32:31 EST",
-      "image_url": "/article_images/news-sac07ed7ceab044da.webp",
+      "id": "2026-12-11-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Thu, 10 Dec 2026 19:47:37 -0500",
+      "mined_at": "2026-12-11T11:14:35+00:00",
+      "source_published_at": "Thu, 10 Dec 2026 19:47:37 -0500",
+      "image_url": "/article_images/news-sb20cc0e1360b77a0.webp",
       "category": "News",
-      "title": "Canada Waits for Its World Cup Draw",
-      "summary": "Canada reached the top pot for Friday's draw in Rio, but as its lowest-ranked team it may be a popular opponent to face."
+      "title": "Lawmaker Says Hackers Took Data of 100,000 People",
+      "summary": "Representative Jamie Raskin says a September hack of FBIJobs.gov exposed personal information of at least 100,000 people."
     },
     {
-      "id": "2026-12-10-news-3",
-      "source": "BBC News",
-      "time_ago": "Thu, 10 Dec 2026 00:27:23 GMT",
-      "mined_at": "2026-12-10T11:08:54+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 00:27:23 GMT",
-      "image_url": "/article_images/news-sb4b556fb4ee2933b.webp",
+      "id": "2026-12-11-news-3",
+      "source": "NPR World",
+      "time_ago": "Thu, 10 Dec 2026 17:40:57 -0500",
+      "mined_at": "2026-12-11T11:14:35+00:00",
+      "source_published_at": "Thu, 10 Dec 2026 17:40:57 -0500",
+      "image_url": "/article_images/news-seea2041484ff3e94.webp",
       "category": "News",
-      "title": "A Very Strong El Niño Raises Questions",
-      "summary": "This El Niño may be the strongest in decades, and scientists are asking whether a warming planet is making such events stronger."
+      "title": "Birmingham Lights Up Places Full of History",
+      "summary": "Birmingham's Sacred Ordinary exhibit lights up everyday places through Sunday to preserve civil rights history."
     }
   ]
 }
