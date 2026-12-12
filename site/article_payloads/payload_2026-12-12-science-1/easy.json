@@ -1,0 +1,109 @@
+{
+  "title": "Two Spacecraft Now Orbit Mercury on Their Own",
+  "summary": "Two spacecraft are now going around Mercury on their own for the first time. They reached this point after an eight-year trip through the inner Solar System. Europe's Mercury Planetary Orbiter, called MPO, and Japan's Mio orbiter separated on the night of December 9, 2026, about 8,847 kilometers above Mercury. Teams in Darmstadt, Germany, were roughly 200 million kilometers away. At first, neither spacecraft could talk directly to Earth, so controllers waited for clues. A signal change suggested Mio had been released. Then Japan's Usuda Deep Space Center heard from Mio, and Europe later contacted MPO. Checks showed both were working as expected.\n\nMPO will study Mercury itself, mapping its surface and searching for water ice in polar craters. It should reach its science orbit in March 2027. Mio will fly farther away and study the space around Mercury, including its magnetic field. Together, they may help scientists understand both Mercury and Earth.",
+  "why_it_matters": "Learning how other planets work can help you understand Earth, the planet you live on.",
+  "image_url": "/article_images/science-s033325f467a0893e.webp",
+  "keywords": [
+    {
+      "term": "spacecraft",
+      "explanation": "A spacecraft is a vehicle made to travel and work in space."
+    },
+    {
+      "term": "orbiter",
+      "explanation": "An orbiter is a spacecraft that travels around a planet or moon."
+    },
+    {
+      "term": "controllers",
+      "explanation": "Controllers are people who guide and check a spacecraft from Earth."
+    },
+    {
+      "term": "polar craters",
+      "explanation": "Polar craters are bowl-shaped holes near a planet's north or south pole."
+    },
+    {
+      "term": "magnetic field",
+      "explanation": "A magnetic field is an invisible force around a planet that can affect charged particles."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long did the trip to this point take?",
+      "options": [
+        "Eight years",
+        "Twenty years",
+        "Eight months",
+        "Two years"
+      ],
+      "correct_answer": "Eight years"
+    },
+    {
+      "question": "Which spacecraft belongs to Europe?",
+      "options": [
+        "Usuda",
+        "Mio",
+        "MPO",
+        "Darmstadt"
+      ],
+      "correct_answer": "MPO"
+    },
+    {
+      "question": "Where were the teams mentioned in the story?",
+      "options": [
+        "In Darmstadt, Germany",
+        "In Japan only",
+        "At the Usuda Deep Space Center",
+        "On Mercury"
+      ],
+      "correct_answer": "In Darmstadt, Germany"
+    },
+    {
+      "question": "What will MPO search for in polar craters?",
+      "options": [
+        "Fossil fuels",
+        "Leather armor",
+        "Ocean waves",
+        "Water ice"
+      ],
+      "correct_answer": "Water ice"
+    },
+    {
+      "question": "What will Mio study from farther away?",
+      "options": [
+        "Mercury's magnetic field and surrounding space",
+        "Only Mercury's surface map",
+        "The inside of polar craters",
+        "Weather in California"
+      ],
+      "correct_answer": "Mercury's magnetic field and surrounding space"
+    },
+    {
+      "question": "How did controllers first get a clue that Mio had been released?",
+      "options": [
+        "Mio sent a photograph",
+        "A signal changed",
+        "MPO returned to Earth",
+        "They saw it land"
+      ],
+      "correct_answer": "A signal changed"
+    }
+  ],
+  "background_read": [
+    "Mercury is the planet closest to the Sun, and spacecraft can study it by flying around it instead of landing.",
+    "An orbiter carries instruments that observe a planet and send information back to Earth.",
+    "Two orbiters working at different distances can study both Mercury's surface and the space around it."
+  ],
+  "Article_Structure": [
+    "WHO: Europe's MPO team and Japan's Mio team",
+    "WHAT: The two orbiters separated and began going around Mercury on their own",
+    "WHERE: Above Mercury, with teams contacting them from Earth",
+    "WHY: To study Mercury's surface, polar craters, surrounding space and magnetic field"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-12T11:15:12+00:00",
+  "source_published_at": "Fri, 11 Dec 2026 00:11:18 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+  "category": "Science",
+  "source_word_count": 839,
+  "detail_status": "full"
+}

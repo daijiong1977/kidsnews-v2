@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-11-news-1",
-      "source": "PBS NewsHour",
-      "time_ago": "Thu, 10 Dec 2026 18:55:59 -0500",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 18:55:59 -0500",
-      "image_url": "/article_images/news-s76b12298b4244a20.webp",
+      "id": "2026-12-12-news-1",
+      "source": "BBC News",
+      "time_ago": "Sat, 12 Dec 2026 06:02:14 GMT",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 06:02:14 GMT",
+      "image_url": "/article_images/news-sabe57be29837d2b1.webp",
       "category": "News",
-      "title": "Israel Chooses a New Leader After a Long Era",
-      "summary": "Parliament approved Gadi Eisenkot as Israel's new prime minister on Thursday, ending Benjamin Netanyahu's long time in power."
+      "title": "Ukraine and Russia Consider Holiday Ceasefires",
+      "summary": "Ukraine and Russia support holiday ceasefire ideas, but leaders describe the plan differently and details are not final."
     },
     {
-      "id": "2026-12-11-news-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Thu, 10 Dec 2026 19:47:37 -0500",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 19:47:37 -0500",
-      "image_url": "/article_images/news-sb20cc0e1360b77a0.webp",
+      "id": "2026-12-12-news-2",
+      "source": "CBC World",
+      "time_ago": "Fri, 11 Dec 2026 16:02:33 EST",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 16:02:33 EST",
+      "image_url": "/article_images/news-s6d14fa1342843100.webp",
       "category": "News",
-      "title": "Lawmaker Says Hackers Took Data of 100,000 People",
-      "summary": "Representative Jamie Raskin says a September hack of FBIJobs.gov exposed personal information of at least 100,000 people."
+      "title": "Reports Say Netflix Will Stream Men's World Cup in U.S.",
+      "summary": "Reports say Netflix gained U.S. streaming rights for the 2030 and 2034 Men's World Cups, though FIFA and Netflix have not announced a deal."
     },
     {
-      "id": "2026-12-11-news-3",
-      "source": "NPR World",
-      "time_ago": "Thu, 10 Dec 2026 17:40:57 -0500",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 17:40:57 -0500",
-      "image_url": "/article_images/news-seea2041484ff3e94.webp",
+      "id": "2026-12-12-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 11 Dec 2026 19:37:29 -0500",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 19:37:29 -0500",
+      "image_url": "/article_images/news-s1e786290dc492d32.webp",
       "category": "News",
-      "title": "Birmingham Lights Up Places Full of History",
-      "summary": "Birmingham's Sacred Ordinary exhibit lights up everyday places through Sunday to preserve civil rights history."
+      "title": "Guggenheim Abu Dhabi Opens After a 20-Year Wait",
+      "summary": "The Guggenheim Abu Dhabi opened Friday with 28 galleries and more than 1,000 works after a 20-year wait."
     }
   ]
 }

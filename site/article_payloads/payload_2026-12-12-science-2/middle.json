@@ -1,0 +1,130 @@
+{
+  "title": "Scientists Debate Whether This El Niño Is a Record",
+  "summary": "A very strong El Niño is affecting weather around the world, but scientists disagree about whether it is the strongest ever recorded. El Niño is a natural, temporary warming of much of the central Pacific Ocean. It can shift weather patterns across the planet and adds extra heat on top of global warming caused by burning fossil fuels.\n\nMeteorologists agree this event is powerful, may grow stronger, and is expected to influence extreme weather for months. It has already brought heavy rain to California. In NOAA's monthly update on Thursday, the agency lowered its estimate of a strength record to a 1-in-4 chance, down from 60% a month earlier. NOAA measures El Niño over three-month periods and adjusts for warming oceans. By that method, September through November averaged 2.2 degrees Celsius above adjusted global ocean temperatures, below the 2.4-degree mark from 1982-1983.\n\nOther researchers use different methods. Some compare Pacific temperatures with 30-year normals without NOAA's climate adjustment. By one such calculation, the central Pacific was 3.2 degrees Celsius warmer than normal in October and November, above the previous record of 2.7 degrees set in 2015. The World Meteorological Organization has called it the strongest event since modern records began in 1950.\n\nThe disagreement is mainly about measurement, not danger. NOAA's Wassila Thiaw warned that impacts could continue into spring, including in California, the South, the East and Texas. El Niño tends to move the jet stream, bringing storms to the Pacific coast and southeastern United States. Elsewhere, it can contribute to flooding in places such as Peru and Ecuador and drought in Indonesia. Its rapid warming has been unprecedented, NOAA says, even if the record remains unsettled.",
+  "why_it_matters": "How scientists measure El Niño affects how its strength is described, but either way its weather impacts can bring floods, drought and storms to many regions. The event also adds temporary heat on top of global warming.",
+  "image_url": "/article_images/science-s3faaf22650fc61c6.webp",
+  "keywords": [
+    {
+      "term": "Meteorologists",
+      "explanation": "Scientists who study weather and make forecasts."
+    },
+    {
+      "term": "fossil fuels",
+      "explanation": "Fuels such as coal, oil and gas formed from ancient living things."
+    },
+    {
+      "term": "jet stream",
+      "explanation": "A fast band of wind high in the atmosphere that helps steer storms."
+    },
+    {
+      "term": "drought",
+      "explanation": "A long period with much less rain than usual."
+    },
+    {
+      "term": "unprecedented",
+      "explanation": "Never having happened or been seen before."
+    },
+    {
+      "term": "normals",
+      "explanation": "Long-term average values used as a baseline for comparison."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do scientists mainly disagree about?",
+      "options": [
+        "Whether the Pacific Ocean is warming at all",
+        "Whether California had heavy rain",
+        "Whether El Niño exists",
+        "Whether this El Niño is the strongest ever recorded"
+      ],
+      "correct_answer": "Whether this El Niño is the strongest ever recorded"
+    },
+    {
+      "question": "What is El Niño?",
+      "options": [
+        "A type of fossil fuel",
+        "A river that floods in Peru",
+        "A storm that forms over California",
+        "A natural, temporary warming of much of the central Pacific Ocean"
+      ],
+      "correct_answer": "A natural, temporary warming of much of the central Pacific Ocean"
+    },
+    {
+      "question": "What chance does NOAA now give this event of setting a strength record?",
+      "options": [
+        "60%",
+        "It is certain",
+        "No chance at all",
+        "1-in-4"
+      ],
+      "correct_answer": "1-in-4"
+    },
+    {
+      "question": "By NOAA's method, how did September through November compare with 1982-1983?",
+      "options": [
+        "It averaged 2.2 degrees Celsius, below the 2.4-degree mark",
+        "NOAA did not measure it",
+        "It was warmer than the 1982-1983 mark",
+        "It was exactly the same"
+      ],
+      "correct_answer": "It averaged 2.2 degrees Celsius, below the 2.4-degree mark"
+    },
+    {
+      "question": "What has the World Meteorological Organization called this event?",
+      "options": [
+        "The strongest event since modern records began in 1950",
+        "The weakest since 1950",
+        "An ordinary El Niño",
+        "A drought in Indonesia"
+      ],
+      "correct_answer": "The strongest event since modern records began in 1950"
+    },
+    {
+      "question": "According to the article, the disagreement is mainly about what?",
+      "options": [
+        "Measurement, not danger",
+        "Whether spring will come",
+        "Who should pay for flood damage",
+        "The name El Niño"
+      ],
+      "correct_answer": "Measurement, not danger"
+    }
+  ],
+  "background_read": [
+    "El Niño is a recurring natural warming of part of the Pacific Ocean that can shift rainfall and storm patterns far beyond the Pacific.",
+    "When ocean temperatures rise, the air above them changes too, which can move the jet stream and alter where storms and dry spells occur.",
+    "Scientists compare an El Niño with past events using temperature baselines, and different baselines can make the same event look stronger or weaker.",
+    "Because El Niño adds temporary heat to a warming climate, its effects can be felt on top of longer-term global warming."
+  ],
+  "Article_Structure": [
+    "LEAD: A very strong El Niño is affecting weather worldwide, but scientists disagree on whether it is a record.",
+    "KEY EVENT: NOAA lowered its estimate of a strength record in its monthly update.",
+    "  ├─ WHO: NOAA, other researchers and the World Meteorological Organization",
+    "  └─ WHY THEY DIFFER: They use different measurement methods and baselines",
+    "EVIDENCE: NOAA's adjusted figure stayed below the 1982-1983 mark, while another calculation put recent Pacific warming above a previous record.",
+    "IMPACTS: Heavy rain in California and possible flooding, drought and storms elsewhere into spring.",
+    "OPEN QUESTION: Whether the event will ultimately be judged the strongest ever recorded."
+  ],
+  "perspectives": [
+    {
+      "perspective": "NOAA",
+      "description": "NOAA lowered its estimate of a strength record to a 1-in-4 chance, using three-month periods adjusted for warming oceans."
+    },
+    {
+      "perspective": "Other researchers",
+      "description": "Some researchers comparing temperatures with 30-year normals without NOAA's climate adjustment found warming above the previous record."
+    },
+    {
+      "perspective": "World Meteorological Organization",
+      "description": "It has called this the strongest event since modern records began in 1950."
+    }
+  ],
+  "mined_at": "2026-12-12T11:15:12+00:00",
+  "source_published_at": "Fri, 11 Dec 2026 19:32:43 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/el-nino-remains-dangerous-but-meteorologists-are-divided-on-whether-its-strongest-on-record",
+  "category": "Science",
+  "source_word_count": 1003,
+  "detail_status": "full"
+}

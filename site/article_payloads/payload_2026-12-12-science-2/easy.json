@@ -1,0 +1,126 @@
+{
+  "title": "A Very Strong El Niño, but Is It a Record?",
+  "summary": "A very strong El Niño is changing weather around the world. El Niño is a natural warming of much of the central Pacific Ocean. It can move weather patterns and adds heat on top of global warming from burning fossil fuels. Scientists agree this El Niño is powerful and may grow stronger. It has already brought heavy rain to California and could affect extreme weather for months.\n\nBut is it the strongest ever recorded? Scientists disagree because they measure it in different ways. NOAA now gives it a 1-in-4 chance of setting a strength record, down from 60% a month earlier. By NOAA's method, September through November averaged 2.2 degrees Celsius above adjusted ocean temperatures, below the 2.4-degree mark from 1982-1983. Other researchers found the central Pacific 3.2 degrees warmer than normal in October and November, above a 2.7-degree record from 2015. The World Meteorological Organization calls it the strongest since modern records began in 1950. Either way, impacts could continue into spring.",
+  "why_it_matters": "El Niño can change the rain and storms where you live, so knowing its strength helps families prepare.",
+  "image_url": "/article_images/science-s3faaf22650fc61c6.webp",
+  "keywords": [
+    {
+      "term": "El Niño",
+      "explanation": "El Niño is a natural warming of much of the central Pacific Ocean."
+    },
+    {
+      "term": "weather patterns",
+      "explanation": "Weather patterns are the usual ways rain, wind and temperature behave in places."
+    },
+    {
+      "term": "global warming",
+      "explanation": "Global warming is the long-term heating of Earth."
+    },
+    {
+      "term": "fossil fuels",
+      "explanation": "Fossil fuels are fuels such as coal, oil and gas formed from ancient living things."
+    },
+    {
+      "term": "extreme weather",
+      "explanation": "Extreme weather is unusually strong or dangerous weather, such as very heavy rain."
+    },
+    {
+      "term": "adjusted",
+      "explanation": "Adjusted means changed slightly to make a fair comparison."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is El Niño?",
+      "options": [
+        "A storm in California",
+        "A cold ocean current",
+        "A type of fossil fuel",
+        "A natural warming of much of the central Pacific Ocean"
+      ],
+      "correct_answer": "A natural warming of much of the central Pacific Ocean"
+    },
+    {
+      "question": "What has this El Niño already brought to California?",
+      "options": [
+        "Snow every day",
+        "A record freeze",
+        "Heavy rain",
+        "Dry weather only"
+      ],
+      "correct_answer": "Heavy rain"
+    },
+    {
+      "question": "Why do scientists disagree about whether it is a record?",
+      "options": [
+        "They have no ocean measurements",
+        "They use different ways to measure it",
+        "They study different planets",
+        "They disagree about where the Pacific is"
+      ],
+      "correct_answer": "They use different ways to measure it"
+    },
+    {
+      "question": "What chance does NOAA now give it of setting a strength record?",
+      "options": [
+        "1 in 4",
+        "It is certain",
+        "1 in 10",
+        "60%"
+      ],
+      "correct_answer": "1 in 4"
+    },
+    {
+      "question": "What did other researchers find for October and November?",
+      "options": [
+        "It was 3.2 degrees warmer than normal",
+        "The central Pacific was colder than normal",
+        "It matched normal temperatures exactly",
+        "It was 2.2 degrees warmer than normal"
+      ],
+      "correct_answer": "It was 3.2 degrees warmer than normal"
+    },
+    {
+      "question": "How long could the impacts continue?",
+      "options": [
+        "Only one more day",
+        "For exactly ten years",
+        "Into spring",
+        "Until the end of the week"
+      ],
+      "correct_answer": "Into spring"
+    }
+  ],
+  "background_read": [
+    "El Niño happens when part of the Pacific Ocean becomes warmer than usual.",
+    "The warm ocean can shift winds and rain, changing weather in places far away.",
+    "Scientists compare ocean temperatures with past measurements to judge how strong an El Niño is."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at NOAA, other researchers and the World Meteorological Organization",
+    "WHAT: They are measuring a very strong El Niño and debating whether it is a record",
+    "WHERE: In the central Pacific Ocean, with weather effects reaching places such as California",
+    "WHY: Its strength matters because it can affect extreme weather for months"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NOAA",
+      "description": "NOAA gives it a 1-in-4 chance of setting a strength record by its method."
+    },
+    {
+      "perspective": "Other researchers",
+      "description": "They measured a larger warming that was above an earlier record."
+    },
+    {
+      "perspective": "World Meteorological Organization",
+      "description": "It calls this the strongest since modern records began."
+    }
+  ],
+  "mined_at": "2026-12-12T11:15:12+00:00",
+  "source_published_at": "Fri, 11 Dec 2026 19:32:43 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/el-nino-remains-dangerous-but-meteorologists-are-divided-on-whether-its-strongest-on-record",
+  "category": "Science",
+  "source_word_count": 1003,
+  "detail_status": "full"
+}

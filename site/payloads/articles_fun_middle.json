@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-11-fun-1",
-      "source": "Rolling Stone Music",
-      "time_ago": "Fri, 11 Dec 2026 09:16:06 +0000",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 09:16:06 +0000",
-      "image_url": "/article_images/fun-sd8645b53b95526a7.webp",
+      "id": "2026-12-12-fun-1",
+      "source": "Variety",
+      "time_ago": "Sat, 12 Dec 2026 03:41:00 +0000",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 03:41:00 +0000",
+      "image_url": "/article_images/fun-se1b062b83ffc483b.webp",
       "category": "Fun",
-      "title": "Imagine Dragons Team Up With Lil Baby for a Superman Song",
-      "summary": "Imagine Dragons and Lil Baby released a Superman-inspired song for the upcoming game Injustice 3, due in April 2027."
+      "title": "SpongeBob and Friends Are Building a Cozy Campground",
+      "summary": "Nickelodeon Cozy Adventures will let players rebuild campgrounds with SpongeBob, Katara and Garfield when it launches in 2027."
     },
     {
-      "id": "2026-12-11-fun-2",
+      "id": "2026-12-12-fun-2",
       "source": "Space.com",
-      "time_ago": "Thu, 10 Dec 2026 22:34:43 +0000",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 22:34:43 +0000",
-      "image_url": "/article_images/fun-s34fe5cc617650b4c.webp",
+      "time_ago": "Fri, 11 Dec 2026 19:00:00 +0000",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 19:00:00 +0000",
+      "image_url": "/article_images/fun-se33b6ae4eba43b9c.webp",
       "category": "Fun",
-      "title": "Spaceballs Returns With a Trailer Full of Movie Jokes",
-      "summary": "The first Spaceballs: The New One trailer mixes returning stars with jokes about Star Wars, Dune, Avatar, and more."
+      "title": "A Dreidel Twirled in Space for Hanukkah",
+      "summary": "NASA astronaut Jessica Meir spun a dreidel aboard the International Space Station for the final night of Hanukkah on December 11."
     },
     {
-      "id": "2026-12-11-fun-3",
-      "source": "Science News Explores",
-      "time_ago": "Thu, 10 Dec 2026 11:30:00 +0000",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 11:30:00 +0000",
-      "image_url": "/article_images/fun-s76d9a5177ab51767.webp",
+      "id": "2026-12-12-fun-3",
+      "source": "Live Science",
+      "time_ago": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/fun-s524852a631c3a67c.webp",
       "category": "Fun",
-      "title": "Is Brain Rot Really Rotting Our Brains?",
-      "summary": "Writer Kathryn Hulick explored the research on brain rot and found balance, sleep, and time offline matter most."
+      "title": "What Happened to Queen Nefertiti?",
+      "summary": "Experts say Nefertiti may have ruled as Neferneferuaten after Akhenaten's death, but her later life and burial remain unknown."
     }
   ]
 }

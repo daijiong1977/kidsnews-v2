@@ -1,0 +1,117 @@
+{
+  "title": "Two Spacecraft Now Orbit Mercury Separately",
+  "summary": "Two spacecraft are now orbiting Mercury on their own for the first time, after an eight-year journey through the inner Solar System. The European Space Agency's Mercury Planetary Orbiter, called MPO, and the Japan Aerospace Exploration Agency's Mio orbiter separated on the night of December 9, 2026.\n\nThe separation happened about 8,847 kilometers above Mercury's surface. Teams watched from ESA's operations centre in Darmstadt, Germany, roughly 200 million kilometers away. Neither spacecraft could talk directly to Earth at the exact moment they parted, so controllers had to wait for clues. First came a change in a Doppler signal, suggesting a small bump in velocity as Mio was released. Then Japan's Usuda Deep Space Center received a signal from Mio, and ESA later made contact with MPO through its New Norcia ground station. Engineers then checked detailed telemetry and health data to confirm both orbiters were working as expected.\n\nWhy send two spacecraft instead of one? Together, they can measure Mercury and its surroundings at the same time from different places. MPO will focus mainly on the planet itself. It is expected to reach its science orbit, 480 by 1,500 kilometers in altitude, in March 2027. Its cameras and spectrometers will map the surface, study what it is made of, investigate how Mercury formed, and search for water ice inside polar craters. Other instruments will probe the planet's deep interior and gravity.\n\nMio will travel in a more distant orbit and study the space around Mercury, including how the Sun affects its unusual magnetic field, gases escaping from the planet, and interplanetary dust nearby. Mercury and Earth are the only rocky planets in our Solar System with magnetic fields generated deep in their cores, so learning how Mercury works may also teach scientists about Earth's formation and evolution.",
+  "why_it_matters": "Measuring a planet and its surroundings at the same time can show how the Sun affects a rocky world. That may also sharpen scientists' understanding of how Earth formed and evolved.",
+  "image_url": "/article_images/science-s033325f467a0893e.webp",
+  "keywords": [
+    {
+      "term": "telemetry",
+      "explanation": "Data sent back by a spacecraft about how it is working."
+    },
+    {
+      "term": "spectrometers",
+      "explanation": "Instruments that split light to work out what materials are made of."
+    },
+    {
+      "term": "Doppler signal",
+      "explanation": "A signal whose frequency changes when its source moves toward or away from the receiver."
+    },
+    {
+      "term": "interplanetary",
+      "explanation": "Existing or travelling in the space between planets."
+    },
+    {
+      "term": "velocity",
+      "explanation": "How fast something moves in a particular direction."
+    },
+    {
+      "term": "polar craters",
+      "explanation": "Bowl-shaped hollows near a planet's poles, often made by impacts."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What happened for the first time, according to the article?",
+      "options": [
+        "A spacecraft landed on Mercury",
+        "Two spacecraft began orbiting Mercury separately",
+        "Mercury was photographed from Earth",
+        "A spacecraft returned from Mercury to Earth"
+      ],
+      "correct_answer": "Two spacecraft began orbiting Mercury separately"
+    },
+    {
+      "question": "When did MPO and Mio separate?",
+      "options": [
+        "After eight days in orbit",
+        "In March 2027",
+        "Before leaving Earth",
+        "On the night of December 9, 2026"
+      ],
+      "correct_answer": "On the night of December 9, 2026"
+    },
+    {
+      "question": "Why did controllers have to wait for clues after the separation?",
+      "options": [
+        "The spacecraft were turned off",
+        "Clouds blocked their view",
+        "Neither spacecraft could talk directly to Earth at that moment",
+        "The ground stations were closed"
+      ],
+      "correct_answer": "Neither spacecraft could talk directly to Earth at that moment"
+    },
+    {
+      "question": "What will MPO mainly study?",
+      "options": [
+        "Only dust far from Mercury",
+        "The Sun's surface",
+        "Earth's oceans",
+        "The planet Mercury itself"
+      ],
+      "correct_answer": "The planet Mercury itself"
+    },
+    {
+      "question": "What will Mio mainly study?",
+      "options": [
+        "Earth's magnetic field from the ground",
+        "Mercury's polar craters only",
+        "The space around Mercury",
+        "How to land on Mercury"
+      ],
+      "correct_answer": "The space around Mercury"
+    },
+    {
+      "question": "Why might studying Mercury help scientists understand Earth?",
+      "options": [
+        "Both planets are covered in water ice",
+        "Both planets have magnetic fields generated deep in their cores",
+        "Both planets are the same size",
+        "Both planets have the same orbit"
+      ],
+      "correct_answer": "Both planets have magnetic fields generated deep in their cores"
+    }
+  ],
+  "background_read": [
+    "Mercury is the rocky planet closest to the Sun, and its surface and thin surroundings are shaped by intense sunlight and the solar wind.",
+    "An orbiter circles a planet so its instruments can study the surface, interior and nearby space over a long period.",
+    "Using two orbiters lets scientists measure the planet and the space around it at the same time from different places, which helps them connect changes in one to changes in the other.",
+    "Mercury's magnetic field is generated deep inside the planet, so studying it can also give clues about how rocky planets form and change."
+  ],
+  "Article_Structure": [
+    "LEAD: Two spacecraft are orbiting Mercury independently for the first time after an eight-year journey.",
+    "KEY EVENT: Europe's MPO and Japan's Mio separated above Mercury.",
+    "  ├─ WHO: The European Space Agency and the Japan Aerospace Exploration Agency",
+    "  └─ WHEN: The night of December 9, 2026",
+    "EVIDENCE: A Doppler signal change, signals received in Japan and at New Norcia, and telemetry checks showed both orbiters were working.",
+    "TWO ROLES: MPO studies the planet itself, while Mio studies the space around Mercury.",
+    "OPEN QUESTION: What the paired measurements will reveal about Mercury's formation, interior, magnetic field and possible polar water ice."
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-12T11:15:12+00:00",
+  "source_published_at": "Fri, 11 Dec 2026 00:11:18 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+  "category": "Science",
+  "source_word_count": 839,
+  "detail_status": "full"
+}

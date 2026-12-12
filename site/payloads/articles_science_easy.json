@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-11-science-1",
-      "source": "ScienceDaily Most Popular",
-      "time_ago": "Thu, 10 Dec 2026 07:01:33 EST",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 07:01:33 EST",
-      "image_url": "/article_images/science-s8a22108d3724d8b2.webp",
+      "id": "2026-12-12-science-1",
+      "source": "ScienceDaily All",
+      "time_ago": "Fri, 11 Dec 2026 00:11:18 EST",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 00:11:18 EST",
+      "image_url": "/article_images/science-s033325f467a0893e.webp",
       "category": "Science",
-      "title": "A Spacecraft to Jupiter Looks Back at Earth",
-      "summary": "Europa Clipper used Earth's gravity on December 3 to head toward Jupiter, practicing its tools and photographing Earth along the way."
+      "title": "Two Spacecraft Now Orbit Mercury on Their Own",
+      "summary": "Europe's MPO and Japan's Mio separated on December 9, beginning the first mission with two spacecraft independently orbiting Mercury."
     },
     {
-      "id": "2026-12-11-science-2",
+      "id": "2026-12-12-science-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 11 Dec 2026 19:32:43 -0500",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 19:32:43 -0500",
+      "image_url": "/article_images/science-s3faaf22650fc61c6.webp",
+      "category": "Science",
+      "title": "A Very Strong El Niño, but Is It a Record?",
+      "summary": "Scientists agree this El Niño is very strong, but different ways of measuring it give different answers about whether it breaks the record."
+    },
+    {
+      "id": "2026-12-12-science-3",
       "source": "Live Science",
-      "time_ago": "Fri, 11 Dec 2026 10:00:00 +0000",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 10:00:00 +0000",
-      "image_url": "/article_images/science-s14ac2245ff9abe5e.webp",
+      "time_ago": "Fri, 11 Dec 2026 17:07:15 +0000",
+      "mined_at": "2026-12-12T11:15:12+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 17:07:15 +0000",
+      "image_url": "/article_images/science-sed458c1e0fab2127.webp",
       "category": "Science",
-      "title": "Ordinary Ancient Egyptians Take Center Stage",
-      "summary": "The Penn Museum's redone Egyptian galleries show more than 1,000 artifacts and focus on ordinary ancient Egyptians, not just pharaohs."
-    },
-    {
-      "id": "2026-12-11-science-3",
-      "source": "DOGOnews",
-      "time_ago": "",
-      "mined_at": "2026-12-11T11:14:35+00:00",
-      "source_published_at": "",
-      "image_url": "/article_images/science-s1bed52da08c5178b.webp",
-      "category": "Science",
-      "title": "December 21 Is the Shortest Day of the Year",
-      "summary": "December 21 is the winter solstice in the Northern Hemisphere, the shortest day of the year, caused by Earth's tilted axis."
+      "title": "Old Iron Armor Found Near the Terracotta Army",
+      "summary": "A complete iron suit from a rich Qin tomb suggests the first emperor's real army used more varied equipment than the clay warriors show."
     }
   ]
 }

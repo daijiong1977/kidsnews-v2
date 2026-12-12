@@ -1,0 +1,127 @@
+{
+  "title": "Reports Say Netflix Has Won U.S. Men's World Cup Rights",
+  "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 Men's World Cups, according to three people with knowledge of the negotiations who spoke to The Associated Press on Friday. The agreements have not been announced by FIFA or Netflix, so the people spoke on condition of anonymity. The New York Post first reported that Netflix had gained the English- and Spanish-language rights. CBC Sports said it had not independently verified the reports, and Netflix declined to comment.\n\nIn December 2024, the streaming service secured rights to the 2027 and 2031 Women's World Cups. The 2027 tournament will be in Brazil. The 2031 tournament will take place in the United States, Mexico, Costa Rica and Jamaica.\n\nThe 2030 men's tournament will be co-hosted by Morocco, Portugal and Spain, with special matches in Argentina, Paraguay and Uruguay to mark 100 years since the first tournament. Netflix announced in October that it had bought exclusive rights to broadcast that World Cup in Spain. The 2034 men's tournament will be held in Saudi Arabia.\n\nFox Sports had carried the previous three Men's and Women's World Cups. Fox said FIFA informed it that it would not retain the rights. In a statement, Fox Sports said it was disappointed and argued that putting the tournament behind an exclusive paywall would reduce accessibility and make it costlier for American consumers. The National Association of Broadcasters also criticized the reported move, saying it could leave millions of fans behind as families face rising costs for live sports.\n\nFox averaged 7.737 million viewers for 104 matches at the 2026 tournament, according to Nielsen. Spain's 1-0 extra-time victory over Argentina averaged more than 60 million U.S. viewers overall. ",
+  "why_it_matters": "Where World Cup matches are shown affects how easily and cheaply millions of fans can watch them. A move to an exclusive streaming service could change what families must pay for live sports.",
+  "image_url": "/article_images/news-s6d14fa1342843100.webp",
+  "keywords": [
+    {
+      "term": "negotiations",
+      "explanation": "Talks between people or groups who are trying to reach an agreement."
+    },
+    {
+      "term": "anonymity",
+      "explanation": "Keeping a person's name secret so others do not know who they are."
+    },
+    {
+      "term": "verified",
+      "explanation": "Checked carefully to make sure something is true."
+    },
+    {
+      "term": "exclusive",
+      "explanation": "Given to only one person or company and no one else."
+    },
+    {
+      "term": "paywall",
+      "explanation": "A system that makes people pay before they can watch or read something."
+    },
+    {
+      "term": "accessibility",
+      "explanation": "How easy it is for people to reach or use something."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which Men's World Cups do reports say Netflix will stream in the United States?",
+      "options": [
+        "The 2027 and 2031 tournaments",
+        "The previous three tournaments",
+        "The 2030 and 2034 tournaments",
+        "Only the 2030 tournament in Spain"
+      ],
+      "correct_answer": "The 2030 and 2034 tournaments"
+    },
+    {
+      "question": "Who told The Associated Press about the reported agreements?",
+      "options": [
+        "FIFA",
+        "Fox Sports",
+        "Three people with knowledge of the negotiations",
+        "Netflix"
+      ],
+      "correct_answer": "Three people with knowledge of the negotiations"
+    },
+    {
+      "question": "What is the status of an official announcement from FIFA or Netflix?",
+      "options": [
+        "Neither has announced the agreements",
+        "Only Netflix announced them",
+        "Only FIFA announced them",
+        "Both announced the agreements on Friday"
+      ],
+      "correct_answer": "Neither has announced the agreements"
+    },
+    {
+      "question": "Which Women's World Cup rights did Netflix secure in December 2024?",
+      "options": [
+        "2026 and 2030",
+        "2031 and 2034",
+        "2027 and 2031",
+        "2030 and 2034"
+      ],
+      "correct_answer": "2027 and 2031"
+    },
+    {
+      "question": "Where will the 2034 men's tournament be held?",
+      "options": [
+        "Morocco, Portugal and Spain",
+        "The United States, Mexico, Costa Rica and Jamaica",
+        "Saudi Arabia",
+        "Brazil"
+      ],
+      "correct_answer": "Saudi Arabia"
+    },
+    {
+      "question": "Why did Fox Sports criticize the reported move?",
+      "options": [
+        "It said Netflix had not bought rights in Spain",
+        "It said an exclusive paywall would reduce accessibility and make watching costlier for American consumers",
+        "It said too few matches would be played",
+        "It said the tournament should move to Brazil"
+      ],
+      "correct_answer": "It said an exclusive paywall would reduce accessibility and make watching costlier for American consumers"
+    }
+  ],
+  "background_read": [
+    "The World Cup is a soccer tournament for national teams, organized by FIFA.",
+    "Broadcast rights decide which company can show matches in a country and in which languages.",
+    "Companies compete for those rights because many fans watch live sports on television or streaming services.",
+    "When rights move to a paid streaming service, fans may need a subscription to watch."
+  ],
+  "Article_Structure": [
+    "LEAD: Reports say Netflix won U.S. streaming rights for two future Men's World Cups",
+    "KEY EVENT: The reported agreements cover English- and Spanish-language rights",
+    "  ├─ WHO: Netflix, FIFA and Fox Sports",
+    "  └─ STATUS: FIFA and Netflix have not announced the agreements",
+    "EVIDENCE: Three people with knowledge of the negotiations spoke to The Associated Press",
+    "CONTEXT: Netflix already secured Women's World Cup rights and rights in Spain",
+    "REACTION: Fox Sports and the National Association of Broadcasters criticized the reported move",
+    "OPEN QUESTION: Whether FIFA or Netflix will announce the agreements"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Fox Sports",
+      "description": "Said it was disappointed and argued that an exclusive paywall would reduce accessibility and make watching costlier for American consumers."
+    },
+    {
+      "perspective": "National Association of Broadcasters",
+      "description": "Criticized the reported move, saying it could leave millions of fans behind as families face rising costs for live sports."
+    }
+  ],
+  "mined_at": "2026-12-12T11:15:12+00:00",
+  "source_published_at": "Fri, 11 Dec 2026 16:02:33 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/sports/soccer/netflix-wins-u-s-broadcast-rights-to-2030-and-2034-men-s-world-cups-reports-9.7458202?cmp=rss",
+  "category": "News",
+  "source_word_count": 587,
+  "detail_status": "full"
+}
