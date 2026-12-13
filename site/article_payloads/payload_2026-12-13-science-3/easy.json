@@ -1,0 +1,118 @@
+{
+  "title": "Scientists Crack Nature's Recipe for a Cancer Drug",
+  "summary": "Scientists have found the complete biological recipe for making taxol, also called paclitaxel. It is a widely used cancer drug, but it is costly and hard to manufacture. Taxol treats several cancers, including breast, ovarian and lung cancer. Making it today involves taking related compounds from plants and changing them through many complex chemical reactions.\n\nTaxol was first discovered in yew trees, which make it in their bark. For decades, people used the drug without knowing the exact steps the trees use. Now researchers have pieced together the whole process. Professor Sotirios Kampranis, senior author of the study published in Nature Chemical Biology, calls it a blueprint for making taxol in plants, yeast or other systems.\n\nThe team moved more than twenty yew genes into a fast-growing tobacco species. The engineered plants made taxol at levels like those in yew bark. This is not yet ready for factories, but easier production could one day lower costs.",
+  "why_it_matters": "Easier ways to make important medicines could help sick people in your family and community get treatment.",
+  "image_url": "/article_images/science-s4e0d935e1d37cac6.webp",
+  "keywords": [
+    {
+      "term": "taxol",
+      "explanation": "A widely used drug for treating several cancers."
+    },
+    {
+      "term": "paclitaxel",
+      "explanation": "Another name for the cancer drug taxol."
+    },
+    {
+      "term": "compounds",
+      "explanation": "Substances made by combining two or more elements or parts."
+    },
+    {
+      "term": "blueprint",
+      "explanation": "A detailed plan that shows how to make something."
+    },
+    {
+      "term": "genes",
+      "explanation": "Instructions inside living things that help control how they grow and work."
+    },
+    {
+      "term": "engineered",
+      "explanation": "Changed on purpose using science or technology."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is another name for taxol?",
+      "options": [
+        "Yew bark",
+        "Yeast",
+        "Tobacco",
+        "Paclitaxel"
+      ],
+      "correct_answer": "Paclitaxel"
+    },
+    {
+      "question": "Where was taxol first discovered?",
+      "options": [
+        "In tobacco leaves",
+        "In yeast",
+        "In yew trees",
+        "In lung cells"
+      ],
+      "correct_answer": "In yew trees"
+    },
+    {
+      "question": "Why is taxol hard to make today?",
+      "options": [
+        "It is costly and needs many complex chemical reactions",
+        "Factories refuse to make it",
+        "It can only be made in winter",
+        "No plants contain it"
+      ],
+      "correct_answer": "It is costly and needs many complex chemical reactions"
+    },
+    {
+      "question": "What did the team move into a fast-growing tobacco species?",
+      "options": [
+        "A blueprint",
+        "Cancer cells",
+        "More than twenty yew genes",
+        "Yew bark"
+      ],
+      "correct_answer": "More than twenty yew genes"
+    },
+    {
+      "question": "How much taxol did the engineered plants make?",
+      "options": [
+        "Levels like those in yew bark",
+        "Far more than yew bark",
+        "Only enough for one test",
+        "None at all"
+      ],
+      "correct_answer": "Levels like those in yew bark"
+    },
+    {
+      "question": "What could easier production one day do?",
+      "options": [
+        "Raise costs",
+        "Lower costs",
+        "Make yew trees grow faster",
+        "Stop cancer treatment"
+      ],
+      "correct_answer": "Lower costs"
+    }
+  ],
+  "background_read": [
+    "Some medicines first come from chemicals that plants make naturally in their bodies.",
+    "Making those chemicals in large amounts can be slow and costly when people do not know every step the plant uses.",
+    "If scientists learn the plant's full recipe, they may be able to copy it in faster-growing plants or other living systems."
+  ],
+  "Article_Structure": [
+    "WHO: Researchers led in the study by senior author Professor Sotirios Kampranis",
+    "WHAT: They found the complete recipe yew trees use to make taxol and copied it into tobacco plants.",
+    "WHERE: In engineered fast-growing tobacco plants, using genes from yew trees",
+    "WHY: To make this cancer drug more easily and possibly lower its cost"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Professor Sotirios Kampranis",
+      "description": "He calls the discovery a blueprint for making taxol in plants, yeast or other systems."
+    }
+  ],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sat, 12 Dec 2026 21:00:44 EST",
+  "source_name": "ScienceDaily Top Environment",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+  "category": "Science",
+  "source_word_count": 722,
+  "detail_status": "full"
+}

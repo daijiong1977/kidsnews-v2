@@ -1,0 +1,112 @@
+{
+  "title": "Physicists Send a Word Through a Wall Using Gravity",
+  "summary": "For the first time, physicists have used gravity to send a message, and they did it with an old elevator, a brick wall and a gravity sensor in a restroom. In a study published November 18 in Science Advances, University of Queensland researchers moved a 1950s elevator's 4,000-pound, or 1,800-kilogram, counterweight up and down to spell one word: gravity. A gravimeter on the other side of the wall picked up the signal and decoded it. A gravimeter measures tiny changes in gravity's pull.\n\nPhones, Wi-Fi and satellite links use electromagnetic signals, which some barriers can weaken or block. Gravitational signals cannot be screened out by ordinary material in their path, so the experiment shows, at least in principle, a way to communicate where radio waves and light cannot reach.\n\nThe team needed a big mass it could move on command. It considered water tanks before choosing the oldest elevator on campus, in the Parnell Building. Its shaft runs beside a restroom wall, so the borrowed gravimeter sat on the restroom floor. A team member sent the elevator between two floors, shifting the counterweight about 18 feet, or 5.4 meters. One position meant binary 0 and the other meant 1. At its closest, the counterweight's center was about 2.2 feet, or 0.7 meters, from the sensor.\n\nEach move took about 25 seconds, followed by waiting and measuring. The 63-bit message took just over an hour of elevator rides. The gravity change detected was only about five-billionths the strength of gravity at Earth's surface, yet the decoded message matched the one sent.",
+  "why_it_matters": "The experiment shows a possible way to communicate through barriers that block radio waves and light, even though the method is far too slow for everyday use.",
+  "image_url": "/article_images/science-s529045bcd001717f.webp",
+  "keywords": [
+    {
+      "term": "physicists",
+      "explanation": "Scientists who study matter, energy and forces such as gravity."
+    },
+    {
+      "term": "counterweight",
+      "explanation": "A heavy weight that balances another weight, such as an elevator car."
+    },
+    {
+      "term": "gravimeter",
+      "explanation": "An instrument that measures very small changes in gravity's pull."
+    },
+    {
+      "term": "electromagnetic",
+      "explanation": "Relating to signals made of electric and magnetic waves, such as radio waves and light."
+    },
+    {
+      "term": "binary",
+      "explanation": "A code that uses only two symbols, usually 0 and 1."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What word did the researchers send?",
+      "options": [
+        "elevator",
+        "sensor",
+        "wall",
+        "gravity"
+      ],
+      "correct_answer": "gravity"
+    },
+    {
+      "question": "What did the team move up and down?",
+      "options": [
+        "An elevator counterweight",
+        "A gravimeter",
+        "A water tank",
+        "A brick wall"
+      ],
+      "correct_answer": "An elevator counterweight"
+    },
+    {
+      "question": "Where was the gravimeter placed?",
+      "options": [
+        "On a restroom floor",
+        "On the roof",
+        "Inside the elevator",
+        "In a water tank"
+      ],
+      "correct_answer": "On a restroom floor"
+    },
+    {
+      "question": "What did the two elevator positions stand for?",
+      "options": [
+        "Binary 0 and 1",
+        "Yes and no",
+        "Up and down arrows",
+        "Dots and dashes"
+      ],
+      "correct_answer": "Binary 0 and 1"
+    },
+    {
+      "question": "Why might gravitational signals be useful?",
+      "options": [
+        "They work only in elevators",
+        "They are faster than light",
+        "They need no sensor",
+        "They cannot be screened out by ordinary material"
+      ],
+      "correct_answer": "They cannot be screened out by ordinary material"
+    },
+    {
+      "question": "How long did the 63-bit message take to send?",
+      "options": [
+        "About five minutes",
+        "A full day",
+        "Just over an hour",
+        "About 25 seconds"
+      ],
+      "correct_answer": "Just over an hour"
+    }
+  ],
+  "background_read": [
+    "Gravity is the pull between objects with mass, so moving a very heavy object slightly changes the pull nearby.",
+    "Most everyday communication sends electromagnetic signals, which walls and other barriers can weaken or block.",
+    "A gravitational signal passes through ordinary material, but the change it makes is extremely small and hard to detect.",
+    "That is why sending even a short message this way needs a large movable mass and a very sensitive sensor."
+  ],
+  "Article_Structure": [
+    "LEAD: Physicists sent a message using gravity for the first time.",
+    "KEY EVENT: An elevator counterweight was moved to spell the word gravity.",
+    "  ├─ WHO: University of Queensland researchers",
+    "  └─ HOW: Two counterweight positions stood for binary 0 and 1",
+    "EVIDENCE: A gravimeter through a brick wall decoded a matching message.",
+    "OPEN QUESTION: Whether this can become practical communication where radio and light cannot reach."
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sat, 12 Dec 2026 15:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
+  "category": "Science",
+  "source_word_count": 806,
+  "detail_status": "full"
+}

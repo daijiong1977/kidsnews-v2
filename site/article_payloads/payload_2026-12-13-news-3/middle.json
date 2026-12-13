@@ -1,0 +1,129 @@
+{
+  "title": "Social Security Agency Pauses Some State Computer Links After Cyberattacks",
+  "summary": "The Social Security Administration, or SSA, has cut off computer connections from state unemployment insurance programs. The move is meant to protect its data after cyberattacks affected state systems this month.\n\nThe SSA holds data about everyone with a Social Security number. A spokesperson said on Saturday that the agency is looking for ways to restore access for state systems that were not hit or have been confirmed secure, so no cyber incident can spread beyond where it started.\n\nThe decision could make it harder for some people who are out of work to get benefits, especially people making new claims. The exact effect depends on how each state uses federal information and what adjustments it can make.\n\nOne expert said the pause is most likely to stop states from verifying new claims and less likely to affect continuing claims. There have lately been about 192,000 new claims a week on average and nearly 1.7 million continuing claims nationally. Some states might verify new claimants in other ways, but more people could be affected if the connections stay down for a long time.\n\nSince December 4, several state government systems have been attacked. Experts believe the attackers used artificial intelligence tools to move faster and in more places. More than a dozen states told the Associated Press this week that at least one computer portal had recently been affected, and experts believe the real number is higher.\n\nThe federal government has opened a criminal investigation. On Friday, President Donald Trump ordered a federal cybersecurity review. Maryland declared a state of emergency and said National Guard cybersecurity specialists would be mobilized.\n\nAs of Saturday afternoon, unemployment systems remained offline in at least Kansas, Maryland, Missouri, and Texas. Systems in New Jersey and Wisconsin were among those back in service.",
+  "why_it_matters": "The pause links cybersecurity to everyday help for people who have lost jobs. If verification stays blocked, new claimants could wait longer for benefits they need.",
+  "image_url": "/article_images/news-s15042ad903fbff47.webp",
+  "keywords": [
+    {
+      "term": "cyberattacks",
+      "explanation": "Attempts to break into or damage computer systems."
+    },
+    {
+      "term": "unemployment",
+      "explanation": "The state of not having a job while being able to work."
+    },
+    {
+      "term": "verifying",
+      "explanation": "Checking that something is true or correct."
+    },
+    {
+      "term": "portal",
+      "explanation": "A website or entry point used to reach a computer system."
+    },
+    {
+      "term": "cybersecurity",
+      "explanation": "Protecting computers and data from attacks."
+    },
+    {
+      "term": "mobilized",
+      "explanation": "Made ready and sent to do a job."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What has the SSA cut off?",
+      "options": [
+        "Social Security numbers",
+        "Continuing claims in every state",
+        "Computer connections from state unemployment insurance programs",
+        "All state governments"
+      ],
+      "correct_answer": "Computer connections from state unemployment insurance programs"
+    },
+    {
+      "question": "Why did the SSA take this step?",
+      "options": [
+        "To start a criminal investigation",
+        "To save money",
+        "To protect its data after cyberattacks on state systems",
+        "To end unemployment benefits"
+      ],
+      "correct_answer": "To protect its data after cyberattacks on state systems"
+    },
+    {
+      "question": "Which claims is the pause most likely to affect, according to one expert?",
+      "options": [
+        "No claims at all",
+        "Continuing claims",
+        "New claims being verified",
+        "Claims from last year"
+      ],
+      "correct_answer": "New claims being verified"
+    },
+    {
+      "question": "Since when have several state government systems been attacked?",
+      "options": [
+        "Saturday afternoon",
+        "This week only",
+        "Friday",
+        "December 4"
+      ],
+      "correct_answer": "December 4"
+    },
+    {
+      "question": "What did President Donald Trump order on Friday?",
+      "options": [
+        "A state of emergency in Maryland",
+        "The SSA to reconnect all states",
+        "National Guard specialists to verify claims",
+        "A federal cybersecurity review"
+      ],
+      "correct_answer": "A federal cybersecurity review"
+    },
+    {
+      "question": "Which states' unemployment systems remained offline as of Saturday afternoon?",
+      "options": [
+        "Kansas, Maryland, Missouri, and Texas",
+        "Only Maryland",
+        "New Jersey and Wisconsin",
+        "Every state"
+      ],
+      "correct_answer": "Kansas, Maryland, Missouri, and Texas"
+    }
+  ],
+  "background_read": [
+    "Unemployment insurance helps people who lose a job by paying some benefits while they look for work.",
+    "State programs often check federal records to confirm who a claimant is and whether a claim is valid.",
+    "Connecting computer systems makes those checks faster, but a break-in in one system can threaten linked systems.",
+    "Pausing a connection is a way to contain an attack while officials check which systems are safe."
+  ],
+  "Article_Structure": [
+    "LEAD: The SSA paused state computer links after cyberattacks on state systems.",
+    "KEY EVENT: The cutoff aims to protect Social Security data and stop incidents spreading.",
+    "  ├─ WHO: The Social Security Administration and state unemployment programs",
+    "  └─ WHEN: Attacks have hit several state systems since December 4",
+    "EVIDENCE: More than a dozen states reported an affected portal, and experts believe the real number is higher.",
+    "OPEN QUESTION: How long connections stay down will decide how many new claimants are affected."
+  ],
+  "perspectives": [
+    {
+      "perspective": "SSA spokesperson",
+      "description": "Says the agency is looking for ways to restore access for systems not hit or confirmed secure so no incident can spread."
+    },
+    {
+      "perspective": "One expert",
+      "description": "Says the pause is most likely to stop states verifying new claims and less likely to affect continuing claims."
+    },
+    {
+      "perspective": "Experts",
+      "description": "Believe attackers used artificial intelligence tools to move faster and in more places, and that the real number of affected states is higher."
+    }
+  ],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sat, 12 Dec 2026 16:20:19 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+  "category": "News",
+  "source_word_count": 607,
+  "detail_status": "full"
+}

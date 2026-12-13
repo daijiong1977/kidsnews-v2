@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-12-news-1",
-      "source": "BBC News",
-      "time_ago": "Sat, 12 Dec 2026 06:02:14 GMT",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Sat, 12 Dec 2026 06:02:14 GMT",
-      "image_url": "/article_images/news-sabe57be29837d2b1.webp",
+      "id": "2026-12-13-news-1",
+      "source": "NPR World",
+      "time_ago": "Sat, 12 Dec 2026 15:20:28 -0500",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 15:20:28 -0500",
+      "image_url": "/article_images/news-s2a2978cdc9044cd0.webp",
       "category": "News",
-      "title": "Ukraine and Russia Consider Holiday Ceasefires",
-      "summary": "Ukraine and Russia support holiday ceasefire ideas, but leaders describe the plan differently and details are not final."
+      "title": "Geminid Meteor Shower Peaks Sunday Night",
+      "summary": "The Geminids peak Sunday night into Monday, with 50 to 150 meteors an hour possible under the best conditions and no telescope needed."
     },
     {
-      "id": "2026-12-12-news-2",
-      "source": "CBC World",
-      "time_ago": "Fri, 11 Dec 2026 16:02:33 EST",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 16:02:33 EST",
-      "image_url": "/article_images/news-s6d14fa1342843100.webp",
+      "id": "2026-12-13-news-2",
+      "source": "NPR World",
+      "time_ago": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "image_url": "/article_images/news-s6be9cfe24202ab59.webp",
       "category": "News",
-      "title": "Reports Say Netflix Will Stream Men's World Cup in U.S.",
-      "summary": "Reports say Netflix gained U.S. streaming rights for the 2030 and 2034 Men's World Cups, though FIFA and Netflix have not announced a deal."
+      "title": "Once a Refugee, Now He Welcomes Newcomers to Texas",
+      "summary": "Muhammad Bilal fled Afghanistan in 2021 and now helps resettle refugees in San Antonio, even as Afghan arrivals remain frozen under current policy."
     },
     {
-      "id": "2026-12-12-news-3",
+      "id": "2026-12-13-news-3",
       "source": "PBS NewsHour",
-      "time_ago": "Fri, 11 Dec 2026 19:37:29 -0500",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 19:37:29 -0500",
-      "image_url": "/article_images/news-s1e786290dc492d32.webp",
+      "time_ago": "Sat, 12 Dec 2026 16:20:19 -0500",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 16:20:19 -0500",
+      "image_url": "/article_images/news-s15042ad903fbff47.webp",
       "category": "News",
-      "title": "Guggenheim Abu Dhabi Opens After a 20-Year Wait",
-      "summary": "The Guggenheim Abu Dhabi opened Friday with 28 galleries and more than 1,000 works after a 20-year wait."
+      "title": "Social Security Agency Pauses Some State Computer Links After Cyberattacks",
+      "summary": "The Social Security Administration temporarily suspended connections with state unemployment systems after cyberattacks hit state computers, a step that could slow some new benefit claims."
     }
   ]
 }

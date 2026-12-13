@@ -1,0 +1,121 @@
+{
+  "title": "Scientists Crack Nature's Recipe for a Cancer Drug",
+  "summary": "Scientists have uncovered the complete biological recipe for making taxol, also called paclitaxel, a widely used cancer drug that is costly and difficult to manufacture. Taxol treats several forms of cancer, including breast, ovarian and lung cancer. Today, making it involves extracting related compounds from plants, then transforming them through a lengthy series of complex chemical reactions. That complicated process helps make the medicine expensive.\n\nTaxol was originally discovered in yew trees, which naturally produce it in their bark. For decades, people used the drug without fully knowing the precise sequence of biological reactions the trees use. Now researchers have pieced together the entire process. Professor Sotirios Kampranis, senior author of the study published in Nature Chemical Biology, calls it a blueprint that could be used to produce taxol in plants, yeast or other systems.\n\nTo test the recipe, the team identified yew genes thought to be involved and transferred more than twenty of them into Nicotiana benthamiana, a tobacco species that grows rapidly and is relatively easy to modify genetically. It worked. The engineered tobacco plants generated taxol at levels comparable to those naturally found in yew bark. Kampranis says tobacco provides the same cellular environment as yew but grows much faster and is easier to engineer.\n\nThis is not yet a factory-ready solution. Before large-scale production, researchers must permanently integrate the yew genes into tobacco plants so they do not need to be introduced every time. With the pathway mapped, scientists can also investigate yeast fermentation. The hope is that easier biological production could lower costs and make treatment more accessible, especially in low-income countries where affordable taxol is crucial.",
+  "why_it_matters": "Easier biological production could lower the cost of a widely used cancer drug and make treatment more accessible, especially in low-income countries.",
+  "image_url": "/article_images/science-s4e0d935e1d37cac6.webp",
+  "keywords": [
+    {
+      "term": "paclitaxel",
+      "explanation": "Another name for taxol, a widely used cancer drug."
+    },
+    {
+      "term": "compounds",
+      "explanation": "Substances made by combining two or more elements or parts."
+    },
+    {
+      "term": "blueprint",
+      "explanation": "A detailed plan that shows how something can be made."
+    },
+    {
+      "term": "genes",
+      "explanation": "Instructions inside cells that control how living things grow and work."
+    },
+    {
+      "term": "fermentation",
+      "explanation": "A process in which yeast or other microbes change substances, often to make a product."
+    },
+    {
+      "term": "accessible",
+      "explanation": "Easy to get or afford."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is taxol also called?",
+      "options": [
+        "Nicotiana",
+        "Paclitaxel",
+        "Fermentation",
+        "Kampranis"
+      ],
+      "correct_answer": "Paclitaxel"
+    },
+    {
+      "question": "Where was taxol originally discovered?",
+      "options": [
+        "In yew trees",
+        "In tobacco leaves",
+        "In lung cancer",
+        "In yeast"
+      ],
+      "correct_answer": "In yew trees"
+    },
+    {
+      "question": "What did researchers transfer into tobacco plants?",
+      "options": [
+        "Cancer cells",
+        "Yew bark",
+        "More than twenty yew genes",
+        "Chemical reactions"
+      ],
+      "correct_answer": "More than twenty yew genes"
+    },
+    {
+      "question": "How much taxol did the engineered tobacco plants generate?",
+      "options": [
+        "None at all",
+        "Far more than any yew tree",
+        "Levels comparable to those in yew bark",
+        "Only enough for one test"
+      ],
+      "correct_answer": "Levels comparable to those in yew bark"
+    },
+    {
+      "question": "Why is tobacco useful for this work?",
+      "options": [
+        "It is already a factory",
+        "It naturally makes taxol in its bark",
+        "It grows much faster and is easier to engineer than yew",
+        "It needs no genes"
+      ],
+      "correct_answer": "It grows much faster and is easier to engineer than yew"
+    },
+    {
+      "question": "What must happen before large-scale production?",
+      "options": [
+        "Taxol must be rediscovered",
+        "Yew genes must be permanently integrated into tobacco plants",
+        "Tobacco must grow more slowly",
+        "Yeast must be banned"
+      ],
+      "correct_answer": "Yew genes must be permanently integrated into tobacco plants"
+    }
+  ],
+  "background_read": [
+    "Some medicines first come from natural substances that plants make in their own cells.",
+    "A biological pathway is a chain of chemical steps, with genes providing instructions for each step.",
+    "Moving genes into a fast-growing plant or yeast can turn that organism into a living factory for a substance.",
+    "Mapping the full pathway matters because a missing step can stop production entirely."
+  ],
+  "Article_Structure": [
+    "LEAD: Scientists uncovered the complete biological recipe for making taxol.",
+    "KEY EVENT: More than twenty yew genes were transferred into fast-growing tobacco.",
+    "  ├─ WHO: Researchers led by senior author Sotirios Kampranis",
+    "  └─ RESULT: Engineered tobacco made taxol at levels comparable to yew bark",
+    "EVIDENCE: The study was published in Nature Chemical Biology.",
+    "OPEN QUESTION: Whether permanent gene integration or yeast fermentation can support large-scale production."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Sotirios Kampranis",
+      "description": "He calls the mapped pathway a blueprint for producing taxol in plants, yeast or other systems, and says tobacco grows much faster and is easier to engineer than yew."
+    }
+  ],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sat, 12 Dec 2026 21:00:44 EST",
+  "source_name": "ScienceDaily Top Environment",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+  "category": "Science",
+  "source_word_count": 722,
+  "detail_status": "full"
+}

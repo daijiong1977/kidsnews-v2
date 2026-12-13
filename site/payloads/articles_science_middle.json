@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-12-science-1",
-      "source": "ScienceDaily All",
-      "time_ago": "Fri, 11 Dec 2026 00:11:18 EST",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 00:11:18 EST",
-      "image_url": "/article_images/science-s033325f467a0893e.webp",
-      "category": "Science",
-      "title": "Two Spacecraft Now Orbit Mercury Separately",
-      "summary": "Europe's MPO and Japan's Mio separated on December 9, beginning the first mission with two spacecraft independently orbiting Mercury."
-    },
-    {
-      "id": "2026-12-12-science-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Fri, 11 Dec 2026 19:32:43 -0500",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 19:32:43 -0500",
-      "image_url": "/article_images/science-s3faaf22650fc61c6.webp",
-      "category": "Science",
-      "title": "Scientists Debate Whether This El Niño Is a Record",
-      "summary": "Meteorologists agree this El Niño is very strong, but different measurement methods give different answers about whether it breaks the record."
-    },
-    {
-      "id": "2026-12-12-science-3",
+      "id": "2026-12-13-science-1",
       "source": "Live Science",
-      "time_ago": "Fri, 11 Dec 2026 17:07:15 +0000",
-      "mined_at": "2026-12-12T11:15:12+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 17:07:15 +0000",
-      "image_url": "/article_images/science-sed458c1e0fab2127.webp",
+      "time_ago": "Sat, 12 Dec 2026 15:00:00 +0000",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 15:00:00 +0000",
+      "image_url": "/article_images/science-s529045bcd001717f.webp",
       "category": "Science",
-      "title": "China's Oldest Complete Iron Armor Found Near Terracotta Army",
-      "summary": "A complete iron suit from a lavish Qin tomb suggests the first emperor's real army used more varied equipment than the clay warriors show."
+      "title": "Physicists Send a Word Through a Wall Using Gravity",
+      "summary": "Australian physicists moved an elevator counterweight to encode the word gravity, and a sensor detected the tiny signal through a brick wall."
+    },
+    {
+      "id": "2026-12-13-science-2",
+      "source": "ScienceDaily Top Environment",
+      "time_ago": "Sat, 12 Dec 2026 08:36:16 EST",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 08:36:16 EST",
+      "image_url": "/article_images/science-s8ff42e96afaf3fbe.webp",
+      "category": "Science",
+      "title": "Cameras on Whale Sharks Reveal Secret Snacking",
+      "summary": "Shark-mounted cameras showed whale sharks feeding from the surface to the seafloor, often snacking with low-effort methods."
+    },
+    {
+      "id": "2026-12-13-science-3",
+      "source": "ScienceDaily Top Environment",
+      "time_ago": "Sat, 12 Dec 2026 21:00:44 EST",
+      "mined_at": "2026-12-13T11:17:04+00:00",
+      "source_published_at": "Sat, 12 Dec 2026 21:00:44 EST",
+      "image_url": "/article_images/science-s4e0d935e1d37cac6.webp",
+      "category": "Science",
+      "title": "Scientists Crack Nature's Recipe for a Cancer Drug",
+      "summary": "Researchers mapped how yew trees make taxol and used more than twenty yew genes to produce it in fast-growing tobacco plants."
     }
   ]
 }

@@ -1,0 +1,129 @@
+{
+  "title": "Once a Refugee, Now He Welcomes Newcomers to Texas",
+  "summary": "Last month, Muhammad Bilal waited past midnight at San Antonio International Airport for a white South African family to arrive. Welcoming newcomers is his job, and he says he loves it because he was a refugee himself.\n\nBilal works at the San Antonio office of Global Refuge, one of the groups that helped him after he fled Afghanistan for the United States in 2021. He tells arrivals that the United States is a great place with lots of opportunity.\n\nHis own country is currently banned from traveling to the United States, and the source reports that white South African Afrikaners are the only group of refugees being accepted right now. Bilal says that does not change how he greets newcomers.\n\nBilal lost the use of one leg because of childhood polio. Wheelchair basketball helped him feel that his life had no limits. He made the Afghan Paralympic team, played internationally, learned English, and worked with aid groups, including one that helped Afghan girls play sports. That work made him a target for the Taliban when they swept into Kabul in August 2021.\n\nHe and his pregnant wife escaped in the American airlift, leaving behind almost everything, including his wheelchair. Now they have two children, Bilal plays in a wheelchair league, and he volunteers at a free refugee medical clinic.\n\nMany Afghans who worked with the United States are still waiting for asylum or trying to reach the country, while the Trump administration has frozen the process. The administration says citizens from Afghanistan are a threat and that past programs did not vet people properly. Global Refuge chief executive Krish O'Mara Vignarajah says many Afghans risked everything to help the United States, followed the rules, and now feel betrayed.",
+  "why_it_matters": "Bilal's story shows how refugee policy affects real families on both sides of the airport door. It also raises questions about fairness when one group is accepted while others who helped the United States still wait.",
+  "image_url": "/article_images/news-s6be9cfe24202ab59.webp",
+  "keywords": [
+    {
+      "term": "refugee",
+      "explanation": "A person who has fled their home country to escape danger."
+    },
+    {
+      "term": "asylum",
+      "explanation": "Protection given by a country to someone fleeing danger at home."
+    },
+    {
+      "term": "polio",
+      "explanation": "A disease that can damage nerves and cause loss of movement."
+    },
+    {
+      "term": "Paralympic",
+      "explanation": "Relating to the sports games for athletes with disabilities."
+    },
+    {
+      "term": "airlift",
+      "explanation": "Moving people or supplies by aircraft, often in an emergency."
+    },
+    {
+      "term": "vet",
+      "explanation": "To check someone carefully before allowing them to do something."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did Muhammad Bilal wait past midnight last month?",
+      "options": [
+        "San Antonio International Airport",
+        "A wheelchair basketball court",
+        "Kabul airport",
+        "A free medical clinic"
+      ],
+      "correct_answer": "San Antonio International Airport"
+    },
+    {
+      "question": "Which group does Bilal work for in San Antonio?",
+      "options": [
+        "An aid group for girls' sports",
+        "Global Refuge",
+        "The Afghan Paralympic team",
+        "The Trump administration"
+      ],
+      "correct_answer": "Global Refuge"
+    },
+    {
+      "question": "When did Bilal flee Afghanistan for the United States?",
+      "options": [
+        "Last month",
+        "After the process was frozen",
+        "In childhood",
+        "August 2021"
+      ],
+      "correct_answer": "August 2021"
+    },
+    {
+      "question": "Why did Bilal lose the use of one leg?",
+      "options": [
+        "A wheelchair accident",
+        "Childhood polio",
+        "The American airlift",
+        "A basketball injury"
+      ],
+      "correct_answer": "Childhood polio"
+    },
+    {
+      "question": "What does Bilal tell new arrivals about the United States?",
+      "options": [
+        "They should not stay",
+        "Only athletes can succeed",
+        "It has no opportunity",
+        "It is a great place with lots of opportunity"
+      ],
+      "correct_answer": "It is a great place with lots of opportunity"
+    },
+    {
+      "question": "What does the Trump administration say about past programs?",
+      "options": [
+        "They helped too few athletes",
+        "They should be expanded at once",
+        "They did not vet people properly",
+        "They vetted people properly"
+      ],
+      "correct_answer": "They did not vet people properly"
+    }
+  ],
+  "background_read": [
+    "Refugees are people who flee danger in their home country and seek safety in another country.",
+    "Resettlement groups help newcomers with basics such as housing, language, medical care, and finding work.",
+    "Asylum is a form of protection that a government may grant after checking a person's case.",
+    "When governments freeze or limit arrivals, families can be left waiting while rules and checks are argued over."
+  ],
+  "Article_Structure": [
+    "LEAD: A former refugee now welcomes newcomers at a Texas airport.",
+    "KEY EVENT: Bilal greets arrivals for Global Refuge even as Afghan arrivals are frozen.",
+    "  ├─ WHO: Muhammad Bilal, who fled Afghanistan in 2021",
+    "  └─ WHERE: San Antonio, Texas",
+    "EVIDENCE: His polio, Paralympic career, and escape in the American airlift shaped his path.",
+    "OPEN QUESTION: Many Afghans who worked with the United States are still waiting for asylum."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Muhammad Bilal",
+      "description": "Says he loves welcoming newcomers and that current policy does not change how he greets them."
+    },
+    {
+      "perspective": "Trump administration",
+      "description": "Says citizens from Afghanistan are a threat and that past programs did not vet people properly."
+    },
+    {
+      "perspective": "Krish O'Mara Vignarajah",
+      "description": "Says many Afghans risked everything to help the United States, followed the rules, and now feel betrayed."
+    }
+  ],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sun, 13 Dec 2026 05:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+  "category": "News",
+  "source_word_count": 1127,
+  "detail_status": "full"
+}

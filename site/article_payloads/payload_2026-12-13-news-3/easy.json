@@ -1,0 +1,126 @@
+{
+  "title": "Social Security Agency Pauses Some State Computer Links After Cyberattacks",
+  "summary": "The Social Security Administration, or SSA, has cut off computer connections from state unemployment insurance programs. It wants to protect its data after cyberattacks hit state systems this month.\n\nThe SSA holds data about everyone with a Social Security number. A spokesperson said on Saturday that the agency is looking for ways to restore access for state systems that were not hit or have been confirmed secure. That could stop a cyber incident from spreading.\n\nThe pause could make it harder for some people without jobs to get benefits, especially people making new claims. One expert said continuing claims are less likely to be affected.\n\nSince December 4, several state government systems have been attacked. Experts believe the attackers used artificial intelligence tools to move faster. The federal government has opened a criminal investigation, and President Donald Trump ordered a federal cybersecurity review on Friday. As of Saturday afternoon, unemployment systems were still offline in at least Kansas, Maryland, Missouri, and Texas.",
+  "why_it_matters": "Kids may hear grown-ups at home worry if a parent who lost a job has trouble getting benefits.",
+  "image_url": "/article_images/news-s15042ad903fbff47.webp",
+  "keywords": [
+    {
+      "term": "cyberattacks",
+      "explanation": "Cyberattacks are attacks on computer systems, often to steal or damage information."
+    },
+    {
+      "term": "unemployment insurance",
+      "explanation": "Unemployment insurance is a program that gives money to people who have lost their jobs."
+    },
+    {
+      "term": "benefits",
+      "explanation": "Benefits are money or help that people get from a program."
+    },
+    {
+      "term": "claims",
+      "explanation": "Claims are requests people make to get benefits they may be owed."
+    },
+    {
+      "term": "artificial intelligence",
+      "explanation": "Artificial intelligence is computer technology that can do tasks that usually need human thinking."
+    },
+    {
+      "term": "cybersecurity",
+      "explanation": "Cybersecurity is protecting computers and information from attacks."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What has the Social Security Administration cut off?",
+      "options": [
+        "State government offices",
+        "All Social Security numbers",
+        "Benefits for everyone",
+        "Computer connections from state unemployment insurance programs"
+      ],
+      "correct_answer": "Computer connections from state unemployment insurance programs"
+    },
+    {
+      "question": "Why did the SSA cut off the connections?",
+      "options": [
+        "To protect its data after cyberattacks hit state systems",
+        "To start a new program",
+        "Because systems were too slow",
+        "To close unemployment programs"
+      ],
+      "correct_answer": "To protect its data after cyberattacks hit state systems"
+    },
+    {
+      "question": "Who may have a harder time getting benefits because of the pause?",
+      "options": [
+        "Some people without jobs, especially people making new claims",
+        "People with no Social Security number",
+        "People with continuing claims only",
+        "State workers only"
+      ],
+      "correct_answer": "Some people without jobs, especially people making new claims"
+    },
+    {
+      "question": "What do experts believe attackers used to move faster?",
+      "options": [
+        "Artificial intelligence tools",
+        "City lights",
+        "Paper forms",
+        "Wheelchairs"
+      ],
+      "correct_answer": "Artificial intelligence tools"
+    },
+    {
+      "question": "What did President Donald Trump order on Friday?",
+      "options": [
+        "New unemployment claims",
+        "A federal cybersecurity review",
+        "A criminal investigation",
+        "A pause in Texas only"
+      ],
+      "correct_answer": "A federal cybersecurity review"
+    },
+    {
+      "question": "In which states were unemployment systems still offline on Saturday afternoon?",
+      "options": [
+        "Kansas, Maryland, Missouri, and Texas",
+        "No states were offline",
+        "California and New York",
+        "Only Kansas"
+      ],
+      "correct_answer": "Kansas, Maryland, Missouri, and Texas"
+    }
+  ],
+  "background_read": [
+    "The Social Security Administration holds data about everyone with a Social Security number.",
+    "State unemployment insurance programs help people without jobs get benefits, and their computers connect to federal data.",
+    "Cutting those connections after cyberattacks can help stop a cyber incident from spreading to more systems."
+  ],
+  "Article_Structure": [
+    "WHO: The Social Security Administration, state unemployment insurance programs, experts, and President Donald Trump are involved.",
+    "WHAT: The SSA cut off computer connections from state programs while a criminal investigation and cybersecurity review move ahead.",
+    "WHERE: Unemployment systems were still offline in at least Kansas, Maryland, Missouri, and Texas.",
+    "WHY: The pause is meant to protect SSA data and stop a cyber incident from spreading after attacks on state systems."
+  ],
+  "perspectives": [
+    {
+      "perspective": "SSA spokesperson",
+      "description": "The spokesperson said the agency is looking for ways to restore access for state systems that were not hit or have been confirmed secure."
+    },
+    {
+      "perspective": "One expert",
+      "description": "The expert said continuing claims are less likely to be affected."
+    },
+    {
+      "perspective": "Experts",
+      "description": "Experts believe the attackers used artificial intelligence tools to move faster."
+    }
+  ],
+  "mined_at": "2026-12-13T11:17:04+00:00",
+  "source_published_at": "Sat, 12 Dec 2026 16:20:19 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+  "category": "News",
+  "source_word_count": 607,
+  "detail_status": "full"
+}
