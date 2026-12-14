@@ -1,0 +1,121 @@
+{
+  "title": "Google's Nano Banana 3 Focuses on Precise Photo Editing",
+  "summary": "Google has released Nano Banana 3, its newest AI image model, and this time the focus is less on creating pictures from scratch and more on editing them carefully. Google highlights precision and control when fine-tuning both real photos and AI-generated images, and a reviewer who tested it found the results strong, though not perfect.\n\nThe model is available for free through Gemini, Google's chatbot, and Flow, its creative workspace. Subscribers to Google's AI plans get more image generations and extra features in Flow, where the reviewer carried out the tests.\n\nOne experiment changed the lighting in a screenshot from an office video, asking for a bare bulb lamp under the person's chin and light from windows behind. Another turned a scribbled letter A, photographed on paper, into a full alphabet typeface that kept the scribble's rough style.\n\nNano Banana 3 can also make backgrounds transparent, turning images into digital stickers that can sit on top of other pictures. Designers can split a flat image into separate layers, giving them more control over each part. The reviewer asked it for five Christmas reaction stickers based on a reference photo. The style was not to the reviewer's taste, but the stickers clearly resembled the person, even recreating a small mole on the cheek, and a Santa hat perched on a raised hood raised a laugh.\n\nFeatures such as adaptive shadows and style consistency aim at creative teams who need editable layers and accurate text. That puts Google in competition with design tools like Adobe's Photoshop, while Adobe's own AI platform, Firefly, also offers Google's model.\n\nThe reviewer also changed a shirt's design while the surrounding details stayed realistic, suggesting shopping photos may increasingly be lightly edited this way. Even so, results still depend on clear prompts and patience.",
+  "why_it_matters": "As editing tools get more precise, photos people see when shopping may be quietly altered, so knowing how images are made matters. The model also pushes Google into closer competition with established design software.",
+  "image_url": "/article_images/fun-sca1262d3f638daa9.webp",
+  "keywords": [
+    {
+      "term": "precision",
+      "explanation": "Precision means being exact and careful, with small details in the right place."
+    },
+    {
+      "term": "typeface",
+      "explanation": "A typeface is a set of letters designed in one matching style."
+    },
+    {
+      "term": "transparent",
+      "explanation": "Transparent means see-through, so whatever is behind it can show."
+    },
+    {
+      "term": "adaptive",
+      "explanation": "Adaptive means able to change itself to fit new conditions."
+    },
+    {
+      "term": "prompts",
+      "explanation": "Prompts are the written instructions a person gives to an AI tool."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is Nano Banana 3 mainly focused on?",
+      "options": [
+        "Composing songs",
+        "Writing long stories",
+        "Editing pictures carefully",
+        "Translating spoken languages"
+      ],
+      "correct_answer": "Editing pictures carefully"
+    },
+    {
+      "question": "Where can people use the model for free?",
+      "options": [
+        "Through Gemini and Flow",
+        "Only on paper",
+        "Through a games console",
+        "Only in Adobe's Photoshop"
+      ],
+      "correct_answer": "Through Gemini and Flow"
+    },
+    {
+      "question": "What did the scribbled letter A become in one test?",
+      "options": [
+        "A Christmas sticker",
+        "A full alphabet typeface",
+        "A shirt design",
+        "A transparent background"
+      ],
+      "correct_answer": "A full alphabet typeface"
+    },
+    {
+      "question": "What does making a background transparent allow an image to become?",
+      "options": [
+        "A typeface",
+        "A digital sticker",
+        "A video",
+        "A printed poster"
+      ],
+      "correct_answer": "A digital sticker"
+    },
+    {
+      "question": "Which small detail did the five Christmas stickers recreate?",
+      "options": [
+        "A bare bulb lamp",
+        "A mole on the cheek",
+        "A scribbled letter",
+        "A Santa hat on a hood only"
+      ],
+      "correct_answer": "A mole on the cheek"
+    },
+    {
+      "question": "According to the reviewer, what do good results still depend on?",
+      "options": [
+        "Fast internet only",
+        "Paying for a plan",
+        "Clear prompts and patience",
+        "Expensive cameras"
+      ],
+      "correct_answer": "Clear prompts and patience"
+    }
+  ],
+  "background_read": [
+    "An AI image model is software that can create or change pictures when a person describes what they want in written instructions called prompts.",
+    "Editing differs from generating because the starting picture already exists, so only chosen parts should change while the rest stays believable.",
+    "Designers often work in layers, separate pieces of an image stacked together so each part can be moved or changed on its own.",
+    "A transparent background lets a cut-out image, such as a sticker, sit on top of another picture without a solid box around it."
+  ],
+  "Article_Structure": [
+    "LEAD: Google releases Nano Banana 3, aimed at precise editing rather than creating from scratch",
+    "KEY EVENT: A reviewer tests the model in Flow",
+    "  ├─ WHO: Google and the reviewer",
+    "  └─ WHERE: Gemini and Flow",
+    "EVIDENCE: Lighting changes, a scribbled A becoming a typeface, transparent-background stickers and an edited shirt",
+    "OPEN QUESTION: How much will lightly edited photos change shopping pictures?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Google",
+      "description": "Google highlights precision and control when fine-tuning real photos and AI-generated images."
+    },
+    {
+      "perspective": "The reviewer",
+      "description": "The reviewer found the results strong though not perfect, and said good results still depend on clear prompts and patience."
+    }
+  ],
+  "mined_at": "2026-12-14T11:21:51+00:00",
+  "source_published_at": "Sun, 13 Dec 2026 11:30:00 +0000",
+  "source_name": "Wired Gear",
+  "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+  "category": "Fun",
+  "source_word_count": 944,
+  "detail_status": "full"
+}

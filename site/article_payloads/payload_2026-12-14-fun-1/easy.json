@@ -1,0 +1,122 @@
+{
+  "title": "Google's Nano Banana 3 Is Made for Careful Photo Editing",
+  "summary": "Google has released Nano Banana 3, its newest AI image model. This time, the main job is not making pictures from scratch. It is editing pictures carefully. Google says it gives people precision and control when they fine-tune real photos or AI-made images. A reviewer who tested it said the results were strong, but not perfect.\n\nYou can use it for free through Gemini, Google's chatbot, and Flow, its creative workspace. People who pay for Google's AI plans get more image generations and extra features in Flow.\n\nIn one test, the reviewer changed the lighting in a screenshot from an office video. In another, a scribbled letter A on paper became a full alphabet typeface that kept the rough style. The model can also make backgrounds transparent, so images become digital stickers. It even made five Christmas reaction stickers that looked like the person in a reference photo, down to a small mole on the cheek.\n\nThe reviewer also changed a shirt's design while the rest stayed realistic. Still, good results depend on clear prompts and patience.",
+  "why_it_matters": "It could help you turn your own drawings or photos into stickers and edited pictures, if you give clear instructions.",
+  "image_url": "/article_images/fun-sca1262d3f638daa9.webp",
+  "keywords": [
+    {
+      "term": "precision",
+      "explanation": "Precision means being exact and careful about small details."
+    },
+    {
+      "term": "fine-tune",
+      "explanation": "To fine-tune something is to make small changes to improve it."
+    },
+    {
+      "term": "chatbot",
+      "explanation": "A chatbot is a computer program people can talk or type with."
+    },
+    {
+      "term": "typeface",
+      "explanation": "A typeface is a set of letters designed in one matching style."
+    },
+    {
+      "term": "transparent",
+      "explanation": "Transparent means see-through, so what is behind can show."
+    },
+    {
+      "term": "prompts",
+      "explanation": "Prompts are instructions people type to tell an AI what to make."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is Nano Banana 3 mainly made to do?",
+      "options": [
+        "Film office videos",
+        "Edit pictures carefully",
+        "Translate alphabets",
+        "Print pictures on paper"
+      ],
+      "correct_answer": "Edit pictures carefully"
+    },
+    {
+      "question": "Where can people use it for free?",
+      "options": [
+        "Through Gemini and Flow",
+        "Only on a shirt",
+        "Only in a photo shop",
+        "Through a reference photo"
+      ],
+      "correct_answer": "Through Gemini and Flow"
+    },
+    {
+      "question": "What did a scribbled letter A become in one test?",
+      "options": [
+        "A transparent background",
+        "A Christmas sticker",
+        "A full alphabet typeface",
+        "A new shirt design"
+      ],
+      "correct_answer": "A full alphabet typeface"
+    },
+    {
+      "question": "Why would making a background transparent help?",
+      "options": [
+        "It adds lighting to a video",
+        "It makes images into digital stickers",
+        "It makes prompts longer",
+        "It turns photos into paper"
+      ],
+      "correct_answer": "It makes images into digital stickers"
+    },
+    {
+      "question": "How many Christmas reaction stickers did it make in the test?",
+      "options": [
+        "Three",
+        "Five",
+        "Ten",
+        "Twenty"
+      ],
+      "correct_answer": "Five"
+    },
+    {
+      "question": "What do good results still depend on?",
+      "options": [
+        "Clear prompts and patience",
+        "A mole on the cheek",
+        "Paying for every image",
+        "Using a screenshot"
+      ],
+      "correct_answer": "Clear prompts and patience"
+    }
+  ],
+  "background_read": [
+    "An AI image model is a computer program that can create or change pictures from instructions.",
+    "Editing tools let people adjust parts of a picture, such as lighting or clothing, while trying to keep the rest looking real.",
+    "Clear instructions help the program understand exactly which change a person wants."
+  ],
+  "Article_Structure": [
+    "WHO: Google released the model, and a reviewer tested what it could do.",
+    "WHAT: Nano Banana 3 edits real photos and AI-made images with precision and control.",
+    "WHERE: People can use it through Gemini, Google's chatbot, and Flow, its creative workspace.",
+    "WHY: It is meant for careful fine-tuning rather than mainly making pictures from scratch."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Google",
+      "description": "Google says the model gives people precision and control when they fine-tune images."
+    },
+    {
+      "perspective": "The reviewer",
+      "description": "The reviewer found the results strong, but not perfect."
+    }
+  ],
+  "mined_at": "2026-12-14T11:21:51+00:00",
+  "source_published_at": "Sun, 13 Dec 2026 11:30:00 +0000",
+  "source_name": "Wired Gear",
+  "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+  "category": "Fun",
+  "source_word_count": 944,
+  "detail_status": "full"
+}

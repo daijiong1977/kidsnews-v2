@@ -1,0 +1,125 @@
+{
+  "title": "Instagram, Facebook and WhatsApp Come Back After Meta Outage",
+  "summary": "If Instagram would not load or WhatsApp messages would not send early on Monday, you were not alone. An outage hit several Meta platforms in the early hours of Monday morning, and the company says it has now been resolved.\n\nThe problem appears to have largely happened between 04:00 and 08:00 GMT. Platform monitor Downdetector received more than 30,000 reports of issues shortly after 05:00 GMT. Outages were reported in several countries, including the United States and India, two of Meta's biggest markets. India is Meta's single largest market by user base, with hundreds of millions of people using WhatsApp, Instagram and Facebook there.\n\nFor some users, Instagram stopped loading entirely. Others had trouble sending or receiving messages on WhatsApp. Some people also reported problems with other Meta services, including its Meta AI chatbot and AI agent, Muse. Many affected users went to X to report that they could not reach WhatsApp or Instagram, and some in India said the disruption was affecting their businesses.\n\nMeta's business tools were hit too. According to Metastatus.com, the company's page for business products, issues affecting advertising, marketing and business tools began at around 03:50 GMT on Monday. The company warned that some advertisers might have trouble creating or editing their ads. By 05:00 GMT, its service page was reporting high disruptions to several functions of WhatsApp's business platform.\n\nA Meta spokesperson said the company resolved the issue as quickly as possible and apologised for any inconvenience. Meta did not explain what caused the problem. The outage lasted several hours and followed other recent widespread outages, including problems in mid-November that disrupted Microsoft services such as Outlook and Teams for more than 24 hours. For many users, Monday was a reminder of how much daily communication depends on a small number of platforms.",
+  "why_it_matters": "When a few large platforms fail, messaging, business and advertising can stop for people in many countries at once. The outage shows how much daily communication depends on those services.",
+  "image_url": "/article_images/news-s8612b32e1cf4f72e.webp",
+  "keywords": [
+    {
+      "term": "outage",
+      "explanation": "A period when a service stops working."
+    },
+    {
+      "term": "platforms",
+      "explanation": "Online services or apps where people connect and share."
+    },
+    {
+      "term": "resolved",
+      "explanation": "Fixed or brought to an end."
+    },
+    {
+      "term": "disruption",
+      "explanation": "An interruption that stops something working normally."
+    },
+    {
+      "term": "advertisers",
+      "explanation": "Businesses or people who pay to show ads."
+    },
+    {
+      "term": "spokesperson",
+      "explanation": "A person who speaks officially for a company or group."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When did the Meta outage mainly happen?",
+      "options": [
+        "Late on Friday night",
+        "During mid-November",
+        "All day on Sunday",
+        "Early on Monday, largely between 04:00 and 08:00 GMT"
+      ],
+      "correct_answer": "Early on Monday, largely between 04:00 and 08:00 GMT"
+    },
+    {
+      "question": "How many problem reports did Downdetector receive shortly after 05:00 GMT?",
+      "options": [
+        "About 300",
+        "Exactly 3,000",
+        "More than 300,000",
+        "More than 30,000"
+      ],
+      "correct_answer": "More than 30,000"
+    },
+    {
+      "question": "Which country is Meta's single largest market by user base?",
+      "options": [
+        "India",
+        "The United States",
+        "The United Kingdom",
+        "Brazil"
+      ],
+      "correct_answer": "India"
+    },
+    {
+      "question": "Where did many affected users go to report the problem?",
+      "options": [
+        "To a Meta office",
+        "To X",
+        "To Teams",
+        "To Outlook"
+      ],
+      "correct_answer": "To X"
+    },
+    {
+      "question": "What trouble did some advertisers face?",
+      "options": [
+        "Their accounts were deleted",
+        "They could not create or edit ads",
+        "They lost all their followers",
+        "Their ads ran for free"
+      ],
+      "correct_answer": "They could not create or edit ads"
+    },
+    {
+      "question": "What did Meta not explain?",
+      "options": [
+        "Whether it was sorry",
+        "Which apps it owns",
+        "What caused the problem",
+        "Whether the issue was resolved"
+      ],
+      "correct_answer": "What caused the problem"
+    }
+  ],
+  "background_read": [
+    "Meta runs large online platforms that people use to message, post photos and run businesses.",
+    "These services depend on shared computer systems, so one technical problem can affect several apps at once.",
+    "When an outage happens, users may be unable to load pages or send messages until the company repairs the system.",
+    "Because so many people rely on a few platforms for daily communication, even a short outage can affect work and business in many countries."
+  ],
+  "Article_Structure": [
+    "LEAD: Meta platforms stopped working for many users early on Monday",
+    "KEY EVENT: Instagram, WhatsApp and business tools were disrupted for several hours",
+    "  ├─ WHO: Users and advertisers in countries including the United States and India",
+    "  └─ WHEN: Largely between 04:00 and 08:00 GMT",
+    "EVIDENCE: Downdetector received more than 30,000 reports shortly after 05:00 GMT",
+    "OPEN QUESTION: What caused the outage, which Meta did not explain?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Meta",
+      "description": "A spokesperson said the company resolved the issue as quickly as possible and apologised for any inconvenience."
+    },
+    {
+      "perspective": "Some users in India",
+      "description": "They said the disruption was affecting their businesses."
+    }
+  ],
+  "mined_at": "2026-12-14T11:21:51+00:00",
+  "source_published_at": "Mon, 14 Dec 2026 09:52:15 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 409,
+  "detail_status": "full"
+}

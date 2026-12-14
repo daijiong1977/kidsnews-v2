@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-13-science-1",
-      "source": "Live Science",
-      "time_ago": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "mined_at": "2026-12-13T11:17:04+00:00",
-      "source_published_at": "Sat, 12 Dec 2026 15:00:00 +0000",
-      "image_url": "/article_images/science-s529045bcd001717f.webp",
+      "id": "2026-12-14-science-1",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Sun, 13 Dec 2026 00:47:04 EST",
+      "mined_at": "2026-12-14T11:21:51+00:00",
+      "source_published_at": "Sun, 13 Dec 2026 00:47:04 EST",
+      "image_url": "/article_images/science-s8bf1bb0127b547ae.webp",
       "category": "Science",
-      "title": "Physicists Send a Word Through a Wall Using Gravity",
-      "summary": "Australian physicists moved an elevator counterweight to encode the word gravity, and a sensor detected the tiny signal through a brick wall."
+      "title": "Fossil Vomit Shows How Plesiosaurs Ate",
+      "summary": "Fossilized vomit suggests plesiosaurs ate shellfish in deeper water, then moved into shallow deltas to bring up shells they could not digest."
     },
     {
-      "id": "2026-12-13-science-2",
-      "source": "ScienceDaily Top Environment",
-      "time_ago": "Sat, 12 Dec 2026 08:36:16 EST",
-      "mined_at": "2026-12-13T11:17:04+00:00",
-      "source_published_at": "Sat, 12 Dec 2026 08:36:16 EST",
-      "image_url": "/article_images/science-s8ff42e96afaf3fbe.webp",
+      "id": "2026-12-14-science-2",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Thu, 10 Dec 2026 07:52:44 EST",
+      "mined_at": "2026-12-14T11:21:51+00:00",
+      "source_published_at": "Thu, 10 Dec 2026 07:52:44 EST",
+      "image_url": "/article_images/science-s216bce2843133e09.webp",
       "category": "Science",
-      "title": "Cameras on Whale Sharks Reveal Secret Snacking",
-      "summary": "Shark-mounted cameras showed whale sharks feeding from the surface to the seafloor, often snacking with low-effort methods."
+      "title": "A Giant Planet Has Vanished From View",
+      "summary": "A giant planet 1,000 light-years away no longer crosses its star from Earth's view, probably because an unseen neighbor is tilting its orbit."
     },
     {
-      "id": "2026-12-13-science-3",
-      "source": "ScienceDaily Top Environment",
-      "time_ago": "Sat, 12 Dec 2026 21:00:44 EST",
-      "mined_at": "2026-12-13T11:17:04+00:00",
-      "source_published_at": "Sat, 12 Dec 2026 21:00:44 EST",
-      "image_url": "/article_images/science-s4e0d935e1d37cac6.webp",
+      "id": "2026-12-14-science-3",
+      "source": "Popular Mechanics",
+      "time_ago": "Fri, 11 Dec 2026 21:02:48 +0000",
+      "mined_at": "2026-12-14T11:21:51+00:00",
+      "source_published_at": "Fri, 11 Dec 2026 21:02:48 +0000",
+      "image_url": "/article_images/science-s26bf9e3799f9dc14.webp",
       "category": "Science",
-      "title": "Scientists Crack Nature's Recipe for a Cancer Drug",
-      "summary": "Researchers mapped how yew trees make taxol and used more than twenty yew genes to produce it in fast-growing tobacco plants."
+      "title": "Living Neurons Power Experimental Computers",
+      "summary": "Millions of living human neurons are being used in experimental biological computers in Melbourne, but experts say key questions remain."
     }
   ]
 }
