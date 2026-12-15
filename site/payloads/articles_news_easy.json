@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-14-news-1",
+      "id": "2026-12-15-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Sun, 13 Dec 2026 16:22:16 -0500",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Sun, 13 Dec 2026 16:22:16 -0500",
-      "image_url": "/article_images/news-s05d0f86de998488e.webp",
+      "time_ago": "Mon, 14 Dec 2026 18:30:22 -0500",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 18:30:22 -0500",
+      "image_url": "/article_images/news-s1616e9e34e499c9f.webp",
       "category": "News",
-      "title": "Farm Vets Are Hard to Find, So Some Cannot Retire",
-      "summary": "Only about 9,000 of more than 133,000 U.S. veterinarians work with food animals, leaving some older farm vets unable to retire."
+      "title": "Flood Maps May Miss Homes at Risk",
+      "summary": "Storms are raising questions about FEMA flood maps, which experts say may miss some flood risk."
     },
     {
-      "id": "2026-12-14-news-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Sun, 13 Dec 2026 17:14:24 -0500",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Sun, 13 Dec 2026 17:14:24 -0500",
-      "image_url": "/article_images/news-s0c819eebd4ea42e0.webp",
+      "id": "2026-12-15-news-2",
+      "source": "NPR World",
+      "time_ago": "Mon, 14 Dec 2026 17:01:23 -0500",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 17:01:23 -0500",
+      "image_url": "/article_images/news-s67bd35b5be8d9b20.webp",
       "category": "News",
-      "title": "Princess Aiko's Supporters Protest Japan's Male-Only Rule",
-      "summary": "Supporters of Princess Aiko are protesting new rules that keep Japan's throne male-only, collecting more than 120,000 petition signatures."
+      "title": "Ten Commandments Posters Stay in Classrooms for Now",
+      "summary": "The Supreme Court left Texas and Louisiana classroom poster laws in place for now, without explaining why."
     },
     {
-      "id": "2026-12-14-news-3",
-      "source": "BBC News",
-      "time_ago": "Mon, 14 Dec 2026 09:52:15 GMT",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 09:52:15 GMT",
-      "image_url": "/article_images/news-s8612b32e1cf4f72e.webp",
+      "id": "2026-12-15-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Mon, 14 Dec 2026 18:55:16 -0500",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 18:55:16 -0500",
+      "image_url": "/article_images/news-s914147809341e9c9.webp",
       "category": "News",
-      "title": "Instagram, Facebook and WhatsApp Work Again After Outage",
-      "summary": "Meta says an early-Monday outage affecting Instagram, Facebook and WhatsApp has been resolved after more than 30,000 problem reports."
+      "title": "World Leaders Talk Trade and War in Florida",
+      "summary": "G20 leaders met in Florida to discuss trade, energy and war, with sharp disagreements on tariffs and Ukraine."
     }
   ]
 }

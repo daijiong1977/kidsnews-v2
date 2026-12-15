@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-14-science-1",
-      "source": "ScienceDaily Strange & Offbeat",
-      "time_ago": "Sun, 13 Dec 2026 00:47:04 EST",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Sun, 13 Dec 2026 00:47:04 EST",
-      "image_url": "/article_images/science-s8bf1bb0127b547ae.webp",
+      "id": "2026-12-15-science-1",
+      "source": "Live Science",
+      "time_ago": "Mon, 14 Dec 2026 21:11:56 +0000",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 21:11:56 +0000",
+      "image_url": "/article_images/science-sc1cea5e3f4ed10f1.webp",
       "category": "Science",
-      "title": "Fossil Vomit Shows How Plesiosaurs Ate",
-      "summary": "Fossilized vomit suggests plesiosaurs ate shellfish in deeper water, then moved into shallow deltas to bring up shells they could not digest."
+      "title": "A Short-Armed Dinosaur That Surprised Bird Scientists",
+      "summary": "A well-preserved dinosaur relative of birds from Mongolia had unexpectedly short arms, showing that evolution took different paths toward birds."
     },
     {
-      "id": "2026-12-14-science-2",
-      "source": "ScienceDaily Strange & Offbeat",
-      "time_ago": "Thu, 10 Dec 2026 07:52:44 EST",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Thu, 10 Dec 2026 07:52:44 EST",
-      "image_url": "/article_images/science-s216bce2843133e09.webp",
+      "id": "2026-12-15-science-2",
+      "source": "ScienceDaily Top Technology",
+      "time_ago": "Mon, 14 Dec 2026 08:02:35 EST",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 08:02:35 EST",
+      "image_url": "/article_images/science-s2237a5b19d27bffb.webp",
       "category": "Science",
-      "title": "A Giant Planet Has Vanished From View",
-      "summary": "A giant planet 1,000 light-years away no longer crosses its star from Earth's view, probably because an unseen neighbor is tilting its orbit."
+      "title": "A Hidden Planet May Be Waiting Beyond Neptune",
+      "summary": "Astronomers modeled a possible undetected planet beyond Neptune that could explain some strange icy-object orbits, but it has not been found."
     },
     {
-      "id": "2026-12-14-science-3",
-      "source": "Popular Mechanics",
-      "time_ago": "Fri, 11 Dec 2026 21:02:48 +0000",
-      "mined_at": "2026-12-14T11:21:51+00:00",
-      "source_published_at": "Fri, 11 Dec 2026 21:02:48 +0000",
-      "image_url": "/article_images/science-s26bf9e3799f9dc14.webp",
+      "id": "2026-12-15-science-3",
+      "source": "Science News Explores",
+      "time_ago": "Mon, 14 Dec 2026 11:30:00 +0000",
+      "mined_at": "2026-12-15T11:16:00+00:00",
+      "source_published_at": "Mon, 14 Dec 2026 11:30:00 +0000",
+      "image_url": "/article_images/science-s761ceaa754fa48d6.webp",
       "category": "Science",
-      "title": "Living Neurons Power Experimental Computers",
-      "summary": "Millions of living human neurons are being used in experimental biological computers in Melbourne, but experts say key questions remain."
+      "title": "A True Blue Rose Finally Blooms",
+      "summary": "Japanese researchers made blue roses by adding genes for blue pigment and nearly colorless helper molecules that deepen the color."
     }
   ]
 }

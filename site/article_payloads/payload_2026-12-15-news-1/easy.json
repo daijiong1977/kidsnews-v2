@@ -1,0 +1,118 @@
+{
+  "title": "Flood Maps May Miss Homes at Risk",
+  "summary": "Strong storms, helped in part by a strong El Nino system, have brought record rain and serious flooding to parts of California and Florida this month. More rain is forecast, so many homeowners are asking: how likely is my home to flood?\n\nFEMA's flood maps are meant to help answer that question. But experts say the maps may not show the full danger as the climate changes and communities grow.\n\nDoris Brown lives in Northeast Houston. In August 2017, Hurricane Harvey dropped more than 50 inches of rain on parts of Houston. About 154,000 homes flooded, including hers, which had three feet of water inside.\n\nBrown had no flood insurance because FEMA's maps said her home was not in a floodplain. Reporter Yilun Cheng said much of Harvey's flooding happened outside high-risk zones. Harris County still uses FEMA maps from 2007, and building in Houston continues, even in floodplains.",
+  "why_it_matters": "Flood maps can affect whether a family knows its home is in danger and whether it has insurance after a storm.",
+  "image_url": "/article_images/news-s1616e9e34e499c9f.webp",
+  "keywords": [
+    {
+      "term": "El Nino",
+      "explanation": "A weather pattern in the Pacific Ocean that can change rain and storms in many places."
+    },
+    {
+      "term": "forecast",
+      "explanation": "A careful guess about what the weather will do next."
+    },
+    {
+      "term": "floodplain",
+      "explanation": "Low land near water that can flood when there is too much rain."
+    },
+    {
+      "term": "flood insurance",
+      "explanation": "A plan people pay for so they can get money to repair flood damage."
+    },
+    {
+      "term": "high-risk zones",
+      "explanation": "Places where flooding is thought to be most likely or most dangerous."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which places had record rain and serious flooding this month?",
+      "options": [
+        "Texas and Louisiana",
+        "Doral, Florida",
+        "Parts of California and Florida",
+        "Only Northeast Houston"
+      ],
+      "correct_answer": "Parts of California and Florida"
+    },
+    {
+      "question": "What are FEMA's flood maps meant to help answer?",
+      "options": [
+        "How tall a house should be",
+        "How likely a home is to flood",
+        "When school will close",
+        "Where rain clouds form"
+      ],
+      "correct_answer": "How likely a home is to flood"
+    },
+    {
+      "question": "Why do experts say the maps may not show the full danger?",
+      "options": [
+        "The maps are printed in color",
+        "Homes are getting smaller",
+        "Rain has stopped falling",
+        "The climate changes and communities grow"
+      ],
+      "correct_answer": "The climate changes and communities grow"
+    },
+    {
+      "question": "How much water was inside Doris Brown's home during Hurricane Harvey?",
+      "options": [
+        "Three feet",
+        "No water at all",
+        "Three inches",
+        "Ten feet"
+      ],
+      "correct_answer": "Three feet"
+    },
+    {
+      "question": "Why did Brown have no flood insurance?",
+      "options": [
+        "FEMA's maps said her home was not in a floodplain",
+        "Her home had never been built",
+        "Insurance was free",
+        "She lived on a mountain"
+      ],
+      "correct_answer": "FEMA's maps said her home was not in a floodplain"
+    },
+    {
+      "question": "What did reporter Yilun Cheng say about Harvey's flooding?",
+      "options": [
+        "It stayed inside high-risk zones",
+        "Much of it happened outside high-risk zones",
+        "It only flooded empty fields",
+        "It caused no damage"
+      ],
+      "correct_answer": "Much of it happened outside high-risk zones"
+    }
+  ],
+  "background_read": [
+    "Flood maps show places that are more likely to be covered by water during heavy rain or storms.",
+    "Families and officials use the maps to think about safety, building and flood insurance.",
+    "If a map is old or leaves out new building and changing weather, it may miss homes that are really at risk."
+  ],
+  "Article_Structure": [
+    "WHO: Homeowners, experts, Doris Brown and reporter Yilun Cheng",
+    "WHAT: FEMA flood maps may miss homes that can flood",
+    "WHERE: California, Florida and Northeast Houston in Harris County",
+    "WHY: Old maps, a changing climate and continued building can hide flood danger"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Experts",
+      "description": "They say FEMA's maps may not show the full danger as the climate changes and communities grow."
+    },
+    {
+      "perspective": "Yilun Cheng",
+      "description": "The reporter said much of Harvey's flooding happened outside high-risk zones."
+    }
+  ],
+  "mined_at": "2026-12-15T11:16:00+00:00",
+  "source_published_at": "Mon, 14 Dec 2026 18:30:22 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/how-femas-outdated-flood-maps-leave-homeowners-exposed-to-hidden-risks",
+  "category": "News",
+  "source_word_count": 534,
+  "detail_status": "full"
+}
