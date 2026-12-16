@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-15-news-1",
-      "source": "PBS NewsHour",
-      "time_ago": "Mon, 14 Dec 2026 18:30:22 -0500",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 18:30:22 -0500",
-      "image_url": "/article_images/news-s1616e9e34e499c9f.webp",
+      "id": "2026-12-16-news-1",
+      "source": "BBC News",
+      "time_ago": "Tue, 15 Dec 2026 18:02:43 GMT",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Tue, 15 Dec 2026 18:02:43 GMT",
+      "image_url": "/article_images/news-s7755cb617c5e65da.webp",
       "category": "News",
-      "title": "Flood Maps May Miss Homes at Risk",
-      "summary": "Storms are raising questions about FEMA flood maps, which experts say may miss some flood risk."
+      "title": "AI Leader Says Machines Are Starting to Outpace Humans",
+      "summary": "Anthropic co-founder Jack Clark says the singularity began this summer, but other experts say AI is still far from surpassing humans in all tasks."
     },
     {
-      "id": "2026-12-15-news-2",
-      "source": "NPR World",
-      "time_ago": "Mon, 14 Dec 2026 17:01:23 -0500",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 17:01:23 -0500",
-      "image_url": "/article_images/news-s67bd35b5be8d9b20.webp",
+      "id": "2026-12-16-news-2",
+      "source": "BBC News",
+      "time_ago": "Tue, 15 Dec 2026 21:32:38 GMT",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Tue, 15 Dec 2026 21:32:38 GMT",
+      "image_url": "/article_images/news-sc93fbd3779048c8d.webp",
       "category": "News",
-      "title": "Ten Commandments Posters Stay in Classrooms for Now",
-      "summary": "The Supreme Court left Texas and Louisiana classroom poster laws in place for now, without explaining why."
+      "title": "Russia and Ukraine Begin Their Largest Prisoner Exchange",
+      "summary": "Russia and Ukraine exchanged 500 prisoners each on Tuesday, with more due Wednesday in an expected total of over 3,000."
     },
     {
-      "id": "2026-12-15-news-3",
-      "source": "PBS NewsHour",
-      "time_ago": "Mon, 14 Dec 2026 18:55:16 -0500",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 18:55:16 -0500",
-      "image_url": "/article_images/news-s914147809341e9c9.webp",
+      "id": "2026-12-16-news-3",
+      "source": "BBC News",
+      "time_ago": "Tue, 15 Dec 2026 19:32:53 GMT",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Tue, 15 Dec 2026 19:32:53 GMT",
+      "image_url": "/article_images/news-s081168924a830333.webp",
       "category": "News",
-      "title": "World Leaders Talk Trade and War in Florida",
-      "summary": "G20 leaders met in Florida to discuss trade, energy and war, with sharp disagreements on tariffs and Ukraine."
+      "title": "Seeing The Last Supper Will Get Easier but Cost More",
+      "summary": "Milan's Last Supper museum will admit 200 more visitors a day and raise group size from 40 to 45, while ticket prices rise by two-thirds."
     }
   ]
 }

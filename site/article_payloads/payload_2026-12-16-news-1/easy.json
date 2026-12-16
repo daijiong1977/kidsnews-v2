@@ -1,0 +1,126 @@
+{
+  "title": "AI Leader Says Machines Are Starting to Outpace Humans",
+  "summary": "Jack Clark, a co-founder of the AI company Anthropic, says artificial intelligence has reached a turning point. Speaking in London, he said he is preparing for the singularity, which his company thinks basically started this summer. The singularity is a hypothetical moment when technology becomes more intelligent than humans.\n\nClark pointed to a mathematician who claimed last month to have used Anthropic's model Claude to solve the Riemann hypothesis, a maths problem that has baffled experts for 170 years. He said maths is now moving far ahead of humans' ability to understand it, raising questions about encryption.\n\nSam Altman of OpenAI also believes the singularity is very close. But other experts are sceptical. Gina Neff called the term science fiction and asked for more transparency and accountability. Dr Stephanie Hare said AI still does not surpass all humans in all tasks, and AI models do not yet develop themselves without humans.",
+  "why_it_matters": "AI tools you may use for homework or games could change quickly, so it helps to know that experts still disagree about what they can really do.",
+  "image_url": "/article_images/news-s7755cb617c5e65da.webp",
+  "keywords": [
+    {
+      "explanation": "A possible future moment when technology becomes smarter than humans.",
+      "term": "singularity"
+    },
+    {
+      "explanation": "Imagined or supposed, not yet known to be real.",
+      "term": "hypothetical"
+    },
+    {
+      "explanation": "A way of scrambling information so only the right people can read it.",
+      "term": "encryption"
+    },
+    {
+      "explanation": "Being open about how something works so people can check it.",
+      "term": "transparency"
+    },
+    {
+      "explanation": "Being responsible for your actions and having to explain them.",
+      "term": "accountability"
+    },
+    {
+      "explanation": "Doubting whether something is true.",
+      "term": "sceptical"
+    }
+  ],
+  "questions": [
+    {
+      "correct_answer": "A co-founder of Anthropic",
+      "options": [
+        "A leader of OpenAI",
+        "A co-founder of Anthropic",
+        "An expert who called the singularity science fiction",
+        "A mathematician"
+      ],
+      "question": "Who is Jack Clark?"
+    },
+    {
+      "correct_answer": "The singularity",
+      "options": [
+        "The singularity",
+        "Encryption",
+        "A maths contest",
+        "A new school"
+      ],
+      "question": "What does Clark think basically started this summer?"
+    },
+    {
+      "correct_answer": "170 years",
+      "options": [
+        "170 years",
+        "17 years",
+        "70 years",
+        "1,700 years"
+      ],
+      "question": "How long has the Riemann hypothesis baffled experts?"
+    },
+    {
+      "correct_answer": "Claude",
+      "options": [
+        "OpenAI",
+        "London",
+        "Anthropic's office",
+        "Claude"
+      ],
+      "question": "Which model was claimed to have helped solve the Riemann hypothesis?"
+    },
+    {
+      "correct_answer": "More transparency and accountability",
+      "options": [
+        "More transparency and accountability",
+        "Cheaper computers",
+        "Fewer maths problems",
+        "A longer summer"
+      ],
+      "question": "What did Gina Neff ask for?"
+    },
+    {
+      "correct_answer": "Develop themselves without humans",
+      "options": [
+        "Develop themselves without humans",
+        "Use computers",
+        "Answer questions",
+        "Help with maths"
+      ],
+      "question": "What did Dr Stephanie Hare say AI models do not yet do?"
+    }
+  ],
+  "background_read": [
+    "Artificial intelligence, or AI, is computer technology that can learn patterns and do tasks that usually need human thinking.",
+    "Companies build AI models and train them to answer questions, write, and help solve hard problems.",
+    "As these models get stronger, people debate how much they can really do and how they should be checked."
+  ],
+  "Article_Structure": [
+    "WHO: Jack Clark of Anthropic, Sam Altman of OpenAI, and sceptical experts Gina Neff and Dr Stephanie Hare",
+    "WHAT: Clark says AI has reached a turning point and the singularity basically started this summer, while others disagree",
+    "WHERE: Clark was speaking in London",
+    "WHY: A claimed maths breakthrough raises questions about whether machines are moving ahead of human understanding"
+  ],
+  "perspectives": [
+    {
+      "description": "They believe the singularity is here or very close.",
+      "perspective": "Jack Clark and Sam Altman"
+    },
+    {
+      "description": "She called the term science fiction and asked for more transparency and accountability.",
+      "perspective": "Gina Neff"
+    },
+    {
+      "description": "She said AI still does not surpass all humans in all tasks and models do not yet develop themselves without humans.",
+      "perspective": "Dr Stephanie Hare"
+    }
+  ],
+  "mined_at": "2026-12-16T11:14:43+00:00",
+  "source_published_at": "Tue, 15 Dec 2026 18:02:43 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 417,
+  "detail_status": "full"
+}

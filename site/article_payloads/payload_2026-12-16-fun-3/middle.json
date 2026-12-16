@@ -1,0 +1,121 @@
+{
+  "title": "From a Movie Dream to MIT: Chase Vanias Builds to Help Others",
+  "summary": "When Chase Vanias was 11 years old, he watched the Disney movie Big Hero 6 and became fascinated by the San Fransokyo Institute of Technology. Vanias searched online for the real university most like the film's school for young inventors. \"MIT was the headliner,\" he says. \"So I said, 'I'm going to go there when I'm older.'\"\n\nHe kept that promise. Now in MIT's Class of 2027, the computation and cognition major from Los Angeles says he can walk into any makerspace and hear about a cool project someone is building.\n\nVanias explores far beyond one subject. He leads MIT's fashion magazine, choreographs for a dance team, performs with lion dance and Latin dance groups, writes poetry, plays chess, rock climbs and photographs events for Technique, the yearbook. One of seven siblings, he learned from his entrepreneur parents how to build something from the ground up.\n\nHe first studied computer science, then switched after a psychology course to Course 6-9, combining computer science and molecular biology, focused on computation and cognition. A computer vision course with Professor Pawan Sinha inspired his year-long SuperUROP project: using eye-tracking software and AI to help diagnose dyslexia in young children.\n\nThe project is personal. His younger sister Kennedy has an intellectual developmental disorder and was first misdiagnosed with dyslexia. Vanias has helped tutor and mentor her, and he hopes his tool can help children everywhere get support when they need it most.\n\nHe has also spent three years as a counselor for Social Innovation Exploration at MIT's PKG Center. In a hackathon with TASK, a New Jersey soup kitchen, his team won with a tool forecasting daily meal demand across 40 locations from past meal data, weather and nutrition benefits. He later interned with TASK.",
+  "why_it_matters": "Vanias shows how interests in art, dance and computing can combine into tools with real social use. His work also highlights why early, accurate support matters for children with learning differences.",
+  "image_url": "/article_images/fun-s0fe0d9d79aab4008.webp",
+  "keywords": [
+    {
+      "term": "computation",
+      "explanation": "Using computers and maths to work through problems."
+    },
+    {
+      "term": "cognition",
+      "explanation": "The way the mind thinks, learns and understands."
+    },
+    {
+      "term": "choreographs",
+      "explanation": "Plans and arranges the movements in a dance."
+    },
+    {
+      "term": "dyslexia",
+      "explanation": "A condition that can make reading and spelling harder."
+    },
+    {
+      "term": "misdiagnosed",
+      "explanation": "Given the wrong medical or learning diagnosis."
+    },
+    {
+      "term": "forecasting",
+      "explanation": "Predicting what is likely to happen using available information."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What inspired Chase Vanias to aim for MIT?",
+      "options": [
+        "A chess tournament",
+        "A fashion magazine",
+        "The Disney movie Big Hero 6",
+        "A soup kitchen"
+      ],
+      "correct_answer": "The Disney movie Big Hero 6"
+    },
+    {
+      "question": "How old was Vanias when he watched the movie?",
+      "options": [
+        "7 years old",
+        "17 years old",
+        "In the Class of 2027",
+        "11 years old"
+      ],
+      "correct_answer": "11 years old"
+    },
+    {
+      "question": "What does Vanias study at MIT?",
+      "options": [
+        "Computation and cognition",
+        "Only molecular biology",
+        "Photography",
+        "Only fashion"
+      ],
+      "correct_answer": "Computation and cognition"
+    },
+    {
+      "question": "What is his year-long SuperUROP project trying to help diagnose?",
+      "options": [
+        "Chess ability",
+        "Dance injuries",
+        "Meal demand",
+        "Dyslexia in young children"
+      ],
+      "correct_answer": "Dyslexia in young children"
+    },
+    {
+      "question": "Why is the dyslexia project personal for Vanias?",
+      "options": [
+        "His sister Kennedy was first misdiagnosed with dyslexia",
+        "His professor asked him to do it",
+        "He works at a soup kitchen",
+        "He has dyslexia"
+      ],
+      "correct_answer": "His sister Kennedy was first misdiagnosed with dyslexia"
+    },
+    {
+      "question": "What did his hackathon team build for TASK?",
+      "options": [
+        "A fashion magazine",
+        "An eye-tracking game",
+        "A tool forecasting daily meal demand across 40 locations",
+        "A yearbook"
+      ],
+      "correct_answer": "A tool forecasting daily meal demand across 40 locations"
+    }
+  ],
+  "background_read": [
+    "MIT is a university known for science, technology and inventing, with makerspaces where students build projects together.",
+    "Computation and cognition combines computer science with the study of how the mind works, which can lead to tools that understand human behaviour.",
+    "Eye-tracking software follows where a person looks, and combined with AI it may help spot signs of reading difficulties such as dyslexia early.",
+    "The same building skills can also help community groups, such as a soup kitchen that needs to predict how many meals to prepare each day."
+  ],
+  "Article_Structure": [
+    "LEAD: A childhood movie dream led Chase Vanias to MIT, where he now builds tools to help others",
+    "KEY EVENT: Vanias joined MIT's Class of 2027 after promising himself at age 11 that he would go there",
+    "  ├─ WHO: Chase Vanias, a computation and cognition major from Los Angeles",
+    "  └─ WHAT: Coding, dance, fashion, poetry, chess, climbing and yearbook photography",
+    "EVIDENCE: His SuperUROP project uses eye-tracking software and AI to help diagnose dyslexia, and his hackathon tool forecast meal demand for TASK",
+    "OPEN QUESTION: He hopes his tool can help children everywhere get support when they need it most"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Chase Vanias",
+      "description": "He says MIT was the headliner when he searched for a real school like the one in Big Hero 6, and he hopes his tool helps children get support when they need it most."
+    }
+  ],
+  "mined_at": "2026-12-16T11:14:43+00:00",
+  "source_published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+  "source_name": "MIT News",
+  "source_url": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+  "category": "Fun",
+  "source_word_count": 830,
+  "detail_status": "full"
+}

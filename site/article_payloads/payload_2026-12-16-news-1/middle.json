@@ -1,0 +1,134 @@
+{
+  "title": "Anthropic Leader Says AI Has Begun Outpacing Humans, but Others Disagree",
+  "summary": "Has artificial intelligence reached a turning point where humans can no longer keep pace? Jack Clark, a co-founder of the AI company Anthropic, says that moment has begun.\n\nClark was speaking in London at a conference organised by his firm. He said he is now spending his time at Anthropic preparing for the singularity, which the company thinks basically started this summer. The singularity is a hypothetical moment when technology becomes more intelligent than humans.\n\nOne reason for the claim came last month, when a mathematician claimed to have used Anthropic's model Claude to solve the Riemann hypothesis, a maths problem that has baffled experts for 170 years. Clark said mathematics is now running far ahead of humans' ability to understand the advances. That breakthrough also raised questions about encryption, which relies on very complex maths problems.\n\nSam Altman, the head of rival firm OpenAI, has also said he believes the singularity is very close. But other experts were sceptical, and some dismissed the remarks as marketing hype.\n\nGina Neff, a professor of responsible AI at Queen Mary University, called the term science fiction. She said what is needed instead is transparency and accountability from companies making powerful technology, and broader democratic control over choices shaping the future.\n\nAuthor and broadcaster Dr Stephanie Hare said AI is certainly doing things humans do not understand, and has been for years. But she said the singularity usually means AI surpasses all humans in all tasks, and we are far from that.\n\nThe definition also often includes recursive self-improvement, when AI models develop themselves without humans in the loop. That has not yet happened. Anthropic and OpenAI have said they oppose full recursive self-improvement, and leading figures have urged tighter regulation of AI.",
+  "why_it_matters": "Claims about AI outpacing humans affect how technology is controlled and who gets to shape the future. The disagreement shows why evidence and accountability matter before accepting big claims.",
+  "image_url": "/article_images/news-s7755cb617c5e65da.webp",
+  "keywords": [
+    {
+      "term": "singularity",
+      "explanation": "A hypothetical moment when technology becomes more intelligent than humans."
+    },
+    {
+      "term": "hypothetical",
+      "explanation": "Imagined or supposed, rather than proven to be real."
+    },
+    {
+      "term": "encryption",
+      "explanation": "A way of protecting information by turning it into a secret code."
+    },
+    {
+      "term": "sceptical",
+      "explanation": "Not easily convinced and doubtful about a claim."
+    },
+    {
+      "term": "transparency",
+      "explanation": "Being open about how decisions and actions are made."
+    },
+    {
+      "term": "recursive self-improvement",
+      "explanation": "When AI models develop and improve themselves without humans helping."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who said the singularity basically started this summer?",
+      "options": [
+        "Sam Altman",
+        "Stephanie Hare",
+        "Jack Clark",
+        "Gina Neff"
+      ],
+      "correct_answer": "Jack Clark"
+    },
+    {
+      "question": "Where was Clark speaking?",
+      "options": [
+        "London",
+        "Berlin",
+        "New York",
+        "Paris"
+      ],
+      "correct_answer": "London"
+    },
+    {
+      "question": "What did a mathematician claim to have solved using Claude?",
+      "options": [
+        "A weather forecast",
+        "A space mission",
+        "The Riemann hypothesis",
+        "A chess championship"
+      ],
+      "correct_answer": "The Riemann hypothesis"
+    },
+    {
+      "question": "How long has the Riemann hypothesis baffled experts?",
+      "options": [
+        "17 years",
+        "70 years",
+        "700 years",
+        "170 years"
+      ],
+      "correct_answer": "170 years"
+    },
+    {
+      "question": "What did Gina Neff call the term singularity?",
+      "options": [
+        "A maths problem",
+        "A new law",
+        "Science fiction",
+        "A proven fact"
+      ],
+      "correct_answer": "Science fiction"
+    },
+    {
+      "question": "What has not yet happened, according to the article?",
+      "options": [
+        "Experts disagreeing about AI",
+        "AI doing things humans do not understand",
+        "Recursive self-improvement by AI models",
+        "Companies making powerful technology"
+      ],
+      "correct_answer": "Recursive self-improvement by AI models"
+    }
+  ],
+  "background_read": [
+    "Artificial intelligence systems can perform tasks such as writing, solving problems and spotting patterns.",
+    "The singularity is an idea about a future point when technology might become more intelligent than humans.",
+    "People debate how powerful AI should become and who should control the choices made by the companies building it.",
+    "Clear rules and openness can help the public understand powerful technology and hold its makers responsible."
+  ],
+  "Article_Structure": [
+    "LEAD: An Anthropic co-founder says the singularity has begun",
+    "KEY EVENT: Jack Clark spoke at a London conference organised by his firm",
+    "  ├─ WHO: Jack Clark of Anthropic",
+    "  └─ CLAIM: The singularity basically started this summer",
+    "EVIDENCE: A claimed solution to the Riemann hypothesis using Claude",
+    "DISAGREEMENT: Other experts call the claim sceptical or science fiction",
+    "OPEN QUESTION: Whether AI can surpass all humans in all tasks"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jack Clark",
+      "description": "Says the singularity basically started this summer and he is preparing for it."
+    },
+    {
+      "perspective": "Sam Altman",
+      "description": "Believes the singularity is very close."
+    },
+    {
+      "perspective": "Gina Neff",
+      "description": "Called the term science fiction and wants transparency, accountability and broader democratic control."
+    },
+    {
+      "perspective": "Stephanie Hare",
+      "description": "Says AI does things humans do not understand, but is far from surpassing all humans in all tasks."
+    }
+  ],
+  "mined_at": "2026-12-16T11:14:43+00:00",
+  "source_published_at": "Tue, 15 Dec 2026 18:02:43 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 417,
+  "detail_status": "full"
+}

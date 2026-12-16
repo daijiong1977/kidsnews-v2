@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-15-science-1",
+      "id": "2026-12-16-science-1",
+      "source": "ScienceDaily All",
+      "time_ago": "Tue, 15 Dec 2026 07:52:46 EST",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Tue, 15 Dec 2026 07:52:46 EST",
+      "image_url": "/article_images/science-sfbaf47e43dfefa33.webp",
+      "category": "Science",
+      "title": "A Scorpion as Long as a Coffee Table Lived Before Trees",
+      "summary": "A meter-long scorpion, the largest known, lived about 415 million years ago before trees, and may have spent some time in water."
+    },
+    {
+      "id": "2026-12-16-science-2",
       "source": "Live Science",
-      "time_ago": "Mon, 14 Dec 2026 21:11:56 +0000",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 21:11:56 +0000",
-      "image_url": "/article_images/science-sc1cea5e3f4ed10f1.webp",
+      "time_ago": "Wed, 16 Dec 2026 00:01:00 +0000",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Wed, 16 Dec 2026 00:01:00 +0000",
+      "image_url": "/article_images/science-sa6359886f1521d80.webp",
       "category": "Science",
-      "title": "A Short-Armed Dinosaur That Surprised Bird Scientists",
-      "summary": "A well-preserved Mongolian dinosaur relative of birds had unexpectedly short arms, challenging a simple story of how dinosaurs evolved into birds."
+      "title": "Naked Mole Rats Can Breathe Through Their Skin",
+      "summary": "A new study finds naked mole rats do about 5 percent of their breathing through their skin, unusually high for a mammal."
     },
     {
-      "id": "2026-12-15-science-2",
-      "source": "ScienceDaily Top Technology",
-      "time_ago": "Mon, 14 Dec 2026 08:02:35 EST",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 08:02:35 EST",
-      "image_url": "/article_images/science-s2237a5b19d27bffb.webp",
+      "id": "2026-12-16-science-3",
+      "source": "Space.com",
+      "time_ago": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "mined_at": "2026-12-16T11:14:43+00:00",
+      "source_published_at": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "image_url": "/article_images/science-sca239b1ab92a58ed.webp",
       "category": "Science",
-      "title": "A Hidden Planet May Be Waiting Beyond Neptune",
-      "summary": "Computer models suggest an undetected planet up to twice Earth's mass could explain some strange orbits beyond Neptune, but it has not been found."
-    },
-    {
-      "id": "2026-12-15-science-3",
-      "source": "Science News Explores",
-      "time_ago": "Mon, 14 Dec 2026 11:30:00 +0000",
-      "mined_at": "2026-12-15T11:16:00+00:00",
-      "source_published_at": "Mon, 14 Dec 2026 11:30:00 +0000",
-      "image_url": "/article_images/science-s761ceaa754fa48d6.webp",
-      "category": "Science",
-      "title": "A True Blue Rose Finally Blooms",
-      "summary": "Japanese researchers made blue roses by adding genes for blue pigment and nearly colorless helper molecules that deepen the color."
+      "title": "Roman Space Telescope Reaches Its Distant Parking Spot",
+      "summary": "NASA's Roman telescope reached Lagrange point 2 on December 8 and could last at least 20 years, far beyond its five-year design."
     }
   ]
 }

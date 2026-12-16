@@ -1,0 +1,125 @@
+{
+  "title": "Naked Mole Rats Can Breathe Through Their Skin",
+  "summary": "Naked mole rats already sound extraordinary. They can survive without oxygen for 18 minutes. Now a new study finds that these hairless rodents do about 5 percent of their breathing straight through their skin. Some do as much as 20 percent of their respiration that way.\n\nMany cold-blooded animals, such as frogs, salamanders, sea snakes and insects, exchange gases through their skin. This is called cutaneous respiration. Most mammals cannot rely on it. Their bodies need more energy, their skin is thicker and less permeable, and hair gets in the way. Generally, less than 1 percent of an adult mammal's oxygen and carbon dioxide exchange happens through the skin.\n\nBiologist Yvonne Dzal of the University of the Fraser Valley in Canada wondered whether naked mole rats were an exception. They have low metabolic rates, meaning their bodies use energy slowly, and they tolerate low oxygen.\n\nDzal and her colleagues measured gas exchange with a respirometer. A latex membrane fit snugly around each animal's neck, separating a compartment for the head and lungs from one for the rest of the body. They tested 26 newborns less than five days old, 16 just-weaned juveniles, and 30 adults aged two to three years.\n\nAt normal air levels, skin accounted for about 5 percent of carbon dioxide disposal at all ages. Newborns took in generally about 6.5 percent of their oxygen through skin, with one reaching almost 24 percent. Older animals took in about 0.6 to 0.7 percent that way, but total skin exchange stayed above 1 percent even in adults. The study was published on December 16 in Proceedings of the Royal Society B. Researchers think the figures may even be underestimates, because moist skin in a humid burrow could speed gas exchange.",
+  "why_it_matters": "The finding shows that even mammals can use their skin for breathing more than expected. It may help explain how naked mole rats cope with low oxygen underground.",
+  "image_url": "/article_images/science-sa6359886f1521d80.webp",
+  "keywords": [
+    {
+      "term": "cutaneous respiration",
+      "explanation": "Breathing or exchanging gases through the skin."
+    },
+    {
+      "term": "permeable",
+      "explanation": "Able to let gases or liquids pass through."
+    },
+    {
+      "term": "metabolic rates",
+      "explanation": "How fast a body uses energy."
+    },
+    {
+      "term": "respirometer",
+      "explanation": "A tool used to measure breathing and gas exchange."
+    },
+    {
+      "term": "juveniles",
+      "explanation": "Young animals that are not yet adults."
+    },
+    {
+      "term": "burrow",
+      "explanation": "A hole or tunnel dug by an animal for shelter."
+    }
+  ],
+  "questions": [
+    {
+      "question": "About how much of their breathing do naked mole rats do through their skin?",
+      "options": [
+        "About 50 percent",
+        "About 5 percent",
+        "Less than 1 percent for all of them",
+        "All of it"
+      ],
+      "correct_answer": "About 5 percent"
+    },
+    {
+      "question": "How long can naked mole rats survive without oxygen?",
+      "options": [
+        "18 minutes",
+        "5 minutes",
+        "20 minutes",
+        "Two to three years"
+      ],
+      "correct_answer": "18 minutes"
+    },
+    {
+      "question": "What is cutaneous respiration?",
+      "options": [
+        "Sleeping underground",
+        "Breathing only through the nose",
+        "Using energy slowly",
+        "Gas exchange through the skin"
+      ],
+      "correct_answer": "Gas exchange through the skin"
+    },
+    {
+      "question": "Who led the question behind the study?",
+      "options": [
+        "Dr. Richard J. Howard",
+        "NASA managers",
+        "A museum researcher in London",
+        "Biologist Yvonne Dzal"
+      ],
+      "correct_answer": "Biologist Yvonne Dzal"
+    },
+    {
+      "question": "Which group took in the most oxygen through skin?",
+      "options": [
+        "Adults aged two to three years",
+        "Frogs",
+        "Just-weaned juveniles only",
+        "Newborns"
+      ],
+      "correct_answer": "Newborns"
+    },
+    {
+      "question": "Why might the figures be underestimates?",
+      "options": [
+        "Moist skin in a humid burrow could speed gas exchange",
+        "The tool measured only carbon dioxide",
+        "The animals had hair",
+        "Adults were not tested"
+      ],
+      "correct_answer": "Moist skin in a humid burrow could speed gas exchange"
+    }
+  ],
+  "background_read": [
+    "Breathing moves oxygen into the body and carbon dioxide out of it.",
+    "Most mammals rely mainly on lungs because their bodies need a steady supply of energy.",
+    "Some animals can also exchange gases through moist skin, which can help when oxygen is scarce.",
+    "Naked mole rats live underground, where air conditions can be very different from the surface."
+  ],
+  "Article_Structure": [
+    "LEAD: Naked mole rats do about 5 percent of their breathing through their skin.",
+    "KEY EVENT: A study measured gas exchange in newborns, juveniles, and adults.",
+    "  ├─ WHO: Biologist Yvonne Dzal and her colleagues",
+    "  └─ HOW: A respirometer separated the head and lungs from the rest of the body",
+    "EVIDENCE: Skin handled about 5 percent of carbon dioxide disposal at all ages",
+    "OPEN QUESTION: How much higher might exchange be in a humid burrow?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Yvonne Dzal",
+      "description": "She wondered whether naked mole rats were an exception because they use energy slowly and tolerate low oxygen."
+    },
+    {
+      "perspective": "The researchers",
+      "description": "They think the figures may be underestimates because moist skin in a humid burrow could speed gas exchange."
+    }
+  ],
+  "mined_at": "2026-12-16T11:14:43+00:00",
+  "source_published_at": "Wed, 16 Dec 2026 00:01:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/animals/land-mammals/if-any-mammal-were-to-do-it-its-going-to-be-this-one-naked-mole-rats-can-breathe-through-their-skin-just-like-a-frog-study-finds",
+  "category": "Science",
+  "source_word_count": 911,
+  "detail_status": "full"
+}
