@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-16-news-1",
-      "source": "BBC News",
-      "time_ago": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Tue, 15 Dec 2026 18:02:43 GMT",
-      "image_url": "/article_images/news-s7755cb617c5e65da.webp",
+      "id": "2026-12-17-news-1",
+      "source": "NPR World",
+      "time_ago": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "image_url": "/article_images/news-s152a820e187ab9e3.webp",
       "category": "News",
-      "title": "Anthropic Leader Says AI Has Begun Outpacing Humans, but Others Disagree",
-      "summary": "Anthropic co-founder Jack Clark says the singularity began this summer, but other AI experts say AI is still far from surpassing humans in all tasks."
+      "title": "More Than 30,000 Children Who Came Alone Ordered to Leave U.S. in 2026",
+      "summary": "Judges ordered more than 30,000 unaccompanied migrant children to leave the U.S. in 2026, as cases sped up and legal help was disrupted."
     },
     {
-      "id": "2026-12-16-news-2",
-      "source": "BBC News",
-      "time_ago": "Tue, 15 Dec 2026 21:32:38 GMT",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Tue, 15 Dec 2026 21:32:38 GMT",
-      "image_url": "/article_images/news-sc93fbd3779048c8d.webp",
+      "id": "2026-12-17-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Wed, 16 Dec 2026 18:45:00 -0500",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Wed, 16 Dec 2026 18:45:00 -0500",
+      "image_url": "/article_images/news-s3f337627bef2f1c1.webp",
       "category": "News",
-      "title": "Russia and Ukraine Begin Largest Prisoner Exchange of the War",
-      "summary": "Russia and Ukraine exchanged 500 prisoners each on Tuesday, with more due Wednesday in an expected total of over 3,000."
+      "title": "After Dinner With Xi, Trump Signals Openness to AI Cooperation With China",
+      "summary": "After dining with Xi Jinping, President Trump said he would love to sell more lower-level chips to China and could work on global AI guardrails."
     },
     {
-      "id": "2026-12-16-news-3",
-      "source": "BBC News",
-      "time_ago": "Tue, 15 Dec 2026 19:32:53 GMT",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Tue, 15 Dec 2026 19:32:53 GMT",
-      "image_url": "/article_images/news-s081168924a830333.webp",
+      "id": "2026-12-17-news-3",
+      "source": "NPR World",
+      "time_ago": "Thu, 17 Dec 2026 05:06:00 -0500",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 05:06:00 -0500",
+      "image_url": "/article_images/news-s217c85f47472b159.webp",
       "category": "News",
-      "title": "Seeing Leonardo's Last Supper Will Get Easier, but More Expensive",
-      "summary": "Milan's Last Supper museum will admit 200 more visitors a day and raise group size from 40 to 45, while ticket prices rise by two-thirds."
+      "title": "Walking Soccer Keeps Players on the Pitch Into Their 90s",
+      "summary": "Walking soccer bans running, headers, and contact, helping players from their 20s to their 90s stay active with less injury risk."
     }
   ]
 }

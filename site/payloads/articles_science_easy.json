@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-16-science-1",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 15 Dec 2026 07:52:46 EST",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Tue, 15 Dec 2026 07:52:46 EST",
-      "image_url": "/article_images/science-sfbaf47e43dfefa33.webp",
+      "id": "2026-12-17-science-1",
+      "source": "Popular Mechanics",
+      "time_ago": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "image_url": "/article_images/science-sc39746b26cd2efeb.webp",
       "category": "Science",
-      "title": "A Giant Scorpion Lived Before Trees",
-      "summary": "A meter-long scorpion, the largest known, lived about 415 million years ago before trees, and may have spent some time in water."
+      "title": "Ancient Carbon Found in a Dried Mars Lake",
+      "summary": "Perseverance found ancient complex carbon in a dried Mars lake, a promising clue but not proof of past life."
     },
     {
-      "id": "2026-12-16-science-2",
+      "id": "2026-12-17-science-2",
+      "source": "Popular Science",
+      "time_ago": "Wed, 16 Dec 2026 16:03:00 -0500",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Wed, 16 Dec 2026 16:03:00 -0500",
+      "image_url": "/article_images/science-sf9baa30ab1dba9e9.webp",
+      "category": "Science",
+      "title": "Listening for Giant Fish That Gulp Air",
+      "summary": "Underwater microphones tracked giant pirarucus by their air gulps, revealing nighttime activity and seasonal movements."
+    },
+    {
+      "id": "2026-12-17-science-3",
       "source": "Live Science",
-      "time_ago": "Wed, 16 Dec 2026 00:01:00 +0000",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Wed, 16 Dec 2026 00:01:00 +0000",
-      "image_url": "/article_images/science-sa6359886f1521d80.webp",
+      "time_ago": "Thu, 17 Dec 2026 10:17:27 +0000",
+      "mined_at": "2026-12-17T11:23:54+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 10:17:27 +0000",
+      "image_url": "/article_images/science-s75b96375e3b547af.webp",
       "category": "Science",
-      "title": "Naked Mole Rats Breathe Through Their Skin",
-      "summary": "A new study finds naked mole rats do about 5 percent of their breathing through their skin, unusually high for a mammal."
-    },
-    {
-      "id": "2026-12-16-science-3",
-      "source": "Space.com",
-      "time_ago": "Tue, 15 Dec 2026 18:00:00 +0000",
-      "mined_at": "2026-12-16T11:14:43+00:00",
-      "source_published_at": "Tue, 15 Dec 2026 18:00:00 +0000",
-      "image_url": "/article_images/science-sca239b1ab92a58ed.webp",
-      "category": "Science",
-      "title": "Roman Telescope Reaches Its Space Parking Spot",
-      "summary": "NASA's Roman telescope reached Lagrange point 2 on December 8 and could last at least 20 years, far beyond its five-year design."
+      "title": "Hundreds of Ice-Age Bear Bones Found in a Mountain Cave",
+      "summary": "A new cave in the Italian Alps holds hundreds of well-preserved cave bear bones from the last ice age."
     }
   ]
 }
