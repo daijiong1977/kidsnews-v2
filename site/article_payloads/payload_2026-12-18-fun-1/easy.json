@@ -1,0 +1,118 @@
+{
+  "title": "Why Flying Cars Still Have Not Taken Off",
+  "summary": "Flying cars sound like the future, but people have tried to build them since 1894. That year, Hiram Maxim used steam to lift a railcar into the air for a short time. Test models that can take off straight up have existed for decades, and the Federal Aviation Administration has even approved one.\n\nComputer scientist Claire Le Goues of Carnegie Mellon University says physics is not the main problem. Helicopters, delivery drones, and some military aircraft already fly. The Terrafugia Transition received FAA approval, and the AeroMobil is being tested.\n\nSafety is harder. A crash on the road is bad, but falling from the sky is much worse, so aircraft need careful design, checks, and pilot training. That makes them costly.\n\nCity driving is also messy, with cones, potholes, parked cars, eye contact, and hand signals. Self-driving software must understand all of this quickly. Making a car fly is possible; making it drive safely and cheaply every day is the hard part.",
+  "why_it_matters": "If flying cars ever become common, they could change how you travel to school or visit friends.",
+  "image_url": "/article_images/fun-s328e552dc43af735.webp",
+  "keywords": [
+    {
+      "term": "railcar",
+      "explanation": "A railcar is a vehicle that travels on rails, like a train car."
+    },
+    {
+      "term": "physics",
+      "explanation": "Physics is the science of how things move and how forces work."
+    },
+    {
+      "term": "drones",
+      "explanation": "Drones are flying machines controlled by a person or computer, without a pilot inside."
+    },
+    {
+      "term": "aircraft",
+      "explanation": "An aircraft is any machine that can fly, such as a plane or helicopter."
+    },
+    {
+      "term": "potholes",
+      "explanation": "Potholes are holes in the surface of a road."
+    },
+    {
+      "term": "Self-driving",
+      "explanation": "Self-driving means a vehicle can steer and move by itself using computers."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Since when have people tried to build flying cars?",
+      "options": [
+        "Since last year",
+        "Since delivery drones began",
+        "Since the first smartphone",
+        "Since 1894"
+      ],
+      "correct_answer": "Since 1894"
+    },
+    {
+      "question": "What did Hiram Maxim use to lift a railcar into the air?",
+      "options": [
+        "Balloons",
+        "Steam",
+        "Solar panels",
+        "Magnets"
+      ],
+      "correct_answer": "Steam"
+    },
+    {
+      "question": "Who says physics is not the main problem?",
+      "options": [
+        "A city driver",
+        "A pilot trainer",
+        "Claire Le Goues",
+        "Hiram Maxim"
+      ],
+      "correct_answer": "Claire Le Goues"
+    },
+    {
+      "question": "Which vehicle received FAA approval?",
+      "options": [
+        "A delivery drone",
+        "The Terrafugia Transition",
+        "The AeroMobil",
+        "A military helicopter"
+      ],
+      "correct_answer": "The Terrafugia Transition"
+    },
+    {
+      "question": "Why do aircraft need careful design, checks, and pilot training?",
+      "options": [
+        "So they can use hand signals",
+        "Because falling from the sky is much worse than a road crash",
+        "To make them look futuristic",
+        "To avoid potholes"
+      ],
+      "correct_answer": "Because falling from the sky is much worse than a road crash"
+    },
+    {
+      "question": "What must self-driving software understand in a city?",
+      "options": [
+        "Only the weather",
+        "Where helicopters land",
+        "Cones, potholes, parked cars, eye contact, and hand signals",
+        "How to build steam engines"
+      ],
+      "correct_answer": "Cones, potholes, parked cars, eye contact, and hand signals"
+    }
+  ],
+  "background_read": [
+    "A flying car is meant to drive on roads and also fly through the air.",
+    "Some test models can already fly, and one has received approval.",
+    "The hard part is making such a vehicle safe, affordable, and able to handle busy city streets every day."
+  ],
+  "Article_Structure": [
+    "WHO: Inventors, Claire Le Goues, and makers of test flying cars",
+    "WHAT: Flying cars can fly, but safety, cost, and city driving remain hard",
+    "WHERE: On roads and in the air, including messy city streets",
+    "WHY: Careful design, checks, pilot training, and smart software are needed for safe daily use"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Claire Le Goues",
+      "description": "She says physics is not the main problem because other aircraft already fly."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Thu, 17 Dec 2026 17:03:02 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/technology/weve-cracked-the-physics-of-flying-cars-so-why-havent-they-taken-off",
+  "category": "Fun",
+  "source_word_count": 1174,
+  "detail_status": "full"
+}

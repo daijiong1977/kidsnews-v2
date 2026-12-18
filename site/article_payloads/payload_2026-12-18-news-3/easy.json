@@ -1,0 +1,122 @@
+{
+  "title": "How AI-Written Code Helped Run a Fake Crypto Platform",
+  "summary": "A countdown clock on Shawn Spicer's screen warned that his money would disappear if he did not pay 3,000 U.S. dollars within 35 minutes.\n\nIt was March 2026. Spicer, of Calgary, Canada, was trying to withdraw earnings from cryptocurrency platform Win-tradex. Cryptocurrency is digital money. He was often asked to pay questionable recovery fees, and almost always paid.\n\nA CBC News investigation found a Nigerian university student was using artificial intelligence tools to pressure Spicer and take thousands of dollars. Investigators examined chat logs, website records, wallet transactions, and AI-written code.\n\nWin-tradex looked like an investment platform, but was only a mockup. It placed no real trades. Profits were typed in by an administrator, and charts used random mock data. Nearly all its code was AI-written.\n\nExperts told CBC AI-powered scams are growing quickly. In early December, CBC contacted Silas Danladi Mashat, identified as a main person behind the operation. He said he understood the seriousness and was seeking independent legal advice.",
+  "why_it_matters": "Children who see money offers online need to know that a real-looking website and urgent warnings can still be a trick.",
+  "image_url": "/article_images/news-sc8bb980599822344.webp",
+  "keywords": [
+    {
+      "term": "cryptocurrency",
+      "explanation": "Digital money that exists online rather than as coins or notes."
+    },
+    {
+      "term": "withdraw",
+      "explanation": "To take money out of an account."
+    },
+    {
+      "term": "recovery fees",
+      "explanation": "Payments someone is asked to make to get money back."
+    },
+    {
+      "term": "investigation",
+      "explanation": "A careful search for facts about what happened."
+    },
+    {
+      "term": "mockup",
+      "explanation": "A model made to look like the real thing."
+    },
+    {
+      "term": "transactions",
+      "explanation": "Records of money being sent or received."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the countdown clock warn Shawn Spicer?",
+      "options": [
+        "His money would disappear if he did not pay 3,000 U.S. dollars within 35 minutes",
+        "He had won a prize",
+        "His earnings had doubled",
+        "His screen would turn off"
+      ],
+      "correct_answer": "His money would disappear if he did not pay 3,000 U.S. dollars within 35 minutes"
+    },
+    {
+      "question": "Where is Shawn Spicer from?",
+      "options": [
+        "Calgary, Canada",
+        "Early December",
+        "Nigeria",
+        "Win-tradex"
+      ],
+      "correct_answer": "Calgary, Canada"
+    },
+    {
+      "question": "What was Spicer trying to do?",
+      "options": [
+        "Give legal advice",
+        "Withdraw earnings from Win-tradex",
+        "Build a website",
+        "Study at a university"
+      ],
+      "correct_answer": "Withdraw earnings from Win-tradex"
+    },
+    {
+      "question": "What did investigators examine?",
+      "options": [
+        "Only the countdown clock",
+        "School records",
+        "Chat logs, website records, wallet transactions, and AI-written code",
+        "Real trade receipts"
+      ],
+      "correct_answer": "Chat logs, website records, wallet transactions, and AI-written code"
+    },
+    {
+      "question": "What was Win-tradex really?",
+      "options": [
+        "A mockup that placed no real trades",
+        "A bank",
+        "A real investment platform",
+        "A university project"
+      ],
+      "correct_answer": "A mockup that placed no real trades"
+    },
+    {
+      "question": "What did Silas Danladi Mashat say when contacted?",
+      "options": [
+        "He understood the seriousness and was seeking independent legal advice",
+        "The profits were real",
+        "AI-powered scams were shrinking",
+        "He had never heard of Win-tradex"
+      ],
+      "correct_answer": "He understood the seriousness and was seeking independent legal advice"
+    }
+  ],
+  "background_read": [
+    "Cryptocurrency is digital money, and investment platforms are websites or apps where people buy, sell, or track investments.",
+    "A scam tricks people into sending money, often by creating fear or pressure to act quickly.",
+    "Artificial intelligence can help build websites and messages that look real, even when the business behind them is fake."
+  ],
+  "Article_Structure": [
+    "WHO: Shawn Spicer, a Nigerian university student, CBC investigators, experts, and Silas Danladi Mashat",
+    "WHAT: A fake cryptocurrency platform used AI-written code and pressure to take thousands of dollars from Spicer",
+    "WHERE: Spicer was in Calgary, Canada, while the operation was linked to a Nigerian university student",
+    "WHY: Win-tradex looked like an investment platform but placed no real trades and used typed-in profits and random mock data"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Experts who spoke to CBC",
+      "description": "They said AI-powered scams are growing quickly."
+    },
+    {
+      "perspective": "Silas Danladi Mashat",
+      "description": "He said he understood the seriousness and was seeking independent legal advice."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 04:00:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
+  "category": "News",
+  "source_word_count": 573,
+  "detail_status": "full"
+}

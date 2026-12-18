@@ -1,0 +1,117 @@
+{
+  "title": "A Tiny Galaxy Made Almost Only of the Universe's First Ingredients",
+  "summary": "Astronomers have found a galaxy that is almost a time capsule. Called UMP-DLA-1, it is the most chemically pristine galaxy ever observed, made almost entirely of hydrogen and helium produced during the Big Bang.\n\nAn international team co-led by Sarah Bosman and Frederick Davies used the Gemini South telescope in Chile. They saw the galaxy as it existed when the Universe was just 1.1 billion years old. Its concentration of heavy elements is the lowest ever measured in a galaxy, placing it in a class astronomers had never observed before.\n\nHeavy elements matter here. Astronomers call everything heavier than helium a metal, including carbon, oxygen and iron. Stars forge those elements, and most atoms in our bodies came from such reactions. Carbon in UMP-DLA-1 is about 11,000 times less abundant, relative to other material, than in our Solar System. Its carbon and oxygen are so scarce that smaller, low-mass stars cannot form efficiently there.\n\nThe team found it by accident during GHOSTLy, a program mapping the cosmic web. Light from a distant quasar, powered by a supermassive black hole, passed through the galaxy. Like a cloud crossing sunlight, UMP-DLA-1 absorbed some of that light and left a signature revealing itself.\n\nIt is tiny, probably with fewer than 10,000 stars, while the Milky Way has 100 billion to 400 billion. It is too faint to detect directly, so that lucky alignment mattered.\n\nSurprisingly, it stayed so pure long after the first stars appeared within the Universe's first 100 million years. That suggests nearly pristine gas lasted longer than expected, and astronomers may find more young, primitive galaxies without only looking farther back in time.",
+  "why_it_matters": "A nearly pristine galaxy lets astronomers test how the first stars and galaxies formed. It also suggests primitive galaxies may be found without only looking farther back in time.",
+  "image_url": "/article_images/science-sca94095debaa5f3e.webp",
+  "keywords": [
+    {
+      "term": "pristine",
+      "explanation": "Almost completely pure and unchanged from its original state."
+    },
+    {
+      "term": "quasar",
+      "explanation": "A very bright distant object powered by a supermassive black hole."
+    },
+    {
+      "term": "cosmic web",
+      "explanation": "The huge network of gas and galaxies spread through the Universe."
+    },
+    {
+      "term": "abundant",
+      "explanation": "Present in a large amount."
+    },
+    {
+      "term": "supermassive",
+      "explanation": "Extremely massive, far heavier than an ordinary star."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is UMP-DLA-1 mostly made of?",
+      "options": [
+        "Ice and dust",
+        "Hydrogen and helium",
+        "Carbon and iron",
+        "Oxygen and carbon"
+      ],
+      "correct_answer": "Hydrogen and helium"
+    },
+    {
+      "question": "How old was the Universe when the galaxy existed as observed?",
+      "options": [
+        "100 million years",
+        "10,000 years",
+        "1.1 billion years",
+        "400 billion years"
+      ],
+      "correct_answer": "1.1 billion years"
+    },
+    {
+      "question": "In astronomy, what does the word metal mean here?",
+      "options": [
+        "Everything heavier than helium",
+        "Only shiny materials",
+        "Only iron",
+        "Anything found in a telescope"
+      ],
+      "correct_answer": "Everything heavier than helium"
+    },
+    {
+      "question": "How was the galaxy found?",
+      "options": [
+        "By landing a probe on it",
+        "Through a map of the Milky Way",
+        "It was seen directly because it is very bright",
+        "By accident, when quasar light passed through it"
+      ],
+      "correct_answer": "By accident, when quasar light passed through it"
+    },
+    {
+      "question": "About how many stars does it probably have?",
+      "options": [
+        "Fewer than 10,000",
+        "100 billion to 400 billion",
+        "Exactly one million",
+        "None at all"
+      ],
+      "correct_answer": "Fewer than 10,000"
+    },
+    {
+      "question": "What does its purity suggest?",
+      "options": [
+        "The Big Bang made mostly iron",
+        "Nearly pristine gas lasted longer than expected",
+        "Heavy elements never form",
+        "Small stars form easily there"
+      ],
+      "correct_answer": "Nearly pristine gas lasted longer than expected"
+    }
+  ],
+  "background_read": [
+    "The early Universe was made mostly of hydrogen and helium, the lightest elements.",
+    "Stars later forged heavier elements such as carbon, oxygen and iron, so galaxies usually became chemically richer over time.",
+    "Astronomers can study a faint galaxy when light from a brighter object behind it passes through its gas.",
+    "The pattern of absorbed light reveals which elements are present and how scarce they are."
+  ],
+  "Article_Structure": [
+    "LEAD: A tiny galaxy is almost a time capsule from the early Universe.",
+    "KEY EVENT: UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy.",
+    "  ├─ WHO: An international team co-led by Sarah Bosman and Frederick Davies",
+    "  └─ HOW: Gemini South observed quasar light absorbed as it passed through the galaxy",
+    "EVIDENCE: Its carbon is about 11,000 times less abundant, relative to other material, than in the Solar System.",
+    "OPEN QUESTION: How many more young, primitive galaxies may astronomers find?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "The research team",
+      "description": "The finding suggests nearly pristine gas lasted longer than expected."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Thu, 17 Dec 2026 03:16:48 EST",
+  "source_name": "ScienceDaily Most Popular",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+  "category": "Science",
+  "source_word_count": 931,
+  "detail_status": "full"
+}

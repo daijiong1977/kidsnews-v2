@@ -1,0 +1,124 @@
+{
+  "title": "Investigation Shows How AI Code Helped Power a Global Crypto Scam",
+  "summary": "A countdown clock was ticking on Shawn Spicer's screen. It warned that if he did not pay 3,000 U.S. dollars within 35 minutes, his money would disappear.\n\nIt was March 2026. Spicer, who lives in Calgary, Canada, had been trying to withdraw earnings from a cryptocurrency trading platform called Win-tradex. Cryptocurrency is digital money. When he tried to take money out, he was often asked to pay questionable recovery fees, and he almost always paid.\n\nA CBC News investigation found that a Nigerian university student was using artificial intelligence tools to create this high-pressure situation and take thousands of dollars from him. Investigators examined victim chat logs, website records, cryptocurrency wallet transactions, and publicly accessible instructions and AI-written code.\n\nThe code showed how the scam worked in real time. While Spicer was being asked over chat to pay 3,000 dollars, someone was using GitHub, a code-sharing website, to prompt an AI coding tool to create a countdown clock for Win-tradex.\n\nWin-tradex looked like an investment platform, but the investigation found it was a mockup. It began on October 19, 2025, on Lovable, a Swedish platform where people describe an app in plain language and AI writes the code. Nothing on Win-tradex placed a real trade. Profits were numbers typed in by an administrator, and dashboard charts were random numbers labelled as mock data in the code.\n\nNearly all the code was written by AI tools, including Lovable's tool and GitHub Copilot. Experts told CBC that AI-powered scams are growing quickly. One cybersecurity firm estimated they surged more than 1,200 percent in 2025.\n\nIn early December, CBC contacted Silas Danladi Mashat, identified as one of the main people behind the operation. He said he understood the seriousness of the matters and was seeking independent legal advice.",
+  "why_it_matters": "AI tools can make scams look convincing and operate quickly, making it harder for people to spot fake investment platforms. The case shows why pressure to pay fees to withdraw money is a warning sign.",
+  "image_url": "/article_images/news-sc8bb980599822344.webp",
+  "keywords": [
+    {
+      "term": "cryptocurrency",
+      "explanation": "Digital money that exists online rather than as coins or notes."
+    },
+    {
+      "term": "recovery fees",
+      "explanation": "Charges someone is asked to pay supposedly to get their money back."
+    },
+    {
+      "term": "mockup",
+      "explanation": "A model or copy made to look like the real thing."
+    },
+    {
+      "term": "dashboard",
+      "explanation": "A screen that shows information and controls in one place."
+    },
+    {
+      "term": "cybersecurity",
+      "explanation": "Protecting computers and networks from attacks or theft."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the countdown clock warn Shawn Spicer?",
+      "options": [
+        "His password had expired",
+        "His money would disappear if he did not pay within 35 minutes",
+        "His account would be upgraded",
+        "A real trade had finished"
+      ],
+      "correct_answer": "His money would disappear if he did not pay within 35 minutes"
+    },
+    {
+      "question": "Where does Spicer live?",
+      "options": [
+        "Calgary, Canada",
+        "Nigeria",
+        "Win-tradex",
+        "Sweden"
+      ],
+      "correct_answer": "Calgary, Canada"
+    },
+    {
+      "question": "What did investigators examine?",
+      "options": [
+        "Chat logs, website records, wallet transactions, and AI-written code",
+        "Only Spicer's screen",
+        "School records and weather reports",
+        "Real trading profits"
+      ],
+      "correct_answer": "Chat logs, website records, wallet transactions, and AI-written code"
+    },
+    {
+      "question": "What was Win-tradex really?",
+      "options": [
+        "A real investment platform",
+        "A bank",
+        "A code-sharing website",
+        "A mockup that placed no real trades"
+      ],
+      "correct_answer": "A mockup that placed no real trades"
+    },
+    {
+      "question": "How were the profits on Win-tradex produced?",
+      "options": [
+        "By cryptocurrency prices",
+        "They were numbers typed in by an administrator",
+        "By GitHub Copilot trading",
+        "By real trades"
+      ],
+      "correct_answer": "They were numbers typed in by an administrator"
+    },
+    {
+      "question": "What did Silas Danladi Mashat tell CBC?",
+      "options": [
+        "He understood the seriousness and was seeking independent legal advice",
+        "He would repay everyone at once",
+        "AI scams were shrinking",
+        "He had never heard of Win-tradex"
+      ],
+      "correct_answer": "He understood the seriousness and was seeking independent legal advice"
+    }
+  ],
+  "background_read": [
+    "Cryptocurrency trading platforms are websites or apps where people say they can buy, sell, and withdraw digital money.",
+    "A convincing website can be only a front, with numbers on the screen that do not come from real trades.",
+    "Artificial intelligence coding tools can build website features from plain-language instructions, making fake platforms easier to create."
+  ],
+  "Article_Structure": [
+    "LEAD: A countdown clock pressures Shawn Spicer to pay",
+    "  ├─ WHO: Spicer in Calgary and the people behind Win-tradex",
+    "  └─ WHEN: March 2026, with contact again in early December",
+    "KEY EVENT: Investigation finds the platform was an AI-built mockup",
+    "EVIDENCE: Fake profits, random chart data, and code created in real time",
+    "OPEN QUESTION: What legal consequences will follow"
+  ],
+  "perspectives": [
+    {
+      "perspective": "CBC News investigation",
+      "description": "It found Win-tradex was a mockup and that nearly all its code was written by AI tools."
+    },
+    {
+      "perspective": "Experts",
+      "description": "They told CBC that AI-powered scams are growing quickly."
+    },
+    {
+      "perspective": "Silas Danladi Mashat",
+      "description": "He said he understood the seriousness of the matters and was seeking independent legal advice."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 04:00:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
+  "category": "News",
+  "source_word_count": 573,
+  "detail_status": "full"
+}

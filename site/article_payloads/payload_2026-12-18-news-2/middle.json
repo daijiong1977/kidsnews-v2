@@ -1,0 +1,128 @@
+{
+  "title": "Planned U.S. Data Centre Power Plants Could Emit More Than Canada, Report Estimates",
+  "summary": "Imagine power plants built just to feed computers. A new report describes that scale in the United States.\n\nData centres are buildings full of computers that run online services, including artificial intelligence. They need a lot of electricity. According to the Environmental Integrity Project, or EIP, companies plan many gas-fired plants to supply U.S. data centres directly.\n\nEIP said it identified at least 130 proposed plants as of November 16. Together, they could generate 191 gigawatts of electricity. The group estimated they could produce up to 784 million tonnes of greenhouse gases each year. That is more than the 2024 emissions of Canada or Germany, according to EIP's estimates.\n\nThe number has grown quickly. In EIP's July assessment, it counted 74 proposed plants as of April, with 143 gigawatts of capacity and estimated potential emissions of 601 million tonnes a year. The new count is 76 percent higher than in April.\n\nTexas has the largest number of proposed plants, with 53 projects, EIP said. Utah has 13, Ohio has 12, and Pennsylvania has 11.\n\nThese projects are called behind-the-meter plants because they supply electricity directly to a data centre instead of sending it through the broader power grid. EIP also estimated the plants could release up to 190,000 tonnes a year of harmful air pollutants, including nitrogen oxides and volatile organic compounds.\n\nSome communities and politicians are raising concerns about electricity and water use and local impacts. EIP executive director Jen Duggan said the race to build data centres and their power plants should not come at the expense of the climate, public health, and local communities. The plants are proposed, so the emissions are estimates of what could happen if they are built and run.",
+  "why_it_matters": "The growth of AI and online services could bring large climate and local air-pollution costs. Communities also face questions about electricity and water use near new data centres.",
+  "image_url": "/article_images/news-s137c20f012ca0af5.webp",
+  "keywords": [
+    {
+      "term": "gigawatts",
+      "explanation": "A very large unit for measuring electrical power."
+    },
+    {
+      "term": "greenhouse gases",
+      "explanation": "Gases in the air that trap heat and warm the planet."
+    },
+    {
+      "term": "behind-the-meter",
+      "explanation": "Supplying electricity directly to one user instead of through the wider power grid."
+    },
+    {
+      "term": "nitrogen oxides",
+      "explanation": "Harmful gases produced when fuels burn."
+    },
+    {
+      "term": "volatile organic compounds",
+      "explanation": "Chemicals that easily turn into gases and can pollute the air."
+    },
+    {
+      "term": "emissions",
+      "explanation": "Gases or other substances released into the air."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What are data centres?",
+      "options": [
+        "Offices for politicians",
+        "Power plants that burn gas",
+        "Places that store water",
+        "Buildings full of computers that run online services"
+      ],
+      "correct_answer": "Buildings full of computers that run online services"
+    },
+    {
+      "question": "How many proposed plants did EIP identify as of November 16?",
+      "options": [
+        "At least 130",
+        "53",
+        "191",
+        "74"
+      ],
+      "correct_answer": "At least 130"
+    },
+    {
+      "question": "How much electricity could the proposed plants generate together?",
+      "options": [
+        "143 gigawatts",
+        "784 gigawatts",
+        "191 gigawatts",
+        "76 gigawatts"
+      ],
+      "correct_answer": "191 gigawatts"
+    },
+    {
+      "question": "Which state has the largest number of proposed plants?",
+      "options": [
+        "Texas",
+        "Pennsylvania",
+        "Ohio",
+        "Utah"
+      ],
+      "correct_answer": "Texas"
+    },
+    {
+      "question": "Why are the projects called behind-the-meter plants?",
+      "options": [
+        "They are hidden underground",
+        "They only run at night",
+        "They do not produce emissions",
+        "They supply a data centre directly instead of using the broader grid"
+      ],
+      "correct_answer": "They supply a data centre directly instead of using the broader grid"
+    },
+    {
+      "question": "Why are the emissions figures estimates?",
+      "options": [
+        "EIP counted only Texas",
+        "The plants use no gas",
+        "Canada did not report emissions",
+        "The plants are proposed and may not be built and run"
+      ],
+      "correct_answer": "The plants are proposed and may not be built and run"
+    }
+  ],
+  "background_read": [
+    "Data centres house large numbers of computers that store information and run online services, including artificial intelligence.",
+    "Because those computers use large amounts of electricity, companies may build power plants close to a data centre to supply it directly.",
+    "Gas-fired plants produce electricity by burning gas, and burning fossil fuels releases greenhouse gases and other air pollutants."
+  ],
+  "Article_Structure": [
+    "LEAD: Many gas plants are planned to power U.S. data centres",
+    "  ├─ WHO: Companies building data centres and their power supply",
+    "  └─ SOURCE: Environmental Integrity Project estimates",
+    "KEY EVENT: At least 130 proposed plants could generate 191 gigawatts",
+    "EVIDENCE: Estimated emissions could exceed Canada's or Germany's 2024 total",
+    "OPEN QUESTION: How many proposed plants will actually be built and run"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Environmental Integrity Project",
+      "description": "It estimated the plants could produce up to 784 million tonnes of greenhouse gases a year."
+    },
+    {
+      "perspective": "Some communities and politicians",
+      "description": "They are raising concerns about electricity and water use and local impacts."
+    },
+    {
+      "perspective": "Jen Duggan",
+      "description": "She said the race to build should not come at the expense of the climate, public health, and local communities."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Thu, 17 Dec 2026 12:49:15 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/science/us-data-centre-pollution-9.7465322?cmp=rss",
+  "category": "News",
+  "source_word_count": 395,
+  "detail_status": "full"
+}

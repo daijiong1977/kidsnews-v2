@@ -1,0 +1,113 @@
+{
+  "title": "A Giant Telescope Under Antarctic Ice Will Hunt Ghost Particles",
+  "summary": "Deep under the ice at the South Pole, scientists plan a much bigger trap for neutrinos, nicknamed ghost particles. For 15 years, the IceCube observatory has used thousands of light sensors in a cubic kilometer, about 0.2 cubic miles, of Antarctic ice to study high-energy neutrinos.\n\nThe U.S. National Science Foundation has awarded a $17 million grant to plan its successor, IceCube-Gen2, according to a University of Maryland statement. The collaboration is headquartered at the University of Wisconsin-Madison, which operates IceCube. If approved, building Gen2 is expected to take about 10 years and cost around $500 million.\n\nNeutrinos come from star explosions and other violent cosmic events, but they are extremely hard to detect. Occasionally one hits an atom's nucleus and makes charged particles that leave a faint blue cone of light in the ice. Gen2 will be around eight times larger and more sensitive, and may help identify where the neutrinos come from.",
+  "why_it_matters": "Catching ghost particles could help you learn about powerful explosions far away in space.",
+  "image_url": "/article_images/science-s5c0a8eb19907f46b.webp",
+  "keywords": [
+    {
+      "term": "neutrinos",
+      "explanation": "Neutrinos are tiny particles that pass through most matter and are very hard to detect."
+    },
+    {
+      "term": "observatory",
+      "explanation": "An observatory is a place with instruments for studying space or nature."
+    },
+    {
+      "term": "successor",
+      "explanation": "A successor is something that comes after and replaces an earlier one."
+    },
+    {
+      "term": "grant",
+      "explanation": "A grant is money given to support a project."
+    },
+    {
+      "term": "nucleus",
+      "explanation": "The nucleus is the center of an atom."
+    },
+    {
+      "term": "charged particles",
+      "explanation": "Charged particles are tiny pieces of matter that carry electric charge."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What are neutrinos nicknamed?",
+      "options": [
+        "Light sensors",
+        "Ghost particles",
+        "Heavy elements",
+        "Star explosions"
+      ],
+      "correct_answer": "Ghost particles"
+    },
+    {
+      "question": "Where is the IceCube observatory?",
+      "options": [
+        "Deep under Antarctic ice at the South Pole",
+        "At Rice University",
+        "In Chile",
+        "Inside a bioreactor"
+      ],
+      "correct_answer": "Deep under Antarctic ice at the South Pole"
+    },
+    {
+      "question": "How long has IceCube studied high-energy neutrinos?",
+      "options": [
+        "About 10 years",
+        "Eight years",
+        "One year",
+        "15 years"
+      ],
+      "correct_answer": "15 years"
+    },
+    {
+      "question": "How much is the grant to plan IceCube-Gen2?",
+      "options": [
+        "$15 million",
+        "$17 million",
+        "$10 million",
+        "$500 million"
+      ],
+      "correct_answer": "$17 million"
+    },
+    {
+      "question": "What happens when a neutrino occasionally hits an atom's nucleus?",
+      "options": [
+        "It makes charged particles that leave a faint blue cone of light",
+        "It makes a galaxy",
+        "It turns into ice",
+        "It stops all the sensors"
+      ],
+      "correct_answer": "It makes charged particles that leave a faint blue cone of light"
+    },
+    {
+      "question": "How much larger will Gen2 be?",
+      "options": [
+        "Twice as large",
+        "The same size",
+        "Half as large",
+        "Around eight times larger"
+      ],
+      "correct_answer": "Around eight times larger"
+    }
+  ],
+  "background_read": [
+    "Neutrinos are tiny particles from violent events in space, and they usually pass straight through matter without hitting anything.",
+    "Clear ice can work like a giant detector because sensors buried in it can spot faint flashes of light.",
+    "A bigger detector gives scientists more chances to catch these rare flashes and trace where the neutrinos came from."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists in the IceCube collaboration, headquartered at the University of Wisconsin-Madison",
+    "WHAT: They plan IceCube-Gen2, a much bigger and more sensitive neutrino detector",
+    "WHERE: Deep under the ice at the South Pole in Antarctica",
+    "WHY: A larger detector may help identify where high-energy neutrinos come from"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Thu, 17 Dec 2026 18:54:19 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+  "category": "Science",
+  "source_word_count": 678,
+  "detail_status": "full"
+}

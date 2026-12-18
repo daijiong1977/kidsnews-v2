@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-17-science-1",
-      "source": "Popular Mechanics",
-      "time_ago": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "image_url": "/article_images/science-sc39746b26cd2efeb.webp",
+      "id": "2026-12-18-science-1",
+      "source": "ScienceDaily Most Popular",
+      "time_ago": "Thu, 17 Dec 2026 03:16:48 EST",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 03:16:48 EST",
+      "image_url": "/article_images/science-sca94095debaa5f3e.webp",
       "category": "Science",
-      "title": "Ancient Carbon in a Dried Mars Lake Hints at a Habitable Past",
-      "summary": "Perseverance found ancient complex carbon in a dried Mars lake, a promising clue but not proof of past life."
+      "title": "A Tiny Galaxy Made Almost Only of the Universe's First Ingredients",
+      "summary": "Astronomers found UMP-DLA-1, a tiny early galaxy with fewer heavy elements than any galaxy measured before."
     },
     {
-      "id": "2026-12-17-science-2",
-      "source": "Popular Science",
-      "time_ago": "Wed, 16 Dec 2026 16:03:00 -0500",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Wed, 16 Dec 2026 16:03:00 -0500",
-      "image_url": "/article_images/science-sf9baa30ab1dba9e9.webp",
+      "id": "2026-12-18-science-2",
+      "source": "ScienceDaily Most Popular",
+      "time_ago": "Thu, 17 Dec 2026 00:50:58 EST",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 00:50:58 EST",
+      "image_url": "/article_images/science-s7b78bc577a275d1b.webp",
       "category": "Science",
-      "title": "Listening for Giant Amazon Fish as They Gulp Air",
-      "summary": "Underwater microphones tracked giant pirarucus by their air gulps, revealing nighttime activity and seasonal movements."
+      "title": "Bacteria Grow a Clear Material as Strong as Some Metals",
+      "summary": "Guiding bacteria as they grow cellulose produced flexible, transparent sheets rivalling some metals in strength."
     },
     {
-      "id": "2026-12-17-science-3",
+      "id": "2026-12-18-science-3",
       "source": "Live Science",
-      "time_ago": "Thu, 17 Dec 2026 10:17:27 +0000",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 10:17:27 +0000",
-      "image_url": "/article_images/science-s75b96375e3b547af.webp",
+      "time_ago": "Thu, 17 Dec 2026 18:54:19 +0000",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 18:54:19 +0000",
+      "image_url": "/article_images/science-s5c0a8eb19907f46b.webp",
       "category": "Science",
-      "title": "Hundreds of Ice-Age Bear Bones Found in a High Alpine Cave",
-      "summary": "A newly found Alpine cave holds hundreds of well-preserved cave bear bones that may reveal an ice-age ecosystem."
+      "title": "A Giant Telescope Under Antarctic Ice Will Hunt Ghost Particles",
+      "summary": "IceCube-Gen2, planned to be about eight times larger than IceCube, has received planning funding to track neutrinos."
     }
   ]
 }

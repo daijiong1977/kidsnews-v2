@@ -1,0 +1,122 @@
+{
+  "title": "Why Flying Cars Still Have Not Taken Off",
+  "summary": "Flying cars sound like the future, but inventors have chased the idea since 1894, when Hiram Maxim used steam to briefly lift a railcar into the air. Vertical-takeoff cars have existed as prototypes for decades, and the Federal Aviation Administration has even certified one, although development stopped soon afterward. So why are our streets still firmly on the ground?\n\nIn a new book excerpt, computer scientist Claire Le Goues of Carnegie Mellon University argues that physics is not really the main obstacle. Helicopters have flown since the 1940s, drones can deliver packages, and military tilt-rotor aircraft can rise like helicopters and then fly like planes. Working roadable aircraft are also in development. The Terrafugia Transition received FAA approval, while the AeroMobil is in testing.\n\nThe harder problem is safety, and the cost of avoiding mistakes. A small road crash is bad enough, but an aircraft falling from the sky is far worse. Aviation therefore spends heavily on careful design, quality checks, and pilot training. Commercial airliners cost tens of millions of dollars partly because so much work goes into reducing risk.\n\nThen there is driving itself. Planes on autopilot mostly hold altitude, heading, and speed in a fairly predictable sky, and pilots still handle takeoff and landing. City streets are messy. A cone may block a pothole, a driving lane may become a parking lane, and people communicate with eye contact and gestures. Self-driving software must understand all that context and react in real time.\n\nThat, Le Goues suggests, is why flying cars remain fancy prototypes. Making something fly is possible. Making it drive safely, cheaply, and reliably through everyday traffic is the truly difficult part.",
+  "why_it_matters": "The story shows why a cool invention can work in a test yet still be far from everyday life. Safety, cost, and messy real streets matter as much as whether the machine can fly.",
+  "image_url": "/article_images/fun-s328e552dc43af735.webp",
+  "keywords": [
+    {
+      "term": "prototypes",
+      "explanation": "Early test models built to show whether an idea can work."
+    },
+    {
+      "term": "certified",
+      "explanation": "Officially approved as meeting the required rules."
+    },
+    {
+      "term": "tilt-rotor",
+      "explanation": "Describing an aircraft whose spinning blades can tilt to change how it flies."
+    },
+    {
+      "term": "roadable",
+      "explanation": "Able to be driven on roads as well as flown."
+    },
+    {
+      "term": "altitude",
+      "explanation": "How high something is above the ground or sea."
+    },
+    {
+      "term": "context",
+      "explanation": "The situation around something that helps explain what it means."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When did Hiram Maxim briefly lift a railcar into the air?",
+      "options": [
+        "It never happened",
+        "In 1894",
+        "In the 1940s",
+        "Last year"
+      ],
+      "correct_answer": "In 1894"
+    },
+    {
+      "question": "Who argues that physics is not really the main obstacle?",
+      "options": [
+        "Claire Le Goues",
+        "The Federal Aviation Administration",
+        "A drone pilot",
+        "Hiram Maxim"
+      ],
+      "correct_answer": "Claire Le Goues"
+    },
+    {
+      "question": "Which vehicle received FAA approval?",
+      "options": [
+        "The Terrafugia Transition",
+        "A delivery drone",
+        "A military tilt-rotor aircraft",
+        "The AeroMobil"
+      ],
+      "correct_answer": "The Terrafugia Transition"
+    },
+    {
+      "question": "Why does aviation spend heavily on design, quality checks, and pilot training?",
+      "options": [
+        "To avoid city traffic",
+        "To make planes look fancy",
+        "To reduce the risk of deadly mistakes",
+        "To use more steam"
+      ],
+      "correct_answer": "To reduce the risk of deadly mistakes"
+    },
+    {
+      "question": "What makes city driving hard for self-driving software?",
+      "options": [
+        "Airliners cost too much",
+        "The sky is too predictable",
+        "Pilots handle takeoff",
+        "Cones, potholes, changing lanes, and people's gestures"
+      ],
+      "correct_answer": "Cones, potholes, changing lanes, and people's gestures"
+    },
+    {
+      "question": "What is the article's main conclusion?",
+      "options": [
+        "Streets should have no cones",
+        "Helicopters cannot fly",
+        "Flying is impossible",
+        "Driving safely, cheaply, and reliably every day is the truly difficult part"
+      ],
+      "correct_answer": "Driving safely, cheaply, and reliably every day is the truly difficult part"
+    }
+  ],
+  "background_read": [
+    "A flying car is meant to travel both on roads and through the air.",
+    "Aircraft must be designed and checked very carefully because mistakes high above the ground can be deadly.",
+    "Cars also have to deal with busy streets, changing lanes, and signals between people.",
+    "A vehicle that does both jobs must meet the hard parts of driving and flying at the same time."
+  ],
+  "Article_Structure": [
+    "LEAD: Flying cars have been chased for a very long time, yet streets remain on the ground.",
+    "KEY ARGUMENT: Physics is not really the main obstacle.",
+    "  ├─ WHO: Claire Le Goues of Carnegie Mellon University",
+    "  └─ EVIDENCE: Helicopters, drones, tilt-rotor aircraft, and roadable aircraft already exist or are being tested.",
+    "SAFETY PROBLEM: Avoiding deadly aircraft mistakes requires costly design, checks, and training.",
+    "DRIVING PROBLEM: Messy city streets demand software that understands context in real time.",
+    "OPEN QUESTION: Can a flying car ever drive safely, cheaply, and reliably in everyday traffic?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Claire Le Goues",
+      "description": "She argues that physics is not the main obstacle; safety costs and everyday city driving are what keep flying cars as prototypes."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Thu, 17 Dec 2026 17:03:02 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/technology/weve-cracked-the-physics-of-flying-cars-so-why-havent-they-taken-off",
+  "category": "Fun",
+  "source_word_count": 1174,
+  "detail_status": "full"
+}

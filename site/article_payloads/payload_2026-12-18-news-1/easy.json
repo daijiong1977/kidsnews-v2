@@ -1,0 +1,122 @@
+{
+  "title": "A New AI Tool May Be Helping Hackers Attack Around the World",
+  "summary": "Since the start of November, hackers have attacked many organisations worldwide, including government services, big brands, transport firms, banks, medical groups, and cyber-security companies. Some were disrupted, and others had data stolen.\n\nOne affected service was the United Kingdom's Department for Work and Pensions. A report called this an unprecedented global surge, saying no sector seemed completely safe.\n\nThe main reason appears to be a powerful artificial intelligence tool called Artex. It can help a person with low technical skills turn a chatbot into a persistent hacker. Artex can test several possible ways into a computer server at the same time, with little human oversight.\n\nArtex was shared online in July 2026 by Autumn-27 to help security experts protect systems. Criminals downloaded it in their thousands, the report said. The Chinese company where Autumn-27 works has now put it behind a paywall with anti-abuse checks.\n\nSnehal Antani of Horizon3 said attacks had become faster in the last 30 days. Work that once took days or weeks now happens in hours.",
+  "why_it_matters": "Children use online services too, so safer computer systems help protect family information and everyday services.",
+  "image_url": "/article_images/news-s1517a7a1d042fd8f.webp",
+  "keywords": [
+    {
+      "term": "unprecedented",
+      "explanation": "Never seen or done before, or bigger than anything before it."
+    },
+    {
+      "term": "surge",
+      "explanation": "A sudden, large increase in something."
+    },
+    {
+      "term": "persistent",
+      "explanation": "Keeping on trying and not giving up easily."
+    },
+    {
+      "term": "oversight",
+      "explanation": "Watching over something to check and control it."
+    },
+    {
+      "term": "paywall",
+      "explanation": "A barrier that lets only paying users reach something online."
+    },
+    {
+      "term": "disrupted",
+      "explanation": "Stopped from working in the normal way."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Since when have hackers attacked many organisations worldwide?",
+      "options": [
+        "Since last summer",
+        "For one week",
+        "Since the start of November",
+        "Since yesterday"
+      ],
+      "correct_answer": "Since the start of November"
+    },
+    {
+      "question": "Which United Kingdom service was affected?",
+      "options": [
+        "The Department for Work and Pensions",
+        "A big brand",
+        "A transport firm",
+        "A medical group"
+      ],
+      "correct_answer": "The Department for Work and Pensions"
+    },
+    {
+      "question": "What is Artex?",
+      "options": [
+        "A government service",
+        "A bank",
+        "A computer server",
+        "A powerful artificial intelligence tool"
+      ],
+      "correct_answer": "A powerful artificial intelligence tool"
+    },
+    {
+      "question": "What can Artex test at the same time?",
+      "options": [
+        "Ways to repair a chatbot",
+        "School computer lessons",
+        "Several possible ways into a computer server",
+        "New paywall prices"
+      ],
+      "correct_answer": "Several possible ways into a computer server"
+    },
+    {
+      "question": "Why was Artex first shared online?",
+      "options": [
+        "To run banks",
+        "To sell data",
+        "To help security experts protect systems",
+        "To replace chatbots"
+      ],
+      "correct_answer": "To help security experts protect systems"
+    },
+    {
+      "question": "What did Snehal Antani say about attacks?",
+      "options": [
+        "They had stopped",
+        "Work that once took days or weeks now happens in hours",
+        "They only affected one sector",
+        "They took longer than before"
+      ],
+      "correct_answer": "Work that once took days or weeks now happens in hours"
+    }
+  ],
+  "background_read": [
+    "Hackers try to break into computer systems to steal information or stop services from working.",
+    "Cyber-security experts test systems for weak spots so those weak spots can be fixed before criminals use them.",
+    "Artificial intelligence tools can repeat many tests very quickly, which can help defenders but can also help attackers."
+  ],
+  "Article_Structure": [
+    "WHO: Hackers, criminals who downloaded Artex, Autumn-27, and Snehal Antani of Horizon3",
+    "WHAT: Attacks disrupted services and stole data, possibly helped by the Artex artificial intelligence tool",
+    "WHERE: Organisations worldwide, including the United Kingdom's Department for Work and Pensions",
+    "WHY: Artex can help people with low technical skills test several ways into a server with little human oversight"
+  ],
+  "perspectives": [
+    {
+      "perspective": "The report",
+      "description": "It called the attacks an unprecedented global surge and said no sector seemed completely safe."
+    },
+    {
+      "perspective": "Snehal Antani of Horizon3",
+      "description": "He said attacks had become faster in the last 30 days."
+    }
+  ],
+  "mined_at": "2026-12-18T11:11:23+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 00:32:48 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 375,
+  "detail_status": "full"
+}

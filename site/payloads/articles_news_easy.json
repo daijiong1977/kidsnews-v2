@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-17-news-1",
-      "source": "NPR World",
-      "time_ago": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-s152a820e187ab9e3.webp",
+      "id": "2026-12-18-news-1",
+      "source": "BBC News",
+      "time_ago": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "image_url": "/article_images/news-s1517a7a1d042fd8f.webp",
       "category": "News",
-      "title": "More Than 30,000 Children Who Came Alone Ordered to Leave the U.S.",
-      "summary": "Judges ordered more than 30,000 migrant children who came alone to leave the U.S. in 2026, as cases moved faster and legal help was disrupted."
+      "title": "A New AI Tool May Be Helping Hackers Attack Around the World",
+      "summary": "Organisations worldwide have faced a surge in hacks since November, apparently helped by an AI tool called Artex."
     },
     {
-      "id": "2026-12-17-news-2",
-      "source": "PBS NewsHour",
-      "time_ago": "Wed, 16 Dec 2026 18:45:00 -0500",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Wed, 16 Dec 2026 18:45:00 -0500",
-      "image_url": "/article_images/news-s3f337627bef2f1c1.webp",
+      "id": "2026-12-18-news-2",
+      "source": "CBC World",
+      "time_ago": "Thu, 17 Dec 2026 12:49:15 EST",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 12:49:15 EST",
+      "image_url": "/article_images/news-s137c20f012ca0af5.webp",
       "category": "News",
-      "title": "Trump Open to Selling More Chips to China and Working on AI Rules",
-      "summary": "After dinner with Xi Jinping, President Trump said he would love to sell more lower-level chips to China and could work on global AI guardrails."
+      "title": "Planned Power Plants for U.S. Data Centres Could Pollute More Than Canada",
+      "summary": "A report estimates at least 130 proposed U.S. gas plants for data centres could emit more greenhouse gases yearly than Canada did in 2024."
     },
     {
-      "id": "2026-12-17-news-3",
-      "source": "NPR World",
-      "time_ago": "Thu, 17 Dec 2026 05:06:00 -0500",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 05:06:00 -0500",
-      "image_url": "/article_images/news-s217c85f47472b159.webp",
+      "id": "2026-12-18-news-3",
+      "source": "CBC World",
+      "time_ago": "Fri, 18 Dec 2026 04:00:00 EST",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 04:00:00 EST",
+      "image_url": "/article_images/news-sc8bb980599822344.webp",
       "category": "News",
-      "title": "Walking Soccer Lets Players Keep Playing Into Their 90s",
-      "summary": "Walking soccer bans running, headers, and contact, helping players from their 20s to their 90s stay active with less injury risk."
+      "title": "How AI-Written Code Helped Run a Fake Crypto Platform",
+      "summary": "A CBC investigation found a fake crypto platform, built mostly with AI-written code, used countdown clocks and fake fees to pressure victims."
     }
   ]
 }

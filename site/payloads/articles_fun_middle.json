@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-17-fun-1",
-      "source": "DOGOnews",
-      "time_ago": "",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "",
-      "image_url": "/article_images/fun-s2764b58997a0ccde.webp",
-      "category": "Fun",
-      "title": "Unusual Christmas Traditions Around the World",
-      "summary": "From Spain's gift-giving log and Iceland's Yule Lads to spiderweb ornaments in Ukraine and KFC in Japan, Christmas traditions vary widely."
-    },
-    {
-      "id": "2026-12-17-fun-2",
-      "source": "Rolling Stone Music",
-      "time_ago": "Thu, 17 Dec 2026 04:02:15 +0000",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 04:02:15 +0000",
-      "image_url": "/article_images/fun-saa327bbd6af588d3.webp",
-      "category": "Fun",
-      "title": "Jennie's Documentary Goes Behind the Festivals",
-      "summary": "Jennie's 17-minute Summer of Jennie 2026 follows her festival performances and the preparation behind them."
-    },
-    {
-      "id": "2026-12-17-fun-3",
+      "id": "2026-12-18-fun-1",
       "source": "Live Science",
-      "time_ago": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-17T11:23:54+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/fun-sc72aba8474439a9e.webp",
+      "time_ago": "Thu, 17 Dec 2026 17:03:02 +0000",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 17:03:02 +0000",
+      "image_url": "/article_images/fun-s328e552dc43af735.webp",
       "category": "Fun",
-      "title": "Could a Viking Ship Be Buried in Cuba?",
-      "summary": "Archaeologists are searching for a possible Viking shipwreck near Havana, but Cuba's fuel shortage has halted the work."
+      "title": "Why Flying Cars Still Have Not Taken Off",
+      "summary": "Flying-car prototypes exist, but safety costs and messy city driving keep them from taking off."
+    },
+    {
+      "id": "2026-12-18-fun-2",
+      "source": "ScienceDaily Top Environment",
+      "time_ago": "Thu, 17 Dec 2026 07:49:19 EST",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Thu, 17 Dec 2026 07:49:19 EST",
+      "image_url": "/article_images/fun-s2556973fe8e169c0.webp",
+      "category": "Fun",
+      "title": "Cats and Dogs May Help Our Moods in Similar Ways",
+      "summary": "A Netherlands study found cats and dogs lift owners' moods similarly, but neither clearly buffers stress in the moment."
+    },
+    {
+      "id": "2026-12-18-fun-3",
+      "source": "Polygon",
+      "time_ago": "Fri, 18 Dec 2026 10:44:06 GMT",
+      "mined_at": "2026-12-18T11:11:23+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 10:44:06 GMT",
+      "image_url": "/article_images/fun-sce9fd442c588c987.webp",
+      "category": "Fun",
+      "title": "Palworld Vanishes From Epic Store Before Fortnite Collab",
+      "summary": "Palworld was pulled from the Epic Games Store hours before a Fortnite skin launch, with refunds promised and no official explanation yet."
     }
   ]
 }
