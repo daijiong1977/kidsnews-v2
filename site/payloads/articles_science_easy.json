@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-18-science-1",
-      "source": "ScienceDaily Most Popular",
-      "time_ago": "Thu, 17 Dec 2026 03:16:48 EST",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 03:16:48 EST",
-      "image_url": "/article_images/science-sca94095debaa5f3e.webp",
+      "id": "2026-12-19-science-1",
+      "source": "Space.com",
+      "time_ago": "Fri, 18 Dec 2026 21:00:00 +0000",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 21:00:00 +0000",
+      "image_url": "/article_images/science-s8decef1d7214baae.webp",
       "category": "Science",
-      "title": "A Tiny Galaxy Made of the Universe's First Ingredients",
-      "summary": "Astronomers found UMP-DLA-1, a tiny early galaxy with fewer heavy elements than any galaxy measured before."
+      "title": "NASA Tests Mars Helicopters That Drop From the Sky",
+      "summary": "NASA has tested SkyFall Mars helicopter rotors in wind tunnels ahead of a planned 2028 launch and a midair release of three helicopters in 2030."
     },
     {
-      "id": "2026-12-18-science-2",
-      "source": "ScienceDaily Most Popular",
-      "time_ago": "Thu, 17 Dec 2026 00:50:58 EST",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 00:50:58 EST",
-      "image_url": "/article_images/science-s7b78bc577a275d1b.webp",
+      "id": "2026-12-19-science-2",
+      "source": "Space.com",
+      "time_ago": "Fri, 18 Dec 2026 20:51:42 +0000",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 20:51:42 +0000",
+      "image_url": "/article_images/science-sdf33bbf04662ce40.webp",
       "category": "Science",
-      "title": "Bacteria Grow a Clear Material as Strong as Some Metals",
-      "summary": "Guiding bacteria as they grow cellulose produced flexible, transparent sheets rivalling some metals in strength."
+      "title": "Starship Flight 16 Tries to Land Both Parts",
+      "summary": "SpaceX plans Starship Flight 16 on Dec. 20, aiming to land both the Super Heavy booster and the Ship from one flight for the first time."
     },
     {
-      "id": "2026-12-18-science-3",
+      "id": "2026-12-19-science-3",
       "source": "Live Science",
-      "time_ago": "Thu, 17 Dec 2026 18:54:19 +0000",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 18:54:19 +0000",
-      "image_url": "/article_images/science-s5c0a8eb19907f46b.webp",
+      "time_ago": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/science-sec206c069ce0cf62.webp",
       "category": "Science",
-      "title": "A Giant Telescope Under Antarctic Ice Will Hunt Ghost Particles",
-      "summary": "IceCube-Gen2, planned to be about eight times larger than IceCube, has received planning funding to track neutrinos."
+      "title": "Could Some Trees Live Forever?",
+      "summary": "Experts say some trees might be biologically immortal, but the time scales are too long to prove it."
     }
   ]
 }

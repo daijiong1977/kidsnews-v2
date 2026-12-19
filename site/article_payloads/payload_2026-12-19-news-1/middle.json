@@ -1,0 +1,134 @@
+{
+  "title": "Senate May Vote on a Big College Sports Bill",
+  "summary": "College football playoffs are underway, but another contest is happening off the field. As soon as this weekend, the Senate could vote on the Protect College Sports Act. It is a sweeping bill. If it becomes law, it would give the NCAA greater power and change how college athletes are paid and who is eligible to play.\n\nThe bill would cap at around $50 million the amount each Division I school can share directly with athletes. Athletes could transfer schools just one time without a penalty. They would have five years to finish five years of eligibility, up to age 24. International athletes would be limited to 20 percent of any team roster.\n\nWhy is Congress involved? NPR sports correspondent Becky Sullivan explained that court cases over the past five to 10 years have chipped away at longstanding college sports rules. Those cases involved eligibility, whether players can be paid, and how often they can transfer. There is much more money in college sports now, and lawsuits have helped players earn money and move more freely.\n\nSupporters of the bill say the current system is chaotic. Players can move every year. Schools spend heavily. Some players earn millions of dollars and then leave the next year. The NCAA, power conferences, and schools want more stability. Congress could help by granting a limited antitrust exemption, which the bill would do.\n\nBig conferences such as the Big Ten and SEC earn large amounts from television deals and have strong football and basketball teams. Sullivan said they want to protect their ability to earn money and make roster building easier for coaches. Players have mixed views. Some in sports that earn less money support the bill because, for a limited time, it would require schools to maintain women's and Olympic sports rosters.",
+  "why_it_matters": "The decision could shape how college athletes are paid, how often they can change schools, and which sports schools keep. It also raises a wider question about how much power Congress and the NCAA should have over college sports.",
+  "image_url": "/article_images/news-s7bd1c0f8bfec8d09.webp",
+  "keywords": [
+    {
+      "term": "eligible",
+      "explanation": "Allowed to take part or play under the rules."
+    },
+    {
+      "term": "cap",
+      "explanation": "To set a highest limit that cannot be passed."
+    },
+    {
+      "term": "eligibility",
+      "explanation": "The state of being allowed to play under the rules."
+    },
+    {
+      "term": "roster",
+      "explanation": "The list of players on a team."
+    },
+    {
+      "term": "antitrust exemption",
+      "explanation": "Special permission that protects an organization from some competition laws."
+    },
+    {
+      "term": "chaotic",
+      "explanation": "Confused and without clear order."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What could the Senate vote on as soon as this weekend?",
+      "options": [
+        "A new football playoff schedule",
+        "A television deal for the SEC",
+        "A plan to build new stadiums",
+        "The Protect College Sports Act"
+      ],
+      "correct_answer": "The Protect College Sports Act"
+    },
+    {
+      "question": "About how much could each Division I school share directly with athletes under the bill?",
+      "options": [
+        "There would be no limit",
+        "About $5 million",
+        "About $500 million",
+        "About $50 million"
+      ],
+      "correct_answer": "About $50 million"
+    },
+    {
+      "question": "How many times could athletes transfer schools without a penalty?",
+      "options": [
+        "Never",
+        "Every year",
+        "One time",
+        "Three times"
+      ],
+      "correct_answer": "One time"
+    },
+    {
+      "question": "What share of a team roster could international athletes make up at most?",
+      "options": [
+        "20 percent",
+        "100 percent",
+        "75 percent",
+        "50 percent"
+      ],
+      "correct_answer": "20 percent"
+    },
+    {
+      "question": "According to Becky Sullivan, what changed longstanding college sports rules?",
+      "options": [
+        "New stadiums",
+        "Television cameras",
+        "Olympic sports rosters",
+        "Court cases over the past five to 10 years"
+      ],
+      "correct_answer": "Court cases over the past five to 10 years"
+    },
+    {
+      "question": "Why do some players in sports that earn less money support the bill?",
+      "options": [
+        "It would let them transfer every year",
+        "It would end women's sports",
+        "It would pay every player millions",
+        "It would require schools to maintain women's and Olympic sports rosters for a limited time"
+      ],
+      "correct_answer": "It would require schools to maintain women's and Olympic sports rosters for a limited time"
+    }
+  ],
+  "background_read": [
+    "College sports are organized through schools, conferences, and the NCAA, which sets many rules for athletes.",
+    "Rules decide who may play, whether athletes can be paid, and how often they can move to another school.",
+    "Court cases and growing amounts of money have changed those rules and given players more freedom.",
+    "Congress can pass laws that set shared rules across schools and conferences when people disagree about the system."
+  ],
+  "Article_Structure": [
+    "LEAD: The Senate could soon vote on the Protect College Sports Act.",
+    "KEY EVENT: The bill would give the NCAA greater power and change athlete pay and eligibility.",
+    "  ├─ WHO: The Senate, the NCAA, conferences, schools, and players",
+    "  ├─ LIMITS: About $50 million in direct school sharing, one penalty-free transfer, and 20 percent international athletes per roster",
+    "  └─ WHEN: A Senate vote could happen as soon as this weekend",
+    "EVIDENCE: Becky Sullivan links the debate to court cases over eligibility, pay, and transfers.",
+    "OPEN QUESTION: Players have mixed views, so the bill's support and effects remain unsettled."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Supporters of the bill",
+      "description": "They say the current system is chaotic, with players moving every year and schools spending heavily."
+    },
+    {
+      "perspective": "The NCAA, power conferences, and schools",
+      "description": "They want more stability in college sports."
+    },
+    {
+      "perspective": "Big conferences such as the Big Ten and SEC",
+      "description": "Sullivan said they want to protect their ability to earn money and make roster building easier for coaches."
+    },
+    {
+      "perspective": "Some players in sports that earn less money",
+      "description": "They support the bill because it would require schools to maintain women's and Olympic sports rosters for a limited time."
+    }
+  ],
+  "mined_at": "2026-12-19T11:07:39+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 18:45:57 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/whats-in-the-protect-college-sports-act-and-how-it-could-transform-the-ncaa",
+  "category": "News",
+  "source_word_count": 801,
+  "detail_status": "full"
+}

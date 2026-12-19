@@ -1,0 +1,130 @@
+{
+  "title": "Could Some Trees Live Forever?",
+  "summary": "Ancient trees can grow for hundreds or thousands of years. Could some of them be biologically immortal, showing no rise in death rates, cell deterioration or decline in reproduction as they age? Experts say it is a real possibility, but the time frames we can measure are too short to prove it.\n\nThe examples are astonishing. Pando, a stand of quaking aspen trees in Utah, has been there for 80,000 years and is one of the world's oldest organisms. A baobab in sub-Saharan Africa is 2,400 years old, a Patagonian cypress in Chile is 3,600, and a bristlecone pine in eastern California is 4,900.\n\nPlant physiologist Sergi Munné-Bosch of the University of Barcelona said mathematical modeling suggests the chance of dying from external factors is much higher than the chance of dying from age, but he called the idea hypothetical. Most enormous trees are felled by wildfires, droughts, insect outbreaks or human activity, not old age.\n\nPlants handle senescence, the cell deterioration that moves most living things toward death, differently from animals. They can rejuvenate parts of themselves, and their cells and reproduction do not always decline. Some long-lived trees use clonal reproduction, sprouting separated trees that share the same DNA, as Pando does. Plant ecologist Jitka Klimešová called cloning a good way to escape death, since one part can die while another pops up.\n\nGinkgo trees over 700 years old show no signs of senescence in their cells, and a 2019 study found ginkgos up to 667 years old kept highly disease-resistant genes. Their growth tissues, called meristems, seem immune to aging, except for leaves that drop each fall.",
+  "why_it_matters": "Understanding how trees resist aging could change how we protect ancient forests and what we learn about aging itself. It also shows that the biggest threats to old trees often come from outside, not from age.",
+  "image_url": "/article_images/science-sec206c069ce0cf62.webp",
+  "keywords": [
+    {
+      "term": "biologically immortal",
+      "explanation": "Not showing the usual signs of aging that lead to death."
+    },
+    {
+      "term": "senescence",
+      "explanation": "The wearing down of cells as a living thing grows older."
+    },
+    {
+      "term": "hypothetical",
+      "explanation": "Based on an idea that has not yet been proved."
+    },
+    {
+      "term": "clonal reproduction",
+      "explanation": "Making new living things that share the same DNA as the parent."
+    },
+    {
+      "term": "meristems",
+      "explanation": "Growth tissues in a plant where new cells are made."
+    },
+    {
+      "term": "rejuvenate",
+      "explanation": "To make something seem or become young and fresh again."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do experts say about biologically immortal trees?",
+      "options": [
+        "It is a real possibility, but time frames are too short to prove it",
+        "It is proved",
+        "Only ginkgos qualify",
+        "It is impossible"
+      ],
+      "correct_answer": "It is a real possibility, but time frames are too short to prove it"
+    },
+    {
+      "question": "How long has Pando, the quaking aspen stand in Utah, been there?",
+      "options": [
+        "667 years",
+        "2,400 years",
+        "700 years",
+        "80,000 years"
+      ],
+      "correct_answer": "80,000 years"
+    },
+    {
+      "question": "According to Sergi Munné-Bosch, what are enormous trees most likely to die from?",
+      "options": [
+        "Cloning",
+        "Dropping leaves each fall",
+        "External factors such as wildfires, droughts, insects or human activity",
+        "Old age alone"
+      ],
+      "correct_answer": "External factors such as wildfires, droughts, insects or human activity"
+    },
+    {
+      "question": "What is clonal reproduction in these trees?",
+      "options": [
+        "Losing leaves in fall",
+        "Making seeds every year",
+        "Growing taller each year",
+        "Sprouting separated trees that share the same DNA"
+      ],
+      "correct_answer": "Sprouting separated trees that share the same DNA"
+    },
+    {
+      "question": "What did the 2019 study find about ginkgos up to 667 years old?",
+      "options": [
+        "They stopped growing",
+        "They had lost disease-resistant genes",
+        "They showed clear senescence",
+        "They kept highly disease-resistant genes"
+      ],
+      "correct_answer": "They kept highly disease-resistant genes"
+    },
+    {
+      "question": "What are meristems?",
+      "options": [
+        "Growth tissues that seem immune to aging",
+        "Fallen leaves",
+        "Ancient roots only",
+        "Insect outbreaks"
+      ],
+      "correct_answer": "Growth tissues that seem immune to aging"
+    }
+  ],
+  "background_read": [
+    "Unlike animals, trees keep growing new tissue through their lives, so old parts can be replaced while the organism continues.",
+    "Some trees also spread by cloning, sending up new trunks that share the same DNA as the original.",
+    "Because the oldest trees live far longer than any study can last, scientists must infer aging from cells, genes and mathematical models.",
+    "Outside dangers such as fire, drought and insects can end a tree's life long before age itself would."
+  ],
+  "Article_Structure": [
+    "LEAD: Experts ask whether some ancient trees could be biologically immortal",
+    "KEY QUESTION: Do death rates, cell deterioration or reproduction worsen as these trees age?",
+    "  ├─ EXAMPLES: Pando in Utah and other trees thousands of years old",
+    "  ├─ WHO: Plant physiologist Sergi Munné-Bosch and plant ecologist Jitka Klimešová",
+    "  └─ MECHANISMS: Rejuvenation, clonal reproduction and meristems",
+    "EVIDENCE: Old ginkgos show no cell senescence and kept disease-resistant genes",
+    "OPEN QUESTION: The time frames we can measure are too short to prove immortality"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Sergi Munné-Bosch",
+      "description": "Said modeling suggests death from external factors is much more likely than death from age, but called biological immortality hypothetical."
+    },
+    {
+      "perspective": "Jitka Klimešová",
+      "description": "Called cloning a good way to escape death, since one part can die while another pops up."
+    },
+    {
+      "perspective": "Experts",
+      "description": "Say biological immortality is a real possibility, but measurable time frames are too short to prove it."
+    }
+  ],
+  "mined_at": "2026-12-19T11:07:39+00:00",
+  "source_published_at": "Sat, 19 Dec 2026 10:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
+  "category": "Science",
+  "source_word_count": 762,
+  "detail_status": "full"
+}

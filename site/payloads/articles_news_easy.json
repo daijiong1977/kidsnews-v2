@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-18-news-1",
-      "source": "BBC News",
-      "time_ago": "Fri, 18 Dec 2026 00:32:48 GMT",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 00:32:48 GMT",
-      "image_url": "/article_images/news-s1517a7a1d042fd8f.webp",
+      "id": "2026-12-19-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 18 Dec 2026 18:45:57 -0500",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 18:45:57 -0500",
+      "image_url": "/article_images/news-s7bd1c0f8bfec8d09.webp",
       "category": "News",
-      "title": "A New AI Tool May Be Helping Hackers Attack Around the World",
-      "summary": "Organisations worldwide have faced a surge in hacks since November, apparently helped by an AI tool called Artex."
+      "title": "Senate May Vote on College Sports Rules",
+      "summary": "A proposed law could cap school payments to athletes, limit transfers, and give the NCAA more power."
     },
     {
-      "id": "2026-12-18-news-2",
-      "source": "CBC World",
-      "time_ago": "Thu, 17 Dec 2026 12:49:15 EST",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 12:49:15 EST",
-      "image_url": "/article_images/news-s137c20f012ca0af5.webp",
+      "id": "2026-12-19-news-2",
+      "source": "NPR World",
+      "time_ago": "Fri, 18 Dec 2026 10:53:15 -0500",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 10:53:15 -0500",
+      "image_url": "/article_images/news-sa68bbcde8930f65c.webp",
       "category": "News",
-      "title": "Planned Power Plants for U.S. Data Centres Could Pollute More Than Canada",
-      "summary": "A report estimates at least 130 proposed U.S. gas plants for data centres could emit more greenhouse gases yearly than Canada did in 2024."
+      "title": "Congress Passes a Big Farm Bill",
+      "summary": "The nearly 1,400-page farm bill passed the Senate and delays new state SNAP costs by two years."
     },
     {
-      "id": "2026-12-18-news-3",
-      "source": "CBC World",
-      "time_ago": "Fri, 18 Dec 2026 04:00:00 EST",
-      "mined_at": "2026-12-18T11:11:23+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 04:00:00 EST",
-      "image_url": "/article_images/news-sc8bb980599822344.webp",
+      "id": "2026-12-19-news-3",
+      "source": "NPR World",
+      "time_ago": "Fri, 18 Dec 2026 09:15:36 -0500",
+      "mined_at": "2026-12-19T11:07:39+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 09:15:36 -0500",
+      "image_url": "/article_images/news-s1430dd6d0af1a8e6.webp",
       "category": "News",
-      "title": "How AI-Written Code Helped Run a Fake Crypto Platform",
-      "summary": "A CBC investigation found a fake crypto platform, built mostly with AI-written code, used countdown clocks and fake fees to pressure victims."
+      "title": "Controller Says New Flight AI Came Too Fast",
+      "summary": "A controller says the FAA's SMART route tool confuses controllers, while officials say humans still make final decisions."
     }
   ]
 }

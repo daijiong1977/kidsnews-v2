@@ -1,0 +1,113 @@
+{
+  "title": "Starship Flight 16 Tries to Land Both Parts",
+  "summary": "SpaceX is planning its last Starship test flight of 2026. Flight 16 is scheduled to launch on Sunday, Dec. 20, from Starbase in South Texas, no earlier than 4 p.m. EST. The launch window runs to 5:15 p.m. EST, but the exact time may change. Backup days are Monday, Dec. 21, and Tuesday, Dec. 22.\n\nThe goal is a double landing. Starship, the largest rocket on Earth, has two main parts: the Super Heavy booster below and the Ship above. SpaceX has captured the booster three times and landed the Ship for the first time on Flight 15 in November. It has never landed both from the same flight.\n\nThe booster should land about 6.5 minutes after launch. The Ship will spend about 22.5 hours in orbit before landing. Landing both parts matters for future Starlink launches and NASA Artemis moon flights.",
+  "why_it_matters": "Reusable rockets that land safely could make space travel cheaper, so more satellites and Moon missions can fly during your lifetime.",
+  "image_url": "/article_images/science-sdf33bbf04662ce40.webp",
+  "keywords": [
+    {
+      "term": "booster",
+      "explanation": "The powerful lower part of a rocket that pushes it up at launch."
+    },
+    {
+      "term": "launch window",
+      "explanation": "The period of time when a rocket is allowed to take off."
+    },
+    {
+      "term": "orbit",
+      "explanation": "The curved path an object follows around Earth or another body in space."
+    },
+    {
+      "term": "captured",
+      "explanation": "Caught and held safely instead of crashing."
+    },
+    {
+      "term": "Starlink",
+      "explanation": "A network of satellites that provides internet service."
+    },
+    {
+      "term": "Artemis",
+      "explanation": "NASA's program to send people back to the Moon."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When is Flight 16 scheduled to launch?",
+      "options": [
+        "Tuesday, Dec. 22 at 5:15 p.m. EST",
+        "Monday, Dec. 21 at noon",
+        "In November",
+        "Sunday, Dec. 20, no earlier than 4 p.m. EST"
+      ],
+      "correct_answer": "Sunday, Dec. 20, no earlier than 4 p.m. EST"
+    },
+    {
+      "question": "Where will Flight 16 launch from?",
+      "options": [
+        "California",
+        "The Moon",
+        "Starbase in South Texas",
+        "Florida"
+      ],
+      "correct_answer": "Starbase in South Texas"
+    },
+    {
+      "question": "What are Starship's two main parts?",
+      "options": [
+        "Two Ships",
+        "The booster and the capsule",
+        "The wings and the tail",
+        "The Super Heavy booster and the Ship"
+      ],
+      "correct_answer": "The Super Heavy booster and the Ship"
+    },
+    {
+      "question": "What has SpaceX never done before?",
+      "options": [
+        "Captured the booster",
+        "Landed both parts from the same flight",
+        "Launched Starship",
+        "Landed the Ship"
+      ],
+      "correct_answer": "Landed both parts from the same flight"
+    },
+    {
+      "question": "About how long after launch should the booster land?",
+      "options": [
+        "About 15 minutes",
+        "About 22.5 hours",
+        "About 6.5 minutes",
+        "About one day"
+      ],
+      "correct_answer": "About 6.5 minutes"
+    },
+    {
+      "question": "How long will the Ship spend in orbit before landing?",
+      "options": [
+        "About 22.5 hours",
+        "About 2 hours",
+        "About 6.5 minutes",
+        "About a week"
+      ],
+      "correct_answer": "About 22.5 hours"
+    }
+  ],
+  "background_read": [
+    "Starship is SpaceX's very large rocket, made of a lower booster and an upper Ship stacked on top.",
+    "SpaceX tests Starship in flight and tries to land its parts so they can be used again instead of being thrown away.",
+    "Landing both parts on the same flight would be a new step toward using Starship for satellite launches and Moon missions."
+  ],
+  "Article_Structure": [
+    "WHO: SpaceX, flying its Starship rocket",
+    "WHAT: Flight 16 will try to land both the Super Heavy booster and the Ship from the same flight",
+    "WHERE: Launching from Starbase in South Texas, with the Ship spending time in orbit",
+    "WHY: Landing both parts matters for future Starlink launches and NASA Artemis moon flights"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-19T11:07:39+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 20:51:42 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+  "category": "Science",
+  "source_word_count": 717,
+  "detail_status": "full"
+}

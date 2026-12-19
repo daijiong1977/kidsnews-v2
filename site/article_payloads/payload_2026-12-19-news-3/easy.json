@@ -1,0 +1,126 @@
+{
+  "title": "Controller Says New Flight AI Came Too Fast",
+  "summary": "An air traffic controller has warned Congress about a new artificial intelligence tool. Michael Rejent has worked at the Federal Aviation Administration for more than ten years. He sent his concerns through lawyers, and his letter became public on Friday.\n\nThe tool is called SMART. It suggests better flight routes and is meant to make flying more efficient. Rejent says it was brought in too quickly. He says controllers are confused and frustrated, and that extra confusion could make flying less safe. The idea is not bad, he said, but the software is not ready.\n\nThe FAA said it investigates all reports. Transportation Secretary Sean Duffy defended SMART but said concerns would be taken seriously. He said a person can accept or deny each suggestion, so humans stay in charge. Rejent described four problem cases in just over five weeks. In one, controllers rejected routes for two flights because the planes would have flown into airspace under a weather advisory.",
+  "why_it_matters": "Kids who fly with their families depend on controllers and their tools to help keep every flight safe.",
+  "image_url": "/article_images/news-s1430dd6d0af1a8e6.webp",
+  "keywords": [
+    {
+      "term": "air traffic controller",
+      "explanation": "An air traffic controller helps guide planes safely through the sky and at airports."
+    },
+    {
+      "term": "artificial intelligence",
+      "explanation": "Artificial intelligence is computer software that can do tasks that usually need human thinking."
+    },
+    {
+      "term": "efficient",
+      "explanation": "Efficient means working well without wasting time or effort."
+    },
+    {
+      "term": "airspace",
+      "explanation": "Airspace is the part of the sky where planes fly."
+    },
+    {
+      "term": "weather advisory",
+      "explanation": "A weather advisory is a warning about weather that could be dangerous."
+    },
+    {
+      "term": "Federal Aviation Administration",
+      "explanation": "The Federal Aviation Administration is the government group that oversees flying safety."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who warned Congress about the new artificial intelligence tool?",
+      "options": [
+        "A lawyer for SMART",
+        "Sean Duffy, the Transportation Secretary",
+        "A pilot",
+        "Michael Rejent, an air traffic controller"
+      ],
+      "correct_answer": "Michael Rejent, an air traffic controller"
+    },
+    {
+      "question": "What is the tool called?",
+      "options": [
+        "Congress",
+        "SMART",
+        "Advisory",
+        "FAA"
+      ],
+      "correct_answer": "SMART"
+    },
+    {
+      "question": "What is SMART meant to do?",
+      "options": [
+        "Replace all controllers",
+        "Suggest better flight routes and make flying more efficient",
+        "Warn about storms only",
+        "Fly planes by itself"
+      ],
+      "correct_answer": "Suggest better flight routes and make flying more efficient"
+    },
+    {
+      "question": "Why does Rejent worry about SMART?",
+      "options": [
+        "It was brought in too quickly and extra confusion could make flying less safe",
+        "It costs too much",
+        "It only works on Fridays",
+        "Pilots refuse to use it"
+      ],
+      "correct_answer": "It was brought in too quickly and extra confusion could make flying less safe"
+    },
+    {
+      "question": "What did Sean Duffy say about SMART's suggestions?",
+      "options": [
+        "A person can accept or deny each suggestion, so humans stay in charge",
+        "Only lawyers can deny them",
+        "Controllers should ignore them",
+        "A person must always accept them"
+      ],
+      "correct_answer": "A person can accept or deny each suggestion, so humans stay in charge"
+    },
+    {
+      "question": "In one problem case, why did controllers reject routes for two flights?",
+      "options": [
+        "The routes were too short",
+        "The planes would have flown into airspace under a weather advisory",
+        "The tool suggested landing early",
+        "The planes had no pilots"
+      ],
+      "correct_answer": "The planes would have flown into airspace under a weather advisory"
+    }
+  ],
+  "background_read": [
+    "Air traffic controllers watch planes and give pilots directions so flights stay safely apart.",
+    "The Federal Aviation Administration oversees aviation safety and the people who guide flights.",
+    "New computer tools can suggest flight routes, but a person still needs to check each suggestion for safety."
+  ],
+  "Article_Structure": [
+    "WHO: Air traffic controller Michael Rejent, the FAA, Transportation Secretary Sean Duffy, and other controllers",
+    "WHAT: Rejent warned Congress that the SMART flight-route tool was brought in too quickly and is not ready",
+    "WHERE: At the Federal Aviation Administration, where controllers guide flights",
+    "WHY: Rejent says confusion from the tool could make flying less safe, while Duffy says humans can accept or deny each suggestion"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Michael Rejent",
+      "description": "He says SMART was brought in too quickly, controllers are confused and frustrated, and the software is not ready."
+    },
+    {
+      "perspective": "Transportation Secretary Sean Duffy",
+      "description": "He defended SMART, said concerns would be taken seriously, and said humans stay in charge of each suggestion."
+    },
+    {
+      "perspective": "The FAA",
+      "description": "It said it investigates all reports."
+    }
+  ],
+  "mined_at": "2026-12-19T11:07:39+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 09:15:36 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+  "category": "News",
+  "source_word_count": 1335,
+  "detail_status": "full"
+}
