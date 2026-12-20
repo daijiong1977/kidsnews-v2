@@ -1,0 +1,122 @@
+{
+  "title": "A Speaker Circle That Makes Sound Seem to Move",
+  "summary": "University of Nottingham engineers built a new way to make musical sound effects, controlling how sound waves meet in the air instead of spinning parts. Published in the Journal of the Audio Engineering Society, it could give musicians fresh creative choices.\n\nThe idea goes back to the Leslie speaker, invented in the 1930s for electric organs. A Leslie uses motors and belts to rotate horns and baffles, so the sound reaching your ears keeps changing. Software such as phasers and chorus still tries to copy that moving sound, but many feel copies do not quite match it.\n\nTheir design uses several speakers in a circle, with no moving parts, shifting the signal around so the source seems to move. The researchers say this gives a more natural sound with greater depth.\n\nAssistant professor Fernando Perez-Cota calls it the first attempt to blur mechanical and digital sound effects. Master's student Nicholas Wolstenholme, who built the prototype, believes it could bring high-quality effects to anyone making music. The team calls it the first major sound-effects innovation since 1990s digital modeling.",
+  "why_it_matters": "If you make music or listen to songs, this could change the moving sounds you hear and create.",
+  "image_url": "/article_images/science-s1b74d7f38724df3d.webp",
+  "keywords": [
+    {
+      "term": "baffles",
+      "explanation": "Baffles are parts that block or guide sound as it moves."
+    },
+    {
+      "term": "phasers",
+      "explanation": "Phasers are sound effects that change a sound in a swirling way."
+    },
+    {
+      "term": "signal",
+      "explanation": "A signal is the electrical pattern that carries sound to a speaker."
+    },
+    {
+      "term": "prototype",
+      "explanation": "A prototype is the first test version of a new invention."
+    },
+    {
+      "term": "mechanical",
+      "explanation": "Mechanical means using moving parts, like motors and belts."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the University of Nottingham engineers build?",
+      "options": [
+        "A spinning horn for electric organs",
+        "A software copy called a phaser",
+        "A new way to make musical sound effects without spinning parts",
+        "A belt for a Leslie speaker"
+      ],
+      "correct_answer": "A new way to make musical sound effects without spinning parts"
+    },
+    {
+      "question": "How does a Leslie speaker change the sound?",
+      "options": [
+        "It heats sandstone until it breaks",
+        "It uses motors and belts to rotate horns and baffles",
+        "It collects moisture from the air",
+        "It stays still"
+      ],
+      "correct_answer": "It uses motors and belts to rotate horns and baffles"
+    },
+    {
+      "question": "What does the new design use?",
+      "options": [
+        "Several speakers in a circle",
+        "One moving horn",
+        "A single electric organ",
+        "Only belts"
+      ],
+      "correct_answer": "Several speakers in a circle"
+    },
+    {
+      "question": "Why does the sound seem to move in the new design?",
+      "options": [
+        "The room gets warmer",
+        "The speakers spin faster and faster",
+        "The music stops and starts",
+        "The signal shifts around the circle of speakers"
+      ],
+      "correct_answer": "The signal shifts around the circle of speakers"
+    },
+    {
+      "question": "Who built the prototype?",
+      "options": [
+        "Marek Brabec",
+        "Frank Herbert",
+        "Nicholas Wolstenholme",
+        "Fernando Perez-Cota"
+      ],
+      "correct_answer": "Nicholas Wolstenholme"
+    },
+    {
+      "question": "What do the researchers say the new design gives?",
+      "options": [
+        "A quieter organ",
+        "Clean water",
+        "A more natural sound with greater depth",
+        "A sound that never changes"
+      ],
+      "correct_answer": "A more natural sound with greater depth"
+    }
+  ],
+  "background_read": [
+    "Sound effects change how music sounds, and some effects make a sound seem to move around the listener.",
+    "The Leslie speaker did this with spinning parts, while later software tried to copy the moving sound.",
+    "A circle of speakers can shift a signal from place to place, so the sound seems to move without anything spinning."
+  ],
+  "Article_Structure": [
+    "WHO: University of Nottingham engineers, including Fernando Perez-Cota and Nicholas Wolstenholme",
+    "WHAT: They built a circle of speakers with no moving parts that shifts the signal so sound seems to move",
+    "WHERE: At the University of Nottingham",
+    "WHY: To give musicians fresh creative choices and a more natural sound with greater depth"
+  ],
+  "perspectives": [
+    {
+      "perspective": "The researchers",
+      "description": "They say the design gives a more natural sound with greater depth."
+    },
+    {
+      "perspective": "Fernando Perez-Cota",
+      "description": "He calls it the first attempt to blur mechanical and digital sound effects."
+    },
+    {
+      "perspective": "Nicholas Wolstenholme",
+      "description": "He believes it could bring high-quality effects to anyone making music."
+    }
+  ],
+  "mined_at": "2026-12-20T11:11:59+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 06:53:27 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+  "category": "Science",
+  "source_word_count": 516,
+  "detail_status": "full"
+}

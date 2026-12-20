@@ -1,0 +1,133 @@
+{
+  "title": "Soldier Convicted Over Bets Linked to Secret Mission",
+  "summary": "A United States Army soldier has been convicted of wire fraud after prosecutors accused him of using military secrets to win about $400,000 in bets on Polymarket, a prediction market where people bet on future events. A Manhattan federal court jury returned the guilty verdict on Friday against Special Forces soldier Gannon Ken Van Dyke, who was on the team that captured former Venezuelan president Nicolás Maduro. The jury acquitted him of four other charges involving allegations that he used military secrets for personal gain. He still faces a possible sentence of years in prison at a sentencing on June 25.\n\nProsecutors said Van Dyke placed $32,000 in 13 bets in the days before Maduro was captured on January 3, mostly betting that Maduro would be ousted by the end of January. Deputy U.S. Attorney Sean Buckley said the defendant abused a position of trust and used sensitive government information to enrich himself while other traders were at a disadvantage.\n\nVan Dyke, 38, testified for two days in his own defence. He insisted that secrets he learned before the raid did not influence his bets, and pointed to media reports and internet postings as the reason for them. He said he considered the trades a form of gambling rather than something illegal. His defence lawyer, Mark Geragos, said they were enormously gratified by the acquittals. Some jurors later said the acquittals were related to a legal issue about whether some counts could be prosecuted in New York.\n\nCharges were first brought in April after Polymarket flagged the suspicious activity and reported it to the U.S. government. Polymarket said the conduct violated its terms of use. Van Dyke remains in the Army, though he is no longer with the Special Forces unit.",
+  "why_it_matters": "The case tests whether using secret government information to bet on future events is treated like other forms of cheating for profit, even on new prediction-market platforms.",
+  "image_url": "/article_images/news-sf97d8cdac8b62151.webp",
+  "keywords": [
+    {
+      "term": "wire fraud",
+      "explanation": "Using electronic communications to cheat someone out of money."
+    },
+    {
+      "term": "prediction market",
+      "explanation": "A place where people bet money on whether future events will happen."
+    },
+    {
+      "term": "acquitted",
+      "explanation": "Found not guilty by a court."
+    },
+    {
+      "term": "verdict",
+      "explanation": "The decision a jury makes in a trial."
+    },
+    {
+      "term": "prosecutors",
+      "explanation": "Lawyers who try to prove in court that someone broke the law."
+    },
+    {
+      "term": "sentencing",
+      "explanation": "The court hearing where a judge decides a convicted person's punishment."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What was Gannon Ken Van Dyke convicted of?",
+      "options": [
+        "Stealing military equipment",
+        "Refusing an order",
+        "Running a prediction market",
+        "Wire fraud"
+      ],
+      "correct_answer": "Wire fraud"
+    },
+    {
+      "question": "About how much did prosecutors say he won in bets?",
+      "options": [
+        "More than $1 million",
+        "$3,400",
+        "$32,000",
+        "About $400,000"
+      ],
+      "correct_answer": "About $400,000"
+    },
+    {
+      "question": "What happened with the four other charges?",
+      "options": [
+        "They were dropped before trial",
+        "The jury acquitted him of them",
+        "The jury convicted him on all of them",
+        "Sentencing was set for June 25 for them"
+      ],
+      "correct_answer": "The jury acquitted him of them"
+    },
+    {
+      "question": "What did prosecutors say about his bets before January 3?",
+      "options": [
+        "He bet that Maduro would stay in power",
+        "He placed bets only after charges were brought in April",
+        "He placed $32,000 in 13 bets, mostly that Maduro would be ousted by the end of January",
+        "He bet once, after the capture"
+      ],
+      "correct_answer": "He placed $32,000 in 13 bets, mostly that Maduro would be ousted by the end of January"
+    },
+    {
+      "question": "How did Van Dyke explain his bets when he testified?",
+      "options": [
+        "He said Polymarket placed the bets for him",
+        "He said a commander told him to bet",
+        "He said he never placed any bets",
+        "He said secrets he learned before the raid did not influence his bets, and pointed to media reports and internet postings"
+      ],
+      "correct_answer": "He said secrets he learned before the raid did not influence his bets, and pointed to media reports and internet postings"
+    },
+    {
+      "question": "How did the case first come to the government's attention?",
+      "options": [
+        "His defence lawyer reported it",
+        "Polymarket flagged the suspicious activity and reported it to the U.S. government",
+        "Media reports in January named him",
+        "A juror reported it"
+      ],
+      "correct_answer": "Polymarket flagged the suspicious activity and reported it to the U.S. government"
+    }
+  ],
+  "background_read": [
+    "Prediction markets let people place bets on future events, and prices move as traders judge how likely an outcome is.",
+    "Soldiers trusted with secret mission plans are expected to keep that information private and not use it for personal gain.",
+    "In a jury trial, the jury decides guilt on each charge separately, so a person can be convicted on one count and acquitted on others.",
+    "After a guilty verdict, a judge later holds a sentencing hearing to decide the punishment."
+  ],
+  "Article_Structure": [
+    "LEAD: A U.S. Army soldier was convicted of wire fraud over bets prosecutors linked to military secrets.",
+    "KEY EVENT: A Manhattan federal court jury returned the guilty verdict on Friday.",
+    "  ├─ WHO: Special Forces soldier Gannon Ken Van Dyke, on the team that captured Nicolás Maduro.",
+    "  └─ RESULT: Acquitted of four other charges; sentencing on June 25 could bring years in prison.",
+    "EVIDENCE: Prosecutors cited $32,000 in 13 bets before the January 3 capture and about $400,000 in winnings.",
+    "OPEN QUESTION: His defence stressed the acquittals, and the sentence is still to be decided."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Prosecutors",
+      "description": "Deputy U.S. Attorney Sean Buckley said Van Dyke abused a position of trust and used sensitive government information to enrich himself."
+    },
+    {
+      "perspective": "Van Dyke",
+      "description": "He testified that secrets learned before the raid did not influence his bets and that he considered the trades gambling rather than something illegal."
+    },
+    {
+      "perspective": "Defence lawyer Mark Geragos",
+      "description": "He said they were enormously gratified by the acquittals."
+    },
+    {
+      "perspective": "Polymarket",
+      "description": "It flagged the suspicious activity, reported it to the U.S. government, and said the conduct violated its terms of use."
+    }
+  ],
+  "mined_at": "2026-12-20T11:11:59+00:00",
+  "source_published_at": "Fri, 18 Dec 2026 18:48:26 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
+  "category": "News",
+  "source_word_count": 665,
+  "detail_status": "full"
+}

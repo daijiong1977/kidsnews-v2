@@ -1,0 +1,129 @@
+{
+  "title": "Iran Bans Sale of GTA 6, an Adults-Only Game",
+  "summary": "Iran has banned the sale and distribution of the video game Grand Theft Auto VI, known as GTA 6, the country's gaming regulator has said. Reza Ahmadi, deputy director of Iran's National Foundation for Computer Games, said the game contains content unsuitable for children. According to the regulator, the decision was made by the Committee for Determining Instances of Criminal Content, a government body.\n\nGTA 6 launched around the world on 19 November and carries a PEGI age rating of 18, which covers 38 European territories. That rating means the game is meant for adults only. The Grand Theft Auto series is known for dark themes and adult content, and for letting players' characters commit crimes in the game world. Even so, the game has been very popular. It was named game of the year at this year's Game Awards, at a ceremony in Los Angeles last week.\n\nThe regulator reported the ban on Saturday, but many people in Iran had already bought the game since its November release, paying about $100 for a copy, according to the AFP news agency. The regulator said it would work to prevent disruption to the economic activities of gaming businesses.\n\nIran is not the only country to act. Earlier this month, Iraq also banned the game over concerns about public morals, and Jordan is reportedly considering the same move. Jordanian media reported that the country's telecom regulator was moving to ban the game to protect children. It is not the first time Iran has banned a computer game. In 2011, it banned Battlefield 3, a first-person shooter set partly in Tehran, Iran's capital.",
+  "why_it_matters": "The ban shows how countries can reach different decisions about the same popular game, and how hard such rules are to apply once copies are already in people's homes.",
+  "image_url": "/article_images/news-s636bae0087eb9f22.webp",
+  "keywords": [
+    {
+      "term": "distribution",
+      "explanation": "The process of supplying a product to sellers and buyers."
+    },
+    {
+      "term": "regulator",
+      "explanation": "An official body that makes and enforces rules for an activity."
+    },
+    {
+      "term": "age rating",
+      "explanation": "A label showing the youngest age a game or film is meant for."
+    },
+    {
+      "term": "public morals",
+      "explanation": "A society's shared ideas about right and wrong behaviour."
+    },
+    {
+      "term": "first-person shooter",
+      "explanation": "A game played through a character's eyes, centred on shooting."
+    },
+    {
+      "term": "telecom regulator",
+      "explanation": "The official body that oversees phone and internet services."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What has Iran banned?",
+      "options": [
+        "Only online sales of games",
+        "All video games",
+        "The sale and distribution of Grand Theft Auto VI",
+        "The Game Awards ceremony"
+      ],
+      "correct_answer": "The sale and distribution of Grand Theft Auto VI"
+    },
+    {
+      "question": "Why did Reza Ahmadi say the game was banned?",
+      "options": [
+        "It was too expensive",
+        "It contains content unsuitable for children",
+        "It was set in Tehran",
+        "It had not launched yet"
+      ],
+      "correct_answer": "It contains content unsuitable for children"
+    },
+    {
+      "question": "What does the game's PEGI rating of 18 mean?",
+      "options": [
+        "It can be sold in 18 shops",
+        "It is meant for adults only",
+        "It costs 18 dollars",
+        "Players need 18 hours to finish it"
+      ],
+      "correct_answer": "It is meant for adults only"
+    },
+    {
+      "question": "What honour did GTA 6 receive last week?",
+      "options": [
+        "It won a prize in Jordan",
+        "It was named game of the year at the Game Awards in Los Angeles",
+        "It was rated suitable for children",
+        "Iran's regulator praised it"
+      ],
+      "correct_answer": "It was named game of the year at the Game Awards in Los Angeles"
+    },
+    {
+      "question": "According to AFP, what had many people in Iran already done before the ban was reported?",
+      "options": [
+        "Bought the game, paying about $100 for a copy",
+        "Stopped playing all games",
+        "Asked Iraq to ban it",
+        "Returned the game"
+      ],
+      "correct_answer": "Bought the game, paying about $100 for a copy"
+    },
+    {
+      "question": "Which other countries are mentioned in connection with banning the game?",
+      "options": [
+        "Jordan banned it in 2011",
+        "Only Iran has acted",
+        "France and Germany",
+        "Iraq banned it, and Jordan is reportedly considering the same move"
+      ],
+      "correct_answer": "Iraq banned it, and Jordan is reportedly considering the same move"
+    }
+  ],
+  "background_read": [
+    "Age ratings tell buyers the youngest age a game is designed for, so adults can judge whether content fits a child.",
+    "Governments sometimes restrict games they judge harmful, which can mean shops may no longer sell or distribute them.",
+    "A ban announced after a game is already on sale cannot easily take back copies people have bought.",
+    "Popular game series can draw both large audiences and official concern when their themes are aimed at adults."
+  ],
+  "Article_Structure": [
+    "LEAD: Iran has banned the sale and distribution of GTA 6.",
+    "KEY EVENT: The gaming regulator reported the ban on Saturday.",
+    "  ├─ WHO: Reza Ahmadi said the game contains content unsuitable for children.",
+    "  └─ DECISION: Made by the Committee for Determining Instances of Criminal Content.",
+    "EVIDENCE: The game launched on 19 November with a PEGI 18 rating, yet won game of the year in Los Angeles.",
+    "OPEN QUESTION: Many Iranians had already bought copies, and Jordan is reportedly considering a similar ban."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Iran's gaming regulator",
+      "description": "Reza Ahmadi said the game contains content unsuitable for children, and the regulator said it would work to prevent disruption to gaming businesses."
+    },
+    {
+      "perspective": "Iraq",
+      "description": "It banned the game earlier this month over concerns about public morals."
+    },
+    {
+      "perspective": "Jordanian media reports",
+      "description": "They reported the telecom regulator was moving to ban the game to protect children."
+    }
+  ],
+  "mined_at": "2026-12-20T11:11:59+00:00",
+  "source_published_at": "Sun, 20 Dec 2026 09:37:08 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 359,
+  "detail_status": "full"
+}

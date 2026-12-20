@@ -1,0 +1,125 @@
+{
+  "title": "A New Federal Tax Credit for School Choice Starts in 2027",
+  "summary": "A new federal program in the United States will use a tax credit to help channel money toward private and religious K-12 schools that families choose. The Trump administration calls it the Education Freedom Tax Credit and has described it as America's first nationwide school choice program. It takes effect on January 1, 2027. State governors are largely split along party lines on the plan, which the article describes as controversial.\n\nHere is how it works. When an eligible taxpayer donates to a state-approved scholarship nonprofit, called a scholarship granting organization, the federal government reduces their federal tax bill by the same amount, up to $1,700 per person, or $3,400 for married couples who file their taxes jointly. The donated money goes into a general pot for eligible students. There is no guarantee it comes directly back to the donor's own child.\n\nNot every family can take part. Students must be eligible to enroll in local public schools, and their home states must opt in to the program and submit a list of approved scholarship granting organizations. People who work for those organizations review families' applications and incomes to award scholarships.\n\nSchool choice itself is not new. More than 18 states have expanded voucher and school choice systems in the past few years. Private school tuition varies greatly, averaging about $12,790 a year nationwide by the latest estimates, and can top $70,000 in some cases. According to the Brookings Institution, school choice programs have contributed to at least one-third of American students no longer attending their neighborhood public schools. This is the first time the federal government has created a nationwide tax-credit plan of this kind. It was part of the large tax and spending package President Donald Trump signed into law in July 2025.",
+  "why_it_matters": "The program could change how many families can afford schools beyond their neighborhood public school, and whether states join will shape the choices students actually have.",
+  "image_url": "/article_images/news-sf9ace981dd1246eb.webp",
+  "keywords": [
+    {
+      "term": "tax credit",
+      "explanation": "An amount that lowers the tax a person has to pay."
+    },
+    {
+      "term": "eligible",
+      "explanation": "Allowed to take part because the rules are met."
+    },
+    {
+      "term": "scholarship granting organization",
+      "explanation": "A nonprofit group approved to give scholarship money to students."
+    },
+    {
+      "term": "opt in",
+      "explanation": "To choose to join a program."
+    },
+    {
+      "term": "tuition",
+      "explanation": "The money paid to attend a school."
+    },
+    {
+      "term": "voucher",
+      "explanation": "Public money that helps a family pay for a chosen school."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When does the Education Freedom Tax Credit take effect?",
+      "options": [
+        "It is already in effect everywhere",
+        "At the start of the next school year",
+        "January 1, 2027",
+        "July 2025"
+      ],
+      "correct_answer": "January 1, 2027"
+    },
+    {
+      "question": "What happens when an eligible taxpayer donates to an approved scholarship nonprofit?",
+      "options": [
+        "The state pays the donor's tuition directly",
+        "The federal government reduces the donor's federal tax bill by the same amount, up to a limit",
+        "The donation is returned to the donor",
+        "The donor's child automatically gets a scholarship"
+      ],
+      "correct_answer": "The federal government reduces the donor's federal tax bill by the same amount, up to a limit"
+    },
+    {
+      "question": "What is the largest credit for a married couple filing jointly?",
+      "options": [
+        "$3,400",
+        "$70,000",
+        "$12,790",
+        "$1,700"
+      ],
+      "correct_answer": "$3,400"
+    },
+    {
+      "question": "Which two conditions must students and their states meet?",
+      "options": [
+        "Students must live in a city, and states must approve each family",
+        "Students must win a lottery, and states must pay the credit",
+        "Students must be eligible for local public schools, and their states must opt in",
+        "Students must attend private school already, and states must ban vouchers"
+      ],
+      "correct_answer": "Students must be eligible for local public schools, and their states must opt in"
+    },
+    {
+      "question": "According to the Brookings Institution, what have school choice programs contributed to?",
+      "options": [
+        "At least one-third of American students no longer attending their neighborhood public schools",
+        "Private tuition falling to $12,790 everywhere",
+        "More than 18 states ending voucher systems",
+        "Every state opting in to the new program"
+      ],
+      "correct_answer": "At least one-third of American students no longer attending their neighborhood public schools"
+    },
+    {
+      "question": "How did this program become law?",
+      "options": [
+        "The Brookings Institution created it",
+        "It was part of a large tax and spending package President Donald Trump signed in July 2025",
+        "State governors voted for it",
+        "Scholarship organizations wrote it into state law"
+      ],
+      "correct_answer": "It was part of a large tax and spending package President Donald Trump signed in July 2025"
+    }
+  ],
+  "background_read": [
+    "School choice means families can pick a school other than the neighborhood public school assigned to them.",
+    "A tax credit lowers a person's tax bill, so donating through this program costs the donor less than the full gift.",
+    "Scholarship nonprofits collect donated money and decide which students receive help paying school costs.",
+    "Because states run their own school systems, a national program like this still needs each state to agree to take part."
+  ],
+  "Article_Structure": [
+    "LEAD: A new federal tax credit will channel money toward private and religious K-12 schools families choose.",
+    "KEY EVENT: The Education Freedom Tax Credit takes effect on January 1, 2027.",
+    "  ├─ HOW: Donations to approved scholarship nonprofits cut the donor's federal tax bill, up to $1,700 or $3,400 jointly.",
+    "  └─ WHO: Students eligible for local public schools, in states that opt in.",
+    "EVIDENCE: More than 18 states have expanded school choice; tuition averages about $12,790 and can top $70,000.",
+    "OPEN QUESTION: State governors are split along party lines, so which states will opt in is unsettled."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The Trump administration",
+      "description": "Calls it the Education Freedom Tax Credit and describes it as America's first nationwide school choice program."
+    },
+    {
+      "perspective": "State governors",
+      "description": "They are largely split along party lines on the plan, which the article describes as controversial."
+    }
+  ],
+  "mined_at": "2026-12-20T11:11:59+00:00",
+  "source_published_at": "Sat, 19 Dec 2026 14:47:14 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027",
+  "category": "News",
+  "source_word_count": 615,
+  "detail_status": "full"
+}

@@ -1,0 +1,122 @@
+{
+  "title": "Baby Sea Turtles Make History on California Beaches",
+  "summary": "Between November 14 and 18, 2026, 103 baby olive ridley sea turtles were released into the Pacific Ocean from Southern California beaches. It was a historic first for the US West Coast, and the hatchlings came from two nests found in September, the first recorded case of sea turtles nesting naturally in the region.\n\nBiologists found the first nest on September 16 in Seal Beach. It held 104 eggs, each about the size of a ping-pong ball. Three days later, a second nest with 100 eggs was found in nearby Huntington Beach. Wildlife teams fenced off both sites and posted warning signs.\n\nThen the weather turned risky. In late September, Hurricane Polo was moving toward Mexico, and its swells pushed dangerous surf and high tides toward the coast. Worried the nests could flood, biologists moved the eggs to the Aquarium of the Pacific in Long Beach. There the eggs rested in sand-filled incubators in a room controlled for temperature and humidity, mimicking a natural nest.\n\nBy November 12, the sand around the eggs began to move. The first baby appeared the next evening. By November 14, 54 hatchlings from the Seal Beach nest had emerged, and 21 more from Huntington Beach hatched the following day. Over the next few days, 28 more appeared, bringing the total to 103. All were released near the beaches where their eggs were laid.\n\nBy early December, officials had documented five olive ridley nests across four Southern California counties, including one laid at RAT Beach in Torrance on December 4. That nest is being watched in place, though winter sand may be too cold for the eggs. Olive ridleys, named for their olive-green, heart-shaped shells, normally nest in warm places such as Mexico, Costa Rica and India.",
+  "why_it_matters": "A species nesting somewhere new can signal changing ocean and beach conditions, and protecting the nests gives a rare event a chance to become a lasting pattern.",
+  "image_url": "/article_images/science-s7f6465f6359905d6.webp",
+  "keywords": [
+    {
+      "term": "olive ridley",
+      "explanation": "A kind of sea turtle named for its olive-green, heart-shaped shell."
+    },
+    {
+      "term": "hatchlings",
+      "explanation": "Baby animals that have just come out of their eggs."
+    },
+    {
+      "term": "swells",
+      "explanation": "Long, rolling waves that travel across the ocean."
+    },
+    {
+      "term": "incubators",
+      "explanation": "Containers that keep eggs at a steady, warm temperature so they can hatch."
+    },
+    {
+      "term": "humidity",
+      "explanation": "How much water vapor is in the air."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many baby olive ridley turtles were released into the Pacific Ocean?",
+      "options": [
+        "54",
+        "204",
+        "104",
+        "103"
+      ],
+      "correct_answer": "103"
+    },
+    {
+      "question": "Where was the first nest found?",
+      "options": [
+        "RAT Beach in Torrance",
+        "Seal Beach",
+        "Long Beach",
+        "Huntington Beach"
+      ],
+      "correct_answer": "Seal Beach"
+    },
+    {
+      "question": "Why did biologists move the eggs to the Aquarium of the Pacific?",
+      "options": [
+        "Hurricane Polo's swells and high tides might flood the nests",
+        "The beaches were closed to visitors",
+        "The eggs were too cold in the sand",
+        "The eggs needed to be counted"
+      ],
+      "correct_answer": "Hurricane Polo's swells and high tides might flood the nests"
+    },
+    {
+      "question": "How did the incubators copy a natural nest?",
+      "options": [
+        "They were buried under the beach",
+        "They were kept in seawater tanks",
+        "They played sounds of the ocean",
+        "They were filled with sand in a room controlled for temperature and humidity"
+      ],
+      "correct_answer": "They were filled with sand in a room controlled for temperature and humidity"
+    },
+    {
+      "question": "What made these nests historic?",
+      "options": [
+        "They were the largest nests ever found",
+        "They held more eggs than any nest in Mexico",
+        "They were the first recorded case of sea turtles nesting naturally in the region",
+        "They were found in winter"
+      ],
+      "correct_answer": "They were the first recorded case of sea turtles nesting naturally in the region"
+    },
+    {
+      "question": "What is uncertain about the nest laid at RAT Beach in Torrance?",
+      "options": [
+        "Whether it will be moved to Long Beach",
+        "Whether officials will fence it off",
+        "Whether winter sand may be too cold for the eggs",
+        "Whether it belongs to an olive ridley"
+      ],
+      "correct_answer": "Whether winter sand may be too cold for the eggs"
+    }
+  ],
+  "background_read": [
+    "Sea turtles usually come ashore on warm beaches to lay eggs in the sand, where the sun-warmed sand keeps the eggs at the right temperature.",
+    "Olive ridley turtles normally nest in warm regions, so a nest far from those places is unusual and worth watching closely.",
+    "When a nest is in danger, wildlife teams may fence it off or move the eggs to a safer place that copies natural nest conditions.",
+    "Hatchlings that survive are released near the beach where their eggs were laid, so they can enter the ocean from that shore."
+  ],
+  "Article_Structure": [
+    "LEAD: 103 baby olive ridley turtles were released in Southern California, a first for the US West Coast",
+    "KEY EVENT: Two natural nests were found in September",
+    "  ├─ WHO: Biologists and wildlife teams protected the nests",
+    "  └─ WHERE: Seal Beach and Huntington Beach",
+    "RESPONSE: Eggs were moved to the Aquarium of the Pacific when Hurricane Polo threatened flooding",
+    "EVIDENCE: Hatching counts added up to 103, and five nests were documented across four counties by early December",
+    "OPEN QUESTION: Whether winter sand will be warm enough for the Torrance nest"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Biologists",
+      "description": "They worried the nests could flood from Hurricane Polo's swells and high tides, so they moved the eggs to incubators."
+    },
+    {
+      "perspective": "Officials",
+      "description": "By early December they had documented five olive ridley nests across four Southern California counties."
+    }
+  ],
+  "mined_at": "2026-12-20T11:11:59+00:00",
+  "source_published_at": "",
+  "source_name": "DOGOnews",
+  "source_url": "https://www.dogonews.com/2026/12/15/sea-turtles-make-history-on-california-beaches",
+  "category": "Science",
+  "source_word_count": 492,
+  "detail_status": "full"
+}

@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-19-science-1",
-      "source": "Space.com",
-      "time_ago": "Fri, 18 Dec 2026 21:00:00 +0000",
-      "mined_at": "2026-12-19T11:07:39+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 21:00:00 +0000",
-      "image_url": "/article_images/science-s8decef1d7214baae.webp",
+      "id": "2026-12-20-science-1",
+      "source": "DOGOnews",
+      "time_ago": "",
+      "mined_at": "2026-12-20T11:11:59+00:00",
+      "source_published_at": "",
+      "image_url": "/article_images/science-s7f6465f6359905d6.webp",
       "category": "Science",
-      "title": "NASA Tests Mars Helicopters That Drop From the Sky",
-      "summary": "NASA has tested SkyFall Mars helicopter rotors in wind tunnels ahead of a planned 2028 launch and a midair release of three helicopters in 2030."
+      "title": "Baby Sea Turtles Make History in California",
+      "summary": "103 baby olive ridley turtles were released in Southern California after the region's first recorded natural sea turtle nests."
     },
     {
-      "id": "2026-12-19-science-2",
-      "source": "Space.com",
-      "time_ago": "Fri, 18 Dec 2026 20:51:42 +0000",
-      "mined_at": "2026-12-19T11:07:39+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 20:51:42 +0000",
-      "image_url": "/article_images/science-sdf33bbf04662ce40.webp",
+      "id": "2026-12-20-science-2",
+      "source": "Popular Mechanics",
+      "time_ago": "Fri, 18 Dec 2026 21:33:57 +0000",
+      "mined_at": "2026-12-20T11:11:59+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 21:33:57 +0000",
+      "image_url": "/article_images/science-s948cfa9a93c896e7.webp",
       "category": "Science",
-      "title": "Starship Flight 16 Tries to Land Both Parts",
-      "summary": "SpaceX plans Starship Flight 16 on Dec. 20, aiming to land both the Super Heavy booster and the Ship from one flight for the first time."
+      "title": "How Dune's Sandworms Inspired Real Science",
+      "summary": "Scientists used vibration science to count fictional sandworms, heated sandstone to study dunes, and built a jacket that pulls water from air."
     },
     {
-      "id": "2026-12-19-science-3",
-      "source": "Live Science",
-      "time_ago": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "mined_at": "2026-12-19T11:07:39+00:00",
-      "source_published_at": "Sat, 19 Dec 2026 10:00:00 +0000",
-      "image_url": "/article_images/science-sec206c069ce0cf62.webp",
+      "id": "2026-12-20-science-3",
+      "source": "ScienceDaily Top Technology",
+      "time_ago": "Fri, 18 Dec 2026 06:53:27 EST",
+      "mined_at": "2026-12-20T11:11:59+00:00",
+      "source_published_at": "Fri, 18 Dec 2026 06:53:27 EST",
+      "image_url": "/article_images/science-s1b74d7f38724df3d.webp",
       "category": "Science",
-      "title": "Could Some Trees Live Forever?",
-      "summary": "Experts say some trees might be biologically immortal, but the time scales are too long to prove it."
+      "title": "A Speaker Circle That Makes Sound Seem to Move",
+      "summary": "Engineers in Nottingham built a circle of speakers that shifts sound electronically, recreating a classic rotary effect without moving parts."
     }
   ]
 }
