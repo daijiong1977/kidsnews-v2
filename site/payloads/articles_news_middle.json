@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-20-news-1",
+      "id": "2026-12-21-news-1",
+      "source": "NPR World",
+      "time_ago": "Sun, 20 Dec 2026 03:27:10 -0500",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Sun, 20 Dec 2026 03:27:10 -0500",
+      "image_url": "/article_images/news-sb5e18b5b21de490e.webp",
+      "category": "News",
+      "title": "Congress Sends Big College Sports Overhaul to the President",
+      "summary": "The Senate voted 71-27 to send the Protect College Sports Act to President Trump, setting national rules for paying and transferring college athletes."
+    },
+    {
+      "id": "2026-12-21-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Sat, 19 Dec 2026 14:47:14 -0500",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Sat, 19 Dec 2026 14:47:14 -0500",
-      "image_url": "/article_images/news-sf9ace981dd1246eb.webp",
+      "time_ago": "Sun, 20 Dec 2026 15:21:14 -0500",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Sun, 20 Dec 2026 15:21:14 -0500",
+      "image_url": "/article_images/news-s9cba4188fb8dddf0.webp",
       "category": "News",
-      "title": "A New Federal Tax Credit for School Choice Starts in 2027",
-      "summary": "A federal Education Freedom Tax Credit starts January 1, 2027, letting donors cut their tax bill by giving to scholarship groups for private school tuition."
+      "title": "Drones and Refrigerated Cars Rush Blood to Crash Scenes",
+      "summary": "New programs in Kansas and Florida use refrigerated vehicles and drones to deliver blood to crash victims faster."
     },
     {
-      "id": "2026-12-20-news-2",
-      "source": "CBC World",
-      "time_ago": "Fri, 18 Dec 2026 18:48:26 EST",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 18:48:26 EST",
-      "image_url": "/article_images/news-sf97d8cdac8b62151.webp",
+      "id": "2026-12-21-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Sun, 20 Dec 2026 17:40:10 -0500",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Sun, 20 Dec 2026 17:40:10 -0500",
+      "image_url": "/article_images/news-s721a4f383ce0ead8.webp",
       "category": "News",
-      "title": "Soldier Convicted Over Bets Linked to Secret Mission",
-      "summary": "A U.S. soldier was convicted of wire fraud on Friday over Polymarket bets prosecutors said used secret information about the mission that captured Nicolás Maduro."
-    },
-    {
-      "id": "2026-12-20-news-3",
-      "source": "BBC News",
-      "time_ago": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "image_url": "/article_images/news-s636bae0087eb9f22.webp",
-      "category": "News",
-      "title": "Iran Bans Sale of GTA 6, an Adults-Only Game",
-      "summary": "Iran has banned GTA 6, an adults-only game rated 18, joining Iraq in blocking its sale over concerns about content unsuitable for children."
+      "title": "Why Is Christmas Celebrated on December 25?",
+      "summary": "Historians debate whether December 25 replaced Roman festivals or came from early Christian calculations about Jesus' conception."
     }
   ]
 }

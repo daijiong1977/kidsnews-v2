@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-20-fun-1",
+      "id": "2026-12-21-fun-1",
+      "source": "Popular Science",
+      "time_ago": "Sun, 20 Dec 2026 07:50:00 -0500",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Sun, 20 Dec 2026 07:50:00 -0500",
+      "image_url": "/article_images/fun-s44fd876820bf48bb.webp",
+      "category": "Fun",
+      "title": "Reindeer Spin in Circles to Confuse Predators",
+      "summary": "Reindeer form spinning cyclones that protect calves and other vulnerable herd members while confusing predators."
+    },
+    {
+      "id": "2026-12-21-fun-2",
+      "source": "IndieWire",
+      "time_ago": "Sun, 20 Dec 2026 16:24:14 +0000",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Sun, 20 Dec 2026 16:24:14 +0000",
+      "image_url": "/article_images/fun-sa0eaa00429bc21ef.webp",
+      "category": "Fun",
+      "title": "Avengers: Doomsday Opens Huge, but Reviews Lag Behind",
+      "summary": "Avengers: Doomsday set a North American opening record with $975 million worldwide, yet critics and audiences gave it Marvel's weakest marks."
+    },
+    {
+      "id": "2026-12-21-fun-3",
       "source": "Live Science",
-      "time_ago": "Sun, 20 Dec 2026 10:00:00 +0000",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Sun, 20 Dec 2026 10:00:00 +0000",
-      "image_url": "/article_images/fun-s2f5c2657b505c149.webp",
+      "time_ago": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-21T11:14:49+00:00",
+      "source_published_at": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/fun-sae99e6b57603ac87.webp",
       "category": "Fun",
-      "title": "Before the Battle, Animals Gather Clues",
-      "summary": "Many social animals gather information, post lookouts, and strengthen group bonds before a clash, sometimes deciding that retreat is the smartest move."
-    },
-    {
-      "id": "2026-12-20-fun-2",
-      "source": "Wired Gear",
-      "time_ago": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "image_url": "/article_images/fun-sf02256a254a6d985.webp",
-      "category": "Fun",
-      "title": "An AI Helper That Clicks Almost as Fast as You Talk",
-      "summary": "A reviewer found OpenAI's Skydive could scroll, edit video, and shop on a mirrored iPhone at striking speed, but warned about the access it needs."
-    },
-    {
-      "id": "2026-12-20-fun-3",
-      "source": "Billboard",
-      "time_ago": "Sat, 19 Dec 2026 21:46:30 +0000",
-      "mined_at": "2026-12-20T11:11:59+00:00",
-      "source_published_at": "Sat, 19 Dec 2026 21:46:30 +0000",
-      "image_url": "/article_images/fun-sc862c8cd6df4a06e.webp",
-      "category": "Fun",
-      "title": "Alex Isley Wakes Up to a Grammy Nomination",
-      "summary": "Singer Alex Isley learned from early-morning texts that When the City Sleeps earned her first solo Grammy nomination, after a 15-year journey to find her own sound."
+      "title": "Early Christians Were Slow to Celebrate Christmas",
+      "summary": "Christmas celebrations developed slowly: early Christians focused on other events before a December 25 feast appeared in fourth-century Rome."
     }
   ]
 }
