@@ -1,0 +1,109 @@
+{
+  "title": "A Giant Snowman Made of Frozen Lakes",
+  "summary": "A satellite photo taken on June 16, 2025, by Landsat 8 shows five frozen lakes in Siberia lined up like a giant snowman. The shape is 14 miles, or 23 kilometers, long. That is about the size of Manhattan. It is near Cape Billings on Russia's Chukchi Peninsula, between two seas that are part of the Arctic Ocean. Alaska is only about 435 miles away.\n\nNear the snowman is the small town of Billings, where around 200 people live. The photo was taken in June, but the coast stays well below freezing for most of the year. In summer, the ice just starts to melt.\n\nThe five lakes are called thermokarst lakes. NASA's Earth Observatory says they form when ice buried underground melts. The soil above sinks, and meltwater fills the dips. Scientists do not yet know why the five lakes form such a straight line, or why they seem arranged by size.",
+  "why_it_matters": "It shows how melting ice far away can change the land in surprising shapes you could spot from space.",
+  "image_url": "/article_images/science-s2099bf1180d37eff.webp",
+  "keywords": [
+    {
+      "term": "satellite",
+      "explanation": "A machine that travels around Earth and can take photos from space."
+    },
+    {
+      "term": "peninsula",
+      "explanation": "Land that sticks out into water and is surrounded by water on most sides."
+    },
+    {
+      "term": "thermokarst lakes",
+      "explanation": "Lakes that form when underground ice melts and the soil above sinks."
+    },
+    {
+      "term": "meltwater",
+      "explanation": "Water that comes from melting ice or snow."
+    },
+    {
+      "term": "Siberia",
+      "explanation": "A very large, cold region in northern Russia."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many frozen lakes form the snowman shape?",
+      "options": [
+        "Ten",
+        "Seven",
+        "Five",
+        "Three"
+      ],
+      "correct_answer": "Five"
+    },
+    {
+      "question": "How long is the snowman shape?",
+      "options": [
+        "About 2 miles",
+        "About 435 miles",
+        "About 14 miles",
+        "About 50 miles"
+      ],
+      "correct_answer": "About 14 miles"
+    },
+    {
+      "question": "Where are the lakes?",
+      "options": [
+        "In Alaska",
+        "Near Cape Billings in Siberia",
+        "Near the town of June",
+        "In Manhattan"
+      ],
+      "correct_answer": "Near Cape Billings in Siberia"
+    },
+    {
+      "question": "What kind of lakes are they?",
+      "options": [
+        "Underground lakes",
+        "Thermokarst lakes",
+        "Salt lakes",
+        "Volcano lakes"
+      ],
+      "correct_answer": "Thermokarst lakes"
+    },
+    {
+      "question": "How do thermokarst lakes form?",
+      "options": [
+        "Snow piles up and turns into lakes",
+        "Buried ice melts, soil sinks, and meltwater fills the dips",
+        "Ocean waves carve holes in cliffs",
+        "Rain fills old river beds"
+      ],
+      "correct_answer": "Buried ice melts, soil sinks, and meltwater fills the dips"
+    },
+    {
+      "question": "What do scientists not yet know?",
+      "options": [
+        "Why the lakes form a straight line and seem arranged by size",
+        "How many people live in Billings",
+        "Where Siberia is",
+        "Whether the lakes are frozen"
+      ],
+      "correct_answer": "Why the lakes form a straight line and seem arranged by size"
+    }
+  ],
+  "background_read": [
+    "In very cold Arctic land, ice can stay buried under the soil.",
+    "When that buried ice melts, the ground above it can sink and fill with water, making a thermokarst lake.",
+    "Satellites help scientists see large patterns on Earth that would be hard to notice from the ground."
+  ],
+  "Article_Structure": [
+    "WHO: NASA's Earth Observatory and scientists studying the lakes",
+    "WHAT: Five frozen thermokarst lakes lined up like a giant snowman in a satellite photo",
+    "WHERE: Near Cape Billings on Russia's Chukchi Peninsula in Siberia",
+    "WHY: The lakes formed when buried ice melted, but their straight, size-ordered line is still a mystery"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-22T11:10:22+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 08:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
+  "category": "Science",
+  "source_word_count": 637,
+  "detail_status": "full"
+}

@@ -1,0 +1,125 @@
+{
+  "title": "A Giant Snowman Made of Frozen Lakes",
+  "summary": "From space, part of Siberia looks ready for a holiday card. A satellite photo taken on June 16, 2025, by Landsat 8 shows five frozen lagoons lined up like a giant snowman. The shape stretches 14 miles, or 23 kilometers, from end to end. That is about the size of Manhattan. It sits beside Cape Billings on Russia's Chukchi Peninsula, between the East Siberian Sea and the Chukchi Sea, both part of the Arctic Ocean. Alaska's western coast is only about 435 miles away.\n\nNear the snowman is the small town of Billings, home to around 200 people. It stands on a narrow sand spit beside fractured, pale-blue sea ice. The town began as a Soviet Union port and outpost in the 1930s. In the photo, it lines up with the boundary between the snowman's second- and third-smallest segments.\n\nThe picture looks wintry, but it was taken in June. For most of the year this coast stays well below freezing. In summer, temperatures rise just enough for ice to begin melting. Cracks across the sea ice and frozen lagoons show that the thaw had started. Other images show that the lakes and shoreline can become nearly ice-free by the end of summer.\n\nThe five oval lagoons are thermokarst lakes. According to NASA's Earth Observatory, they form when spear-shaped wedges of ice buried underground melt in summer. The soil above them slumps into rounded dips, and meltwater fills those dips. Dozens of smaller, irregular ponds surround the snowman. Scientists do not yet know why the five main lakes form such a straight line, or why they seem arranged by size. A 2020 study suggested thermokarst lakes are becoming more common because of human-caused climate change and release greenhouse gases overall.",
+  "why_it_matters": "The playful shape points to a serious change: as buried ice melts in warming northern lands, new lakes can form and release greenhouse gases. Watching them from space helps scientists track how climate change reshapes remote places.",
+  "image_url": "/article_images/science-s2099bf1180d37eff.webp",
+  "keywords": [
+    {
+      "term": "lagoons",
+      "explanation": "Shallow lakes or pools of water near a coast."
+    },
+    {
+      "term": "fractured",
+      "explanation": "Broken or cracked into pieces."
+    },
+    {
+      "term": "segments",
+      "explanation": "Parts that something is divided into."
+    },
+    {
+      "term": "thaw",
+      "explanation": "The melting of ice or snow as it warms up."
+    },
+    {
+      "term": "thermokarst",
+      "explanation": "Land shaped when buried ice melts and the ground above sinks."
+    },
+    {
+      "term": "greenhouse gases",
+      "explanation": "Gases in the air that trap heat and warm the planet."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What does the satellite photo show lined up like a giant snowman?",
+      "options": [
+        "Five small towns",
+        "Five mountain peaks",
+        "Five frozen lagoons",
+        "Five icebergs at sea"
+      ],
+      "correct_answer": "Five frozen lagoons"
+    },
+    {
+      "question": "How long is the snowman shape from end to end?",
+      "options": [
+        "Five kilometers",
+        "About 435 miles",
+        "About 200 miles",
+        "14 miles, or 23 kilometers"
+      ],
+      "correct_answer": "14 miles, or 23 kilometers"
+    },
+    {
+      "question": "When was the satellite photo taken?",
+      "options": [
+        "In the 1930s",
+        "In 2020",
+        "On June 16, 2025",
+        "At the end of summer"
+      ],
+      "correct_answer": "On June 16, 2025"
+    },
+    {
+      "question": "How do thermokarst lakes form, according to NASA's Earth Observatory?",
+      "options": [
+        "Buried ice wedges melt, soil slumps, and meltwater fills the dips",
+        "People dig ponds in a line",
+        "Waves carve holes in sea ice",
+        "Rivers flood low land every spring"
+      ],
+      "correct_answer": "Buried ice wedges melt, soil slumps, and meltwater fills the dips"
+    },
+    {
+      "question": "What do scientists not yet know about the five main lakes?",
+      "options": [
+        "Why they form such a straight line and seem arranged by size",
+        "Whether they are frozen",
+        "Where Cape Billings is",
+        "Whether smaller ponds surround them"
+      ],
+      "correct_answer": "Why they form such a straight line and seem arranged by size"
+    },
+    {
+      "question": "What did a 2020 study suggest about thermokarst lakes?",
+      "options": [
+        "They disappear every June",
+        "They never release greenhouse gases",
+        "They only form near towns",
+        "They are becoming more common because of human-caused climate change"
+      ],
+      "correct_answer": "They are becoming more common because of human-caused climate change"
+    }
+  ],
+  "background_read": [
+    "In very cold northern lands, ice can stay buried under the soil even when the surface warms in summer.",
+    "When that buried ice melts, the ground above it can sink and leave a dip that fills with meltwater.",
+    "Satellites photographing Earth from space let scientists spot patterns in remote places that are hard to visit.",
+    "Studying these lakes helps scientists understand how warming ground changes the landscape and releases gases."
+  ],
+  "Article_Structure": [
+    "LEAD: A satellite photo shows five frozen Siberian lagoons forming a giant snowman shape",
+    "KEY EVENT: The 14-mile shape sits beside Cape Billings on the Chukchi Peninsula",
+    "  ├─ WHERE: Between the East Siberian Sea and the Chukchi Sea, near the town of Billings",
+    "  └─ WHEN: Photographed on June 16, 2025, as the summer thaw began",
+    "EVIDENCE: The lakes are thermokarst lakes formed when buried ice melts and soil slumps",
+    "OPEN QUESTION: Why the five lakes line up so straight and seem arranged by size"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA's Earth Observatory",
+      "description": "It explains that the lakes form when spear-shaped wedges of buried ice melt, the soil slumps, and meltwater fills the dips."
+    },
+    {
+      "perspective": "Scientists studying the lakes",
+      "description": "They do not yet know why the five main lakes form such a straight line or seem arranged by size."
+    }
+  ],
+  "mined_at": "2026-12-22T11:10:22+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 08:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
+  "category": "Science",
+  "source_word_count": 637,
+  "detail_status": "full"
+}

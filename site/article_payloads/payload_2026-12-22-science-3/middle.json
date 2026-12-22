@@ -1,0 +1,121 @@
+{
+  "title": "Space Station Crew Safe After Cooling Loop Shuts Down",
+  "summary": "A cooling problem has popped up aboard the International Space Station, but NASA says the crew is safe. On Dec. 21, at about 9:30 a.m. Eastern time, one of the station's two external cooling systems, called Loop B, shut down unexpectedly. The other system, Loop A, kept operating normally, and NASA said the station remained in a stable operational configuration.\n\nCooling loops help control the station's temperature. With only one loop running, teams powered down some equipment. They gave priority to life support, critical electrical systems, and science hardware, including freezers that preserve research samples. The crew also reconfigured jumper cables to shift more cooling work to Loop A, the loop still running.\n\nEngineers traced the Loop B problem to a faulty pump. Attempts to restart it had not worked so far, and NASA was still considering its next steps when it shared the update that evening. For now, the important point is that one cooling loop is doing the job while teams work on the other.\n\nThe station is more than 25 years old and has hosted rotating crews continuously since November 2000. It has shown other signs of age. A transfer tunnel called PrK, on the Russian side in the Zvezda module that launched in 2000, has been leaking air since 2019, and crews and ground controllers have not been able to fix it despite trying several strategies.\n\nNASA and its international partners plan to bring the station down intentionally in late 2030. Meanwhile, NASA is encouraging private space stations, so astronauts will still have a place to visit and do research in low Earth orbit.",
+  "why_it_matters": "The station is an aging home and laboratory in orbit, so backup systems matter for crew safety and research. How teams handle failures now also shapes the move toward future private space stations.",
+  "image_url": "/article_images/science-s3d5159b10c9e57fa.webp",
+  "keywords": [
+    {
+      "term": "configuration",
+      "explanation": "The way parts of a system are arranged or set up."
+    },
+    {
+      "term": "reconfigured",
+      "explanation": "Arranged or connected in a different way."
+    },
+    {
+      "term": "jumper cables",
+      "explanation": "Cables used to connect parts of an electrical or cooling system."
+    },
+    {
+      "term": "faulty",
+      "explanation": "Not working correctly because something is wrong with it."
+    },
+    {
+      "term": "module",
+      "explanation": "A separate section of a space station with its own job."
+    },
+    {
+      "term": "orbit",
+      "explanation": "The path an object follows as it travels around Earth or another body."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What shut down unexpectedly on Dec. 21?",
+      "options": [
+        "The Zvezda module",
+        "Loop B, one of two external cooling systems",
+        "Loop A",
+        "All life support"
+      ],
+      "correct_answer": "Loop B, one of two external cooling systems"
+    },
+    {
+      "question": "What did NASA say about the crew and the station?",
+      "options": [
+        "The crew was safe and the station remained in a stable operational configuration",
+        "The station lost all cooling",
+        "Loop A also shut down",
+        "The crew had to leave at once"
+      ],
+      "correct_answer": "The crew was safe and the station remained in a stable operational configuration"
+    },
+    {
+      "question": "With only one loop running, what got priority?",
+      "options": [
+        "Entertainment equipment",
+        "Private space stations",
+        "Life support, critical electrical systems, and science hardware",
+        "The leaking transfer tunnel"
+      ],
+      "correct_answer": "Life support, critical electrical systems, and science hardware"
+    },
+    {
+      "question": "Why did the crew reconfigure jumper cables?",
+      "options": [
+        "To power down the freezers",
+        "To restart the faulty pump directly",
+        "To shift more cooling work to Loop A",
+        "To seal the PrK tunnel"
+      ],
+      "correct_answer": "To shift more cooling work to Loop A"
+    },
+    {
+      "question": "What did engineers trace the Loop B problem to?",
+      "options": [
+        "Old jumper cables",
+        "A leaking tunnel",
+        "A broken freezer",
+        "A faulty pump"
+      ],
+      "correct_answer": "A faulty pump"
+    },
+    {
+      "question": "What do NASA and its partners plan for the station in late 2030?",
+      "options": [
+        "To stop hosting crews in 2019",
+        "To move it to low Earth orbit",
+        "To add a new cooling loop",
+        "To bring it down intentionally"
+      ],
+      "correct_answer": "To bring it down intentionally"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a large spacecraft where rotating crews live and do research above Earth.",
+    "Its equipment produces heat, so cooling systems must move that heat away to keep temperatures safe.",
+    "Having more than one cooling loop gives teams a backup if one system stops working.",
+    "As the station ages, crews and ground teams must manage repairs while planning what comes next."
+  ],
+  "Article_Structure": [
+    "LEAD: A cooling loop shut down on the International Space Station, but NASA says the crew is safe",
+    "KEY EVENT: Loop B stopped unexpectedly while Loop A kept operating normally",
+    "  ├─ WHO: The station crew, NASA teams and engineers",
+    "  └─ WHEN: Dec. 21, at about 9:30 a.m. Eastern time",
+    "EVIDENCE: Equipment was powered down, jumper cables were reconfigured, and a faulty pump was identified",
+    "OPEN QUESTION: What NASA will do next after restart attempts had not worked"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA",
+      "description": "NASA said the crew is safe, the station remained in a stable operational configuration, and it was still considering next steps for Loop B."
+    }
+  ],
+  "mined_at": "2026-12-22T11:10:22+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 02:49:33 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+  "category": "Science",
+  "source_word_count": 458,
+  "detail_status": "full"
+}

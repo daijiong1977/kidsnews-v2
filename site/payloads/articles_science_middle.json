@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-21-science-1",
-      "source": "ScienceDaily Strange & Offbeat",
-      "time_ago": "Fri, 18 Dec 2026 07:40:54 EST",
-      "mined_at": "2026-12-21T11:14:49+00:00",
-      "source_published_at": "Fri, 18 Dec 2026 07:40:54 EST",
-      "image_url": "/article_images/science-scb9280b01cd15dbd.webp",
+      "id": "2026-12-22-science-1",
+      "source": "Live Science",
+      "time_ago": "Tue, 22 Dec 2026 08:00:00 +0000",
+      "mined_at": "2026-12-22T11:10:22+00:00",
+      "source_published_at": "Tue, 22 Dec 2026 08:00:00 +0000",
+      "image_url": "/article_images/science-s2099bf1180d37eff.webp",
       "category": "Science",
-      "title": "Tiny Water Bears Could Last Over 1,000 Years on Mars",
-      "summary": "Dormant tardigrades might survive on Mars for more than 1,000 years if shielded from ultraviolet radiation, a new study estimates."
+      "title": "A Giant Snowman Made of Frozen Lakes",
+      "summary": "Five frozen lagoons in Siberia form a 14-mile snowman shape seen by satellite. The lakes form when buried ice melts and the ground slumps."
     },
     {
-      "id": "2026-12-21-science-2",
-      "source": "ScienceDaily Strange & Offbeat",
-      "time_ago": "Thu, 17 Dec 2026 23:27:59 EST",
-      "mined_at": "2026-12-21T11:14:49+00:00",
-      "source_published_at": "Thu, 17 Dec 2026 23:27:59 EST",
-      "image_url": "/article_images/science-s77b607d550bf65f7.webp",
+      "id": "2026-12-22-science-2",
+      "source": "ScienceDaily All",
+      "time_ago": "Mon, 21 Dec 2026 03:45:11 EST",
+      "mined_at": "2026-12-22T11:10:22+00:00",
+      "source_published_at": "Mon, 21 Dec 2026 03:45:11 EST",
+      "image_url": "/article_images/science-sfbe2b1627dc25eeb.webp",
       "category": "Science",
-      "title": "Australian Frog Hides a Color-Shifting Superpower",
-      "summary": "The endangered green and golden bell frog has iridescent skin that can look blue or green depending on the viewing angle."
+      "title": "Missing Nutrients Help Honeybees Raise More Young",
+      "summary": "A bee food with six missing sterols helped colonies raise up to 15 times as many larvae to the pupal stage in trials."
     },
     {
-      "id": "2026-12-21-science-3",
+      "id": "2026-12-22-science-3",
       "source": "Space.com",
-      "time_ago": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-21T11:14:49+00:00",
-      "source_published_at": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-sb7889fae809a8dc0.webp",
+      "time_ago": "Tue, 22 Dec 2026 02:49:33 +0000",
+      "mined_at": "2026-12-22T11:10:22+00:00",
+      "source_published_at": "Tue, 22 Dec 2026 02:49:33 +0000",
+      "image_url": "/article_images/science-s3d5159b10c9e57fa.webp",
       "category": "Science",
-      "title": "Ursid Meteor Shower Peaks Overnight on Dec. 21-22",
-      "summary": "The Ursid meteor shower peaks Dec. 21-22, with bright meteors possibly visible despite a nearly full moon."
+      "title": "Space Station Crew Safe After Cooling Loop Shuts Down",
+      "summary": "Loop B shut down on Dec. 21, but the crew is safe and Loop A is keeping the space station stable while NASA studies a faulty pump."
     }
   ]
 }
