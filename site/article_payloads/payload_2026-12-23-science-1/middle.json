@@ -1,0 +1,125 @@
+{
+  "title": "A Living Computer That Grows Stronger",
+  "summary": "A computer made of living bacteria sounds like science fiction. Researchers led by McGill University have built one, and it gets stronger as the bacteria grow and multiply.\n\nOrdinary computers can struggle with huge, tangled problems. They may have to check enormous numbers of possible answers, one after another, and that can take years or even centuries. Bacteria offer a different trick: many of them can explore many possibilities at the same time. As they reproduce, they create even more tiny biological processors, so the system gains power while it works.\n\nSenior author Dan Nicolau, a professor of bioengineering, compared it with having a million chips working at once instead of one very fast chip. Each bacterial processor is slower, but there are so many of them that the whole search can move faster.\n\nTo build the device, the team turned a classic mathematical problem into a diagram of possible choices. Then they turned that diagram into a real network of tiny connected channels, with special junctions acting as decision points. Each path through the network stood for a possible solution. As bacteria spread through the channels, they explored lots of paths at the same time. The researchers could slow or speed their reproduction by changing the temperature, which kept the channels from becoming overcrowded. Cameras and automated image analysis then helped the team trace the successful paths and find combinations that met the problem's rules.\n\nThe work came from two decades of collaboration across Canada, Europe, the United Kingdom and Australia. The team does not expect living computers to replace ordinary or quantum computers. Instead, they could work alongside them, using fewer resources on problems regular computers were not designed to solve, such as mapping the structure of proteins. Possible uses include encryption, molecular biology and artificial intelligence.",
+  "why_it_matters": "A computer that grows its own extra processors could one day help with hard problems in medicine and artificial intelligence while using fewer resources. It shows that living things themselves can be tools for searching through enormous numbers of possibilities.",
+  "image_url": "/article_images/science-s18005e324ab9e38f.webp",
+  "keywords": [
+    {
+      "term": "biological processors",
+      "explanation": "Tiny living parts that do a job like a computer chip, but are made of living material."
+    },
+    {
+      "term": "junctions",
+      "explanation": "Places where paths or channels meet, so something moving through must take one route or another."
+    },
+    {
+      "term": "reproduce",
+      "explanation": "To make more copies of themselves, as living things do when they multiply."
+    },
+    {
+      "term": "quantum computers",
+      "explanation": "Experimental computers that use the strange rules of very small particles to work on certain problems in new ways."
+    },
+    {
+      "term": "proteins",
+      "explanation": "Large molecules that do much of the work inside living cells and help give them their structure."
+    },
+    {
+      "term": "encryption",
+      "explanation": "Scrambling information with a code so that only someone with the right key can read it."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the new computer made of?",
+      "options": [
+        "Living bacteria",
+        "Glass tubes",
+        "Quantum particles",
+        "Metal chips only"
+      ],
+      "correct_answer": "Living bacteria"
+    },
+    {
+      "question": "Why can ordinary computers struggle with huge, tangled problems?",
+      "options": [
+        "They are too small to hold data",
+        "They only work at night",
+        "They may have to check enormous numbers of possible answers one after another",
+        "They cannot use electricity"
+      ],
+      "correct_answer": "They may have to check enormous numbers of possible answers one after another"
+    },
+    {
+      "question": "What happens as the bacteria reproduce?",
+      "options": [
+        "The computer switches off",
+        "They create even more tiny biological processors",
+        "The channels disappear",
+        "The problem changes its rules"
+      ],
+      "correct_answer": "They create even more tiny biological processors"
+    },
+    {
+      "question": "In the device, what did each path through the channel network stand for?",
+      "options": [
+        "A bacterial colony",
+        "A possible solution",
+        "A camera",
+        "A temperature setting"
+      ],
+      "correct_answer": "A possible solution"
+    },
+    {
+      "question": "How did researchers keep the channels from becoming overcrowded?",
+      "options": [
+        "By adding more channels",
+        "By removing the junctions",
+        "By turning off the cameras",
+        "By changing the temperature to slow or speed reproduction"
+      ],
+      "correct_answer": "By changing the temperature to slow or speed reproduction"
+    },
+    {
+      "question": "What does the team expect living computers to do?",
+      "options": [
+        "Work alongside other computers on problems they were not designed to solve",
+        "Replace all ordinary computers",
+        "Replace quantum computers",
+        "Stop being used after this study"
+      ],
+      "correct_answer": "Work alongside other computers on problems they were not designed to solve"
+    }
+  ],
+  "background_read": [
+    "Some problems have so many possible answers that checking them one by one is extremely slow.",
+    "Living cells can copy themselves, so a system built from them can gain more working parts while it runs.",
+    "In a network of tiny channels, each route through the network can stand for one possible answer to a problem.",
+    "Such a system is meant to help with special hard problems rather than take over everyday computing."
+  ],
+  "Article_Structure": [
+    "LEAD: Researchers led by McGill University built a computer from living bacteria that grows stronger as they multiply",
+    "KEY EVENT: Bacteria explore many possible answers at the same time instead of one after another",
+    "  ├─ HOW: A mathematical problem became a network of tiny channels with junctions as decision points",
+    "  └─ CONTROL: Temperature changes slowed or sped reproduction to prevent overcrowding",
+    "EVIDENCE: Cameras and automated image analysis traced successful paths through the network",
+    "OPEN QUESTION: Whether living computers will help alongside ordinary and quantum computers on problems such as mapping protein structure"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Senior author Dan Nicolau",
+      "description": "Compared the system with having a million chips working at once instead of one very fast chip, noting each bacterial processor is slower but there are so many of them."
+    },
+    {
+      "perspective": "The research team",
+      "description": "Does not expect living computers to replace ordinary or quantum computers, but sees them working alongside them using fewer resources."
+    }
+  ],
+  "mined_at": "2026-12-23T11:09:44+00:00",
+  "source_published_at": "Mon, 21 Dec 2026 22:47:23 EST",
+  "source_name": "ScienceDaily Top Environment",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+  "category": "Science",
+  "source_word_count": 592,
+  "detail_status": "full"
+}

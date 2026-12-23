@@ -1,0 +1,118 @@
+{
+  "title": "Kenya Says Its Ebola Outbreak Is Over",
+  "summary": "Kenya has announced that it is free of Ebola after 42 days with no new infections. The health ministry called this \"a significant milestone\" for the East African country.\n\nKenya's first case was recorded on 6 October. A Kenyan businessman died soon after arriving in Nairobi, the capital, from the Democratic Republic of Congo. In total, Kenya had nine cases and two deaths, all linked to that first infection.\n\nHealth Minister Aden Duale said the last confirmed case was recorded on 19 October. The last patient left hospital on 11 November. Then Kenya waited 42 days, following World Health Organization guidelines, before declaring the outbreak over.\n\nHealth teams screened more than 87,000 travellers at the borders. The Bundibugyo type of Ebola is rare, and there is no approved vaccine or treatment for it yet, though trials are under way.\n\nThe outbreak is still serious in DR Congo, where at least 6,800 people have died.",
+  "why_it_matters": "Knowing an outbreak is over helps families feel safer about school, travel, and visiting others.",
+  "image_url": "/article_images/news-s75859585c3ada7f1.webp",
+  "keywords": [
+    {
+      "term": "infections",
+      "explanation": "Cases where a germ or virus has entered a person's body and made them sick."
+    },
+    {
+      "term": "milestone",
+      "explanation": "An important event or stage that shows progress."
+    },
+    {
+      "term": "outbreak",
+      "explanation": "When a disease suddenly spreads to many people in an area."
+    },
+    {
+      "term": "screened",
+      "explanation": "Checked people to see if they might have a disease."
+    },
+    {
+      "term": "guidelines",
+      "explanation": "Official advice about what should be done."
+    },
+    {
+      "term": "vaccine",
+      "explanation": "A medicine that helps protect people from a disease."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long did Kenya go with no new infections before announcing it was free of Ebola?",
+      "options": [
+        "19 days",
+        "Nine days",
+        "42 days",
+        "11 days"
+      ],
+      "correct_answer": "42 days"
+    },
+    {
+      "question": "Where did the first patient arrive from?",
+      "options": [
+        "East Africa",
+        "The Democratic Republic of Congo",
+        "A hospital",
+        "Nairobi"
+      ],
+      "correct_answer": "The Democratic Republic of Congo"
+    },
+    {
+      "question": "How many cases and deaths did Kenya have in total?",
+      "options": [
+        "Two cases and nine deaths",
+        "Nine cases and no deaths",
+        "Nine cases and two deaths",
+        "42 cases and two deaths"
+      ],
+      "correct_answer": "Nine cases and two deaths"
+    },
+    {
+      "question": "Whose guidelines did Kenya follow before declaring the outbreak over?",
+      "options": [
+        "Aden Duale",
+        "The health ministry",
+        "Health teams at the borders",
+        "The World Health Organization"
+      ],
+      "correct_answer": "The World Health Organization"
+    },
+    {
+      "question": "What did health teams do at the borders?",
+      "options": [
+        "They screened more than 87,000 travellers",
+        "They gave everyone a vaccine",
+        "They waited 42 days",
+        "They closed every hospital"
+      ],
+      "correct_answer": "They screened more than 87,000 travellers"
+    },
+    {
+      "question": "What is true about the Bundibugyo type of Ebola?",
+      "options": [
+        "It has ended in DR Congo",
+        "There is an approved vaccine for it",
+        "It is rare, and there is no approved vaccine or treatment yet",
+        "It is common and easy to treat"
+      ],
+      "correct_answer": "It is rare, and there is no approved vaccine or treatment yet"
+    }
+  ],
+  "background_read": [
+    "Ebola is a serious disease that can spread between people and make them very sick.",
+    "When cases appear, health teams try to find sick people, care for them, and check travellers so the disease does not spread further.",
+    "Waiting with no new infections, following World Health Organization guidelines, helps show that an outbreak is truly over."
+  ],
+  "Article_Structure": [
+    "WHO: Kenya's health ministry, Health Minister Aden Duale, and health teams",
+    "WHAT: Kenya announced it was free of Ebola after 42 days with no new infections",
+    "WHERE: Kenya, starting with a case in Nairobi linked to the Democratic Republic of Congo",
+    "WHY: The wait followed World Health Organization guidelines after the last patient left hospital"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Kenya's health ministry",
+      "description": "It called being free of Ebola a significant milestone for the country."
+    }
+  ],
+  "mined_at": "2026-12-23T11:09:44+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 09:34:19 GMT",
+  "source_name": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+  "category": "News",
+  "source_word_count": 449,
+  "detail_status": "full"
+}

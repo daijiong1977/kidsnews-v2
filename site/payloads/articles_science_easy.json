@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-22-science-1",
+      "id": "2026-12-23-science-1",
+      "source": "ScienceDaily Top Environment",
+      "time_ago": "Mon, 21 Dec 2026 22:47:23 EST",
+      "mined_at": "2026-12-23T11:09:44+00:00",
+      "source_published_at": "Mon, 21 Dec 2026 22:47:23 EST",
+      "image_url": "/article_images/science-s18005e324ab9e38f.webp",
+      "category": "Science",
+      "title": "A Computer Made of Living Bacteria",
+      "summary": "Bacteria exploring tiny channels can search many possible answers at once, helping tackle problems ordinary computers struggle with."
+    },
+    {
+      "id": "2026-12-23-science-2",
       "source": "Live Science",
-      "time_ago": "Tue, 22 Dec 2026 08:00:00 +0000",
-      "mined_at": "2026-12-22T11:10:22+00:00",
-      "source_published_at": "Tue, 22 Dec 2026 08:00:00 +0000",
-      "image_url": "/article_images/science-s2099bf1180d37eff.webp",
+      "time_ago": "Wed, 23 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-23T11:09:44+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/science-s2dc68bbfeb754b40.webp",
       "category": "Science",
-      "title": "A Giant Snowman Made of Frozen Lakes",
-      "summary": "Five frozen lakes in Siberia form a 14-mile snowman shape seen by satellite. The lakes form when buried ice melts and the ground sinks."
+      "title": "A Life-Building Clue on Titan",
+      "summary": "Scientists detected methanimine on Titan for the first time, a chemical that may lead toward amino acids and other building blocks of life."
     },
     {
-      "id": "2026-12-22-science-2",
-      "source": "ScienceDaily All",
-      "time_ago": "Mon, 21 Dec 2026 03:45:11 EST",
-      "mined_at": "2026-12-22T11:10:22+00:00",
-      "source_published_at": "Mon, 21 Dec 2026 03:45:11 EST",
-      "image_url": "/article_images/science-sfbe2b1627dc25eeb.webp",
+      "id": "2026-12-23-science-3",
+      "source": "Live Science",
+      "time_ago": "Tue, 22 Dec 2026 18:58:43 +0000",
+      "mined_at": "2026-12-23T11:09:44+00:00",
+      "source_published_at": "Tue, 22 Dec 2026 18:58:43 +0000",
+      "image_url": "/article_images/science-s14b85a3775238af8.webp",
       "category": "Science",
-      "title": "Missing Nutrients Help Honeybees Raise More Young",
-      "summary": "A bee food with six missing sterols helped colonies raise up to 15 times as many larvae to the pupal stage in trials."
-    },
-    {
-      "id": "2026-12-22-science-3",
-      "source": "Space.com",
-      "time_ago": "Tue, 22 Dec 2026 02:49:33 +0000",
-      "mined_at": "2026-12-22T11:10:22+00:00",
-      "source_published_at": "Tue, 22 Dec 2026 02:49:33 +0000",
-      "image_url": "/article_images/science-s3d5159b10c9e57fa.webp",
-      "category": "Science",
-      "title": "Space Station Crew Safe After Cooling Loop Shuts Down",
-      "summary": "Loop B shut down on Dec. 21, but the crew is safe and Loop A is keeping the space station stable while NASA studies a faulty pump."
+      "title": "A Tiny New Mammal in Colorado",
+      "summary": "The house-key-sized Miipʉvʉchi shrew is the first brand-new U.S. land mammal discovered since 1938."
     }
   ]
 }
