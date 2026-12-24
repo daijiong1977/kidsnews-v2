@@ -1,0 +1,121 @@
+{
+  "title": "Moon Rocks Sealed Since 1972 Hold a Surprising Chemical Clue",
+  "summary": "When NASA's final Apollo mission came home from the Moon in 1972, some lunar samples were not studied right away. They were sealed and saved on purpose. Future scientists, with better tools, might reveal secrets beyond reach in 1972.\n\nMore than five decades later, that patience has paid off. A team led by Brown University scientist James Dottin found an unexpected chemical signature in rocks collected from the Moon's Taurus Littrow region during Apollo 17. The findings were published in the journal JGR: Planets.\n\nInside volcanic material in the samples, the team found unusually low levels of sulfur-33, one of four stable isotopes of sulfur. Isotopes are different forms of the same element with slightly different atomic masses. Their relative amounts can act like a chemical fingerprint, helping scientists work out where a rock came from and what happened to it.\n\nEarlier research showed that Earth and the Moon have remarkably similar oxygen isotope compositions. Scientists generally expected sulfur to follow the same pattern. The lunar mantle, beneath the crust, was expected to match Earth; instead, the ratios differed dramatically.\n\nThe material came from a double drive tube that astronauts Gene Cernan and Harrison Schmitt pushed about 60 centimeters into lunar soil. NASA sealed it in a helium chamber. Dottin studied volcanic fragments thought to come from the lunar mantle, using a sensitive method unavailable in 1972.\n\nOne possible explanation involves the Moon's early history. Low sulfur-33 can result when sulfur interacts with ultraviolet radiation in an atmosphere thin enough for that radiation to pass through. The Moon has no substantial atmosphere today, but scientists think it may have had a temporary one early on. If that explains the sulfur, material may somehow have moved from the surface deep inside the Moon.",
+  "why_it_matters": "The finding challenges the idea that the Moon's interior simply matches Earth's chemistry. It may also reveal whether the early Moon once had an atmosphere and how material moved inside it.",
+  "image_url": "/article_images/science-sd006fb9b3f850cd9.webp",
+  "keywords": [
+    {
+      "term": "sulfur-33",
+      "explanation": "One form of the element sulfur, with a slightly different atomic mass from other forms."
+    },
+    {
+      "term": "isotope",
+      "explanation": "One of the different forms of the same element, with a slightly different atomic mass."
+    },
+    {
+      "term": "lunar mantle",
+      "explanation": "The layer inside the Moon that lies beneath its outer crust."
+    },
+    {
+      "term": "helium",
+      "explanation": "A light gas that was used to seal and protect the Moon samples."
+    },
+    {
+      "term": "ultraviolet radiation",
+      "explanation": "A kind of light energy that human eyes cannot see."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Why were some Apollo 17 samples sealed instead of studied right away?",
+      "options": [
+        "Astronauts wanted to sell them later",
+        "NASA had lost the samples",
+        "The rocks were too hot to touch",
+        "Future scientists with better tools might reveal more secrets"
+      ],
+      "correct_answer": "Future scientists with better tools might reveal more secrets"
+    },
+    {
+      "question": "Who led the team that studied the sealed rocks?",
+      "options": [
+        "A team with no leader",
+        "Harrison Schmitt",
+        "James Dottin",
+        "Gene Cernan"
+      ],
+      "correct_answer": "James Dottin"
+    },
+    {
+      "question": "What did the team find unusually low levels of?",
+      "options": [
+        "Oxygen",
+        "Sulfur-33",
+        "Helium",
+        "Water"
+      ],
+      "correct_answer": "Sulfur-33"
+    },
+    {
+      "question": "What had scientists generally expected about sulfur in the lunar mantle?",
+      "options": [
+        "It would be much higher than Earth's",
+        "It would match Earth's pattern",
+        "It could not be measured",
+        "It would be missing completely"
+      ],
+      "correct_answer": "It would match Earth's pattern"
+    },
+    {
+      "question": "How deep did Cernan and Schmitt push the double drive tube into lunar soil?",
+      "options": [
+        "About 60 centimeters",
+        "About 6 meters",
+        "About 6 centimeters",
+        "About 60 meters"
+      ],
+      "correct_answer": "About 60 centimeters"
+    },
+    {
+      "question": "What is one possible explanation for the low sulfur-33?",
+      "options": [
+        "The early Moon may have had a temporary thin atmosphere",
+        "The samples were made on Earth",
+        "The Moon still has a thick atmosphere today",
+        "Sulfur changed into oxygen in the tube"
+      ],
+      "correct_answer": "The early Moon may have had a temporary thin atmosphere"
+    }
+  ],
+  "background_read": [
+    "Apollo missions carried astronauts to the Moon and brought back rocks and soil for study on Earth.",
+    "Some samples were sealed and saved so that future scientists could examine them with better tools.",
+    "Chemical fingerprints in rocks can help scientists work out where material came from and what happened to it.",
+    "Comparing Earth and Moon material helps scientists test ideas about how the two bodies are related."
+  ],
+  "Article_Structure": [
+    "LEAD: Apollo 17 samples sealed since 1972 have revealed an unexpected chemical signature.",
+    "KEY EVENT: A team led by James Dottin found unusually low sulfur-33 in volcanic material from Taurus Littrow.",
+    "  ├─ WHO: Brown University scientist James Dottin and his team",
+    "  └─ WHERE: Rocks collected during Apollo 17 and published in JGR: Planets",
+    "EVIDENCE: Earth and the Moon match closely in oxygen isotopes, but their sulfur ratios differed dramatically.",
+    "OPEN QUESTION: Did sulfur interact with ultraviolet radiation in a temporary early lunar atmosphere, and did material move from the surface deep inside the Moon?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Scientists' earlier expectation",
+      "description": "Because Earth and the Moon have remarkably similar oxygen isotope compositions, scientists generally expected sulfur in the lunar mantle to match Earth as well."
+    },
+    {
+      "perspective": "A possible early-atmosphere explanation",
+      "description": "Low sulfur-33 can result when sulfur interacts with ultraviolet radiation in a thin atmosphere, so the early Moon may once have had a temporary one."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 08:59:40 EST",
+  "source_name": "ScienceDaily Most Popular",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+  "category": "Science",
+  "source_word_count": 639,
+  "detail_status": "full"
+}

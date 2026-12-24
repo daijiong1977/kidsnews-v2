@@ -1,0 +1,126 @@
+{
+  "title": "Walmart's Digital Price Tags Raise Questions About Fair Prices",
+  "summary": "As Americans rushed to finish last-minute holiday shopping, some shoppers worried that retailers might collect data about them and use it to charge higher prices. A visit to a Walmart Supercenter in Vienna, Virginia, looked at one new tool behind those worries: digital shelf labels.\n\nAt that store, the price label for Fruity Dyno Bites recently went digital. Walmart vice president Brooks Forrest explained that overnight, when stores are closed, a digital shelf label can update to reflect a new price if the price of that item or others changes. Forrest said it is simple for associates to maintain.\n\nFor shoppers who fear prices changing based on personal data, the labels may raise an alarm. Consumer nonprofit Groundwork Collaborative has accused Walmart of planning to price by algorithm, pointing to its patents. Elizabeth Pancotti said the group examined 315 patents.\n\nPancotti said the group found evidence of technology that could connect to an Apple Watch or other wearable device and look at things such as heart rate or blood sugar. She described a possible use in the ice-cream aisle, where a store might know which pint affects a shopper's blood sugar or heart rate. Groundwork president Lindsay Owens warned that companies are collecting many kinds of information to set personalized prices, and she argued that digital labels let a retailer change prices in an instant based on what it knows about a shopper.\n\nWalmart disagrees. The company insists the technology is used to lower prices. In one example discussed in the store, a label could change from $5.90 to $4.97. Forrest confirmed that, in that example, it would.\n\nCritics want to know what data stores collect and whether two shoppers could one day see different prices.",
+  "why_it_matters": "If prices could change based on personal data, shoppers would need to know what information stores collect and how it is used. The debate is about fairness and trust as much as new technology.",
+  "image_url": "/article_images/news-se4868fc0e8c75a21.webp",
+  "keywords": [
+    {
+      "term": "retailers",
+      "explanation": "Businesses that sell goods directly to shoppers."
+    },
+    {
+      "term": "digital shelf labels",
+      "explanation": "Small electronic screens on shop shelves that show prices and can be updated by computer."
+    },
+    {
+      "term": "algorithm",
+      "explanation": "A set of computer rules used to work something out or make a decision."
+    },
+    {
+      "term": "patents",
+      "explanation": "Official rights that protect an invention and stop others copying it for a time."
+    },
+    {
+      "term": "personalized prices",
+      "explanation": "Prices set differently for each person based on information about them."
+    },
+    {
+      "term": "nonprofit",
+      "explanation": "An organization that uses its money for its purpose rather than to make a profit."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What new tool did the visit to a Walmart Supercenter look at?",
+      "options": [
+        "A new checkout app",
+        "Paper coupons",
+        "Digital shelf labels",
+        "Self-driving carts"
+      ],
+      "correct_answer": "Digital shelf labels"
+    },
+    {
+      "question": "Where was the Walmart Supercenter visited?",
+      "options": [
+        "Vienna, Virginia",
+        "Atlanta, Georgia",
+        "Orlando, Florida",
+        "Chicago, Illinois"
+      ],
+      "correct_answer": "Vienna, Virginia"
+    },
+    {
+      "question": "How many patents did Elizabeth Pancotti say the group examined?",
+      "options": [
+        "315",
+        "48",
+        "20",
+        "7,000"
+      ],
+      "correct_answer": "315"
+    },
+    {
+      "question": "What could the technology found by the group connect to, according to Pancotti?",
+      "options": [
+        "An Apple Watch or other wearable device",
+        "A car",
+        "A television",
+        "A shopping cart only"
+      ],
+      "correct_answer": "An Apple Watch or other wearable device"
+    },
+    {
+      "question": "What does Walmart insist the technology is used for?",
+      "options": [
+        "Replacing workers",
+        "Raising every price",
+        "Tracking heart rates",
+        "Lowering prices"
+      ],
+      "correct_answer": "Lowering prices"
+    },
+    {
+      "question": "What example price change was discussed in the store?",
+      "options": [
+        "From $10 to $1",
+        "From $4.97 to $5.90",
+        "From $5.90 to $4.97",
+        "No example was given"
+      ],
+      "correct_answer": "From $5.90 to $4.97"
+    }
+  ],
+  "background_read": [
+    "Shops traditionally used printed paper labels, so changing a price meant a worker replacing the label by hand. Digital shelf labels are small electronic screens that a store computer can update, including overnight. A patent describes an invention a company wants to protect, but having a patent does not by itself prove the idea is being used. Personalized pricing means charging different people different amounts based on information collected about them, which is why shoppers ask what data stores hold."
+  ],
+  "Article_Structure": [
+    "LEAD: Shoppers worry stores might use personal data to charge higher prices.",
+    "KEY EVENT: Walmart's digital shelf labels can update prices overnight.",
+    "  ├─ WHO: Walmart vice president Brooks Forrest and consumer nonprofit Groundwork Collaborative.",
+    "  └─ WHERE: A Walmart Supercenter in Vienna, Virginia.",
+    "EVIDENCE: Groundwork points to 315 patents; Walmart gives an example of a price falling from $5.90 to $4.97.",
+    "OPEN QUESTION: What data do stores collect, and could two shoppers one day see different prices?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Groundwork Collaborative",
+      "description": "It accuses Walmart of planning to price by algorithm and warns digital labels could let a retailer change prices instantly based on what it knows about a shopper."
+    },
+    {
+      "perspective": "Walmart",
+      "description": "The company insists the technology is used to lower prices and says labels are simple for associates to maintain."
+    },
+    {
+      "perspective": "Critics",
+      "description": "They want to know what data stores collect and whether two shoppers could one day see different prices."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 18:30:32 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
+  "category": "News",
+  "source_word_count": 378,
+  "detail_status": "full"
+}

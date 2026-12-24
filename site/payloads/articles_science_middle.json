@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-23-science-1",
-      "source": "ScienceDaily Top Environment",
-      "time_ago": "Mon, 21 Dec 2026 22:47:23 EST",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Mon, 21 Dec 2026 22:47:23 EST",
-      "image_url": "/article_images/science-s18005e324ab9e38f.webp",
+      "id": "2026-12-24-science-1",
+      "source": "ScienceDaily Most Popular",
+      "time_ago": "Tue, 22 Dec 2026 08:59:40 EST",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Tue, 22 Dec 2026 08:59:40 EST",
+      "image_url": "/article_images/science-sd006fb9b3f850cd9.webp",
       "category": "Science",
-      "title": "A Living Computer That Grows Stronger",
-      "summary": "Bacteria exploring tiny channels can search many possible answers at once, helping tackle problems ordinary computers struggle with."
+      "title": "Moon Rocks Sealed Since 1972 Hold a Surprising Chemical Clue",
+      "summary": "Apollo 17 samples kept sealed for more than five decades show sulfur unlike Earth's, hinting the early Moon may once have had a thin atmosphere."
     },
     {
-      "id": "2026-12-23-science-2",
+      "id": "2026-12-24-science-2",
       "source": "Live Science",
-      "time_ago": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "image_url": "/article_images/science-s2dc68bbfeb754b40.webp",
+      "time_ago": "Wed, 23 Dec 2026 17:02:26 +0000",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 17:02:26 +0000",
+      "image_url": "/article_images/science-sc0192f2e4a516962.webp",
       "category": "Science",
-      "title": "A Life-Building Clue on Saturn's Moon Titan",
-      "summary": "Scientists detected methanimine on Titan for the first time, a chemical that may lead toward amino acids and other building blocks of life."
+      "title": "Giant Black Holes in the Early Universe Are Rewriting the Story",
+      "summary": "The James Webb Space Telescope keeps finding black holes that grew surprisingly large surprisingly early, and astronomers are testing new ideas for how they formed."
     },
     {
-      "id": "2026-12-23-science-3",
-      "source": "Live Science",
-      "time_ago": "Tue, 22 Dec 2026 18:58:43 +0000",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Tue, 22 Dec 2026 18:58:43 +0000",
-      "image_url": "/article_images/science-s14b85a3775238af8.webp",
+      "id": "2026-12-24-science-3",
+      "source": "Popular Mechanics",
+      "time_ago": "Wed, 23 Dec 2026 20:58:10 +0000",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 20:58:10 +0000",
+      "image_url": "/article_images/science-s348fe71be1341a86.webp",
       "category": "Science",
-      "title": "A Tiny New Mammal Hiding in Colorado",
-      "summary": "The house-key-sized Miipʉvʉchi shrew is the first brand-new U.S. land mammal discovered since 1938."
+      "title": "A California Hospital Built to Keep Working Through a Big Earthquake",
+      "summary": "Loma Linda's hospital sits on sliding base isolators and shock absorbers so it can move up to seven feet in a quake and stay open afterward."
     }
   ]
 }

@@ -1,0 +1,121 @@
+{
+  "title": "A California Hospital Built to Keep Working Through a Big Earthquake",
+  "summary": "Can a building be earthquake-proof? A hospital in California is betting that careful engineering can at least keep it standing and working through a major quake.\n\nLoma Linda University Health opened its Troesh Medical Campus in 2021. At 267 feet and 17 stories, it is California's tallest hospital. Its most remarkable feature is hidden in the basement.\n\nIt sits half a mile from the San Jacinto Fault and seven miles from the San Andreas Fault, each capable of quakes above magnitude 7.5. It was designed to withstand a major quake and remain fully operational.\n\nUnderneath are 126 bearing-like structures called base isolators. They act like sliding plates, allowing the building to move up to seven feet during an earthquake. As Eric Schilt of Loma Linda University Health explains, the ground will move, but the building will stay in much the same spot. Another 104 fluid viscous dampers act like giant shock absorbers, soaking up movement and reducing the impact.\n\nIt also has generators, 100,000 gallons of fuel, water tanks and its own waste tank, to run for 72 hours if cut off from utilities. Its water, electrical and waste lines use large flexible loops, because everything attached must move too.\n\nBase isolation is not a cure-all, warns Michel Bruneau of the University at Buffalo. It cost $1.5 billion, probably twice a low-seismic hospital, needs extra space, and suits some soils better than others. Still, for a hospital meant to receive people after disaster, the idea is powerful: let the ground move, absorb the shaking, keep the lights on.",
+  "why_it_matters": "A hospital that keeps working after a major quake can treat injured people when they need help most. The design also raises questions about cost, space and which soils it suits.",
+  "image_url": "/article_images/science-s348fe71be1341a86.webp",
+  "keywords": [
+    {
+      "term": "base isolators",
+      "explanation": "Bearing-like structures under a building that let it slide during an earthquake."
+    },
+    {
+      "term": "fluid viscous dampers",
+      "explanation": "Devices that absorb movement, like giant shock absorbers, using fluid resistance."
+    },
+    {
+      "term": "magnitude",
+      "explanation": "A measure of how strong an earthquake is."
+    },
+    {
+      "term": "utilities",
+      "explanation": "Services such as water and electricity supplied to a building."
+    },
+    {
+      "term": "low-seismic",
+      "explanation": "Describing a place where earthquakes are less likely or less strong."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When did Loma Linda University Health open its Troesh Medical Campus?",
+      "options": [
+        "In 2021",
+        "After the next major quake",
+        "It has not opened yet",
+        "72 hours ago"
+      ],
+      "correct_answer": "In 2021"
+    },
+    {
+      "question": "How tall is the hospital?",
+      "options": [
+        "Seven feet",
+        "17 feet",
+        "267 feet",
+        "126 feet"
+      ],
+      "correct_answer": "267 feet"
+    },
+    {
+      "question": "Which two faults is the hospital near?",
+      "options": [
+        "Two faults under the ocean",
+        "The Buffalo Fault and the Loma Fault",
+        "No faults at all",
+        "The San Jacinto Fault and the San Andreas Fault"
+      ],
+      "correct_answer": "The San Jacinto Fault and the San Andreas Fault"
+    },
+    {
+      "question": "What do the 126 base isolators allow the building to do?",
+      "options": [
+        "Shrink to half its size",
+        "Fly above the ground",
+        "Move up to seven feet during an earthquake",
+        "Stop the ground from moving"
+      ],
+      "correct_answer": "Move up to seven feet during an earthquake"
+    },
+    {
+      "question": "How long can the hospital run if cut off from utilities?",
+      "options": [
+        "7 hours",
+        "126 hours",
+        "17 hours",
+        "72 hours"
+      ],
+      "correct_answer": "72 hours"
+    },
+    {
+      "question": "What warning does Michel Bruneau give about base isolation?",
+      "options": [
+        "It removes the need for generators",
+        "It is not a cure-all and suits some soils better than others",
+        "It never works anywhere",
+        "It makes buildings taller"
+      ],
+      "correct_answer": "It is not a cure-all and suits some soils better than others"
+    }
+  ],
+  "background_read": [
+    "Hospitals are especially important after an earthquake because injured people need care right away.",
+    "Base isolation lets a building move on sliding supports instead of taking the full force of shaking ground.",
+    "Dampers absorb some of that movement, much as shock absorbers smooth a bumpy ride.",
+    "Backup power, water and waste systems help a hospital keep running if outside services are cut off."
+  ],
+  "Article_Structure": [
+    "LEAD: A California hospital was designed to stay standing and fully operational through a major earthquake.",
+    "KEY EVENT: Loma Linda University Health opened its Troesh Medical Campus near two major faults.",
+    "  ├─ WHO: Loma Linda University Health, with Eric Schilt explaining the design",
+    "  └─ WHERE: Half a mile from the San Jacinto Fault and seven miles from the San Andreas Fault",
+    "EVIDENCE: Base isolators let the building move up to seven feet, while dampers absorb movement and backup systems can run it for 72 hours.",
+    "OPEN QUESTION: Base isolation costs far more, needs extra space, and suits some soils better than others, so it is not a cure-all."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Eric Schilt of Loma Linda University Health",
+      "description": "He explains that during an earthquake the ground will move, but the building will stay in much the same spot."
+    },
+    {
+      "perspective": "Michel Bruneau of the University at Buffalo",
+      "description": "He warns that base isolation is not a cure-all, costs much more, needs extra space, and suits some soils better than others."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 20:58:10 +0000",
+  "source_name": "Popular Mechanics",
+  "source_url": "https://www.popularmechanics.com/technology/infrastructure/a74782185/are-earthquake-proof-buildings-possible-a-california-hospital-is-betting-on-surviving-the-big-one/",
+  "category": "Science",
+  "source_word_count": 927,
+  "detail_status": "full"
+}

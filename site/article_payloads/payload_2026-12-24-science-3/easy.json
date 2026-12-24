@@ -1,0 +1,118 @@
+{
+  "title": "A California Hospital Built to Work Through a Big Earthquake",
+  "summary": "A hospital in California was built to keep working through a major earthquake. Loma Linda University Health opened its Troesh Medical Campus in 2021. It is 267 feet tall, has 17 stories, and is California's tallest hospital.\n\nThe hospital is half a mile from the San Jacinto Fault and seven miles from the San Andreas Fault. Both faults can cause quakes above magnitude 7.5.\n\nUnder the building are 126 base isolators. They work like sliding plates and let the building move up to seven feet during a quake. Eric Schilt of Loma Linda University Health says the ground will move, but the building will stay in much the same spot. Another 104 dampers work like giant shock absorbers.\n\nThe hospital also has generators, fuel, water tanks and its own waste tank, so it can run for 72 hours if utilities are cut off. Michel Bruneau of the University at Buffalo warns that this design is not a cure for every building. It cost $1.5 billion and needs extra space.",
+  "why_it_matters": "A hospital that keeps working in an earthquake can help your family and neighbors when they need care most.",
+  "image_url": "/article_images/science-s348fe71be1341a86.webp",
+  "keywords": [
+    {
+      "term": "magnitude",
+      "explanation": "A number that shows how strong an earthquake is."
+    },
+    {
+      "term": "base isolators",
+      "explanation": "Sliding supports under a building that let it move during an earthquake."
+    },
+    {
+      "term": "dampers",
+      "explanation": "Devices that slow shaking, like giant shock absorbers."
+    },
+    {
+      "term": "generators",
+      "explanation": "Machines that make electricity when normal power is cut off."
+    },
+    {
+      "term": "utilities",
+      "explanation": "Services like power and water that buildings need to run."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is special about the Troesh Medical Campus?",
+      "options": [
+        "It floats on water",
+        "It is underground",
+        "It is California's tallest hospital, at 267 feet with 17 stories",
+        "It has no patients"
+      ],
+      "correct_answer": "It is California's tallest hospital, at 267 feet with 17 stories"
+    },
+    {
+      "question": "How far is the hospital from the San Jacinto Fault?",
+      "options": [
+        "It sits on top of it",
+        "Half a mile",
+        "Seven miles",
+        "Seventy miles"
+      ],
+      "correct_answer": "Half a mile"
+    },
+    {
+      "question": "What do the 126 base isolators do?",
+      "options": [
+        "Stop earthquakes from happening",
+        "Make electricity",
+        "Store water",
+        "Work like sliding plates and let the building move up to seven feet during a quake"
+      ],
+      "correct_answer": "Work like sliding plates and let the building move up to seven feet during a quake"
+    },
+    {
+      "question": "What do the 104 dampers work like?",
+      "options": [
+        "Giant shock absorbers",
+        "Water tanks",
+        "Sliding doors",
+        "Generators"
+      ],
+      "correct_answer": "Giant shock absorbers"
+    },
+    {
+      "question": "How long can the hospital run if utilities are cut off?",
+      "options": [
+        "7 hours",
+        "72 hours",
+        "24 hours",
+        "One year"
+      ],
+      "correct_answer": "72 hours"
+    },
+    {
+      "question": "What warning did Michel Bruneau give?",
+      "options": [
+        "The design is perfect for every building",
+        "Base isolators do not move",
+        "This design is not a cure for every building, and it cost $1.5 billion and needs extra space",
+        "Hospitals should close during earthquakes"
+      ],
+      "correct_answer": "This design is not a cure for every building, and it cost $1.5 billion and needs extra space"
+    }
+  ],
+  "background_read": [
+    "An earthquake happens when rock underground suddenly moves, often along a crack called a fault.",
+    "Hospitals need to keep working during disasters so they can care for sick and injured people.",
+    "Special supports and shock absorbers can let a building move with shaking instead of breaking apart."
+  ],
+  "Article_Structure": [
+    "WHO: Loma Linda University Health built the hospital, with Eric Schilt explaining the design and Michel Bruneau warning about its limits.",
+    "WHAT: The Troesh Medical Campus uses base isolators and dampers so it can keep working through a major earthquake.",
+    "WHERE: In California, half a mile from the San Jacinto Fault and seven miles from the San Andreas Fault.",
+    "WHY: Both nearby faults can cause very strong quakes, so the hospital needs to stay open and run on its own supplies if utilities are cut off."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Eric Schilt of Loma Linda University Health",
+      "description": "He says the ground will move, but the building will stay in much the same spot."
+    },
+    {
+      "perspective": "Michel Bruneau of the University at Buffalo",
+      "description": "He warns that this design is not a cure for every building because it is costly and needs extra space."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 20:58:10 +0000",
+  "source_name": "Popular Mechanics",
+  "source_url": "https://www.popularmechanics.com/technology/infrastructure/a74782185/are-earthquake-proof-buildings-possible-a-california-hospital-is-betting-on-surviving-the-big-one/",
+  "category": "Science",
+  "source_word_count": 927,
+  "detail_status": "full"
+}

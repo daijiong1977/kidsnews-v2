@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-23-news-1",
-      "source": "NPR World",
-      "time_ago": "Mon, 21 Dec 2026 09:02:39 -0500",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Mon, 21 Dec 2026 09:02:39 -0500",
-      "image_url": "/article_images/news-sec08cbdb59fa553b.webp",
-      "category": "News",
-      "title": "Roberto Martínez Will Coach the U.S. Men's Soccer Team",
-      "summary": "Roberto Martínez will lead the U.S. men's soccer team through the 2030 World Cup."
-    },
-    {
-      "id": "2026-12-23-news-2",
+      "id": "2026-12-24-news-1",
       "source": "BBC News",
-      "time_ago": "Wed, 23 Dec 2026 09:34:19 GMT",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 09:34:19 GMT",
-      "image_url": "/article_images/news-s75859585c3ada7f1.webp",
+      "time_ago": "Thu, 24 Dec 2026 10:53:36 GMT",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 10:53:36 GMT",
+      "image_url": "/article_images/news-s8199000c8fc5ace5.webp",
       "category": "News",
-      "title": "Kenya Says Its Ebola Outbreak Is Over",
-      "summary": "Kenya went 42 days without new Ebola infections and declared its outbreak over."
+      "title": "Ukraine and Allies Ask for a Longer Christmas Truce",
+      "summary": "Ukraine and several European allies want a 48-hour Christmas ceasefire with Russia extended, while Russia says no new decision has been made."
     },
     {
-      "id": "2026-12-23-news-3",
+      "id": "2026-12-24-news-2",
       "source": "NPR World",
-      "time_ago": "Wed, 23 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-23T11:09:44+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-sc7d6a75876b3f18d.webp",
+      "time_ago": "Wed, 23 Dec 2026 12:19:49 -0500",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 12:19:49 -0500",
+      "image_url": "/article_images/news-s6c195a946b1aaec4.webp",
       "category": "News",
-      "title": "Grandmothers in the U.S. Are Starting Later",
-      "summary": "First-time U.S. grandmothers are now about 58 at the median age, up from about 44 in 1960."
+      "title": "Snow and Rain Snarl Christmas Holiday Travel",
+      "summary": "Snow in the Midwest, rain in the East and storms in the South delayed thousands of flights and closed roads on a busy holiday travel day."
+    },
+    {
+      "id": "2026-12-24-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Wed, 23 Dec 2026 18:30:32 -0500",
+      "mined_at": "2026-12-24T11:12:00+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 18:30:32 -0500",
+      "image_url": "/article_images/news-se4868fc0e8c75a21.webp",
+      "category": "News",
+      "title": "Walmart's Digital Price Tags Raise Questions About Fair Prices",
+      "summary": "Walmart says digital shelf labels make price changes easier and can lower prices, but consumer advocates worry they could enable personalized pricing."
     }
   ]
 }

@@ -1,0 +1,118 @@
+{
+  "title": "Snow and Rain Snarl Christmas Holiday Travel",
+  "summary": "Snow, rain and wind made a mess of Christmas holiday travel across the United States on Wednesday. Thousands of flights were delayed, highways closed in the Midwest, and forecasters expected rainy, slippery and windy weather from the Gulf Coast to the Great Lakes and along the East Coast in the final hours before Christmas Day.\n\nBlizzard-like conditions in central Iowa and southern Minnesota stranded drivers and caused dozens of crashes. Across a narrow path of central Iowa, more than a foot of snow fell in some places, the National Weather Service said. Iowa advised drivers not to travel on snow-covered roads near Des Moines. Minnesota reported close to 200 crashes, including one fatal accident, according to the state patrol.\n\nBy late Wednesday afternoon, more than 7,000 flights had been delayed across the country, with nearly 400 cancellations. FlightAware showed large numbers of delays at Chicago's O'Hare Airport and in Atlanta, Dallas, Orlando and Kansas City. Travellers were urged to check flight status before leaving for the airport.\n\nFarther south, rain quickly changed to snow in the Plains and Midwest, while the Florida Panhandle, southern Alabama and parts of Georgia saw intense rain, hail and high winds. Flash flood and tornado warnings were issued across parts of the Deep South. In Jasper County, Texas, residents faced major tree and power-line damage after a tornado on Tuesday night. One person died after being critically injured at a paper mill in Evadale, and several others were injured.\n\nHeavy rain on Thursday could bring flooding from New York to Maine, with up to 3 inches possible in New York City by Friday morning.\n\nAbout 40,000 Washington state customers were still without power after last weekend's snowstorm.",
+  "why_it_matters": "Severe weather on one of the busiest travel days can strand families, close roads and cut power. Checking forecasts and flight status helps travellers stay safe and adjust plans.",
+  "image_url": "/article_images/news-s6c195a946b1aaec4.webp",
+  "keywords": [
+    {
+      "term": "forecasters",
+      "explanation": "People who predict what the weather will do."
+    },
+    {
+      "term": "stranded",
+      "explanation": "Left stuck somewhere and unable to move on."
+    },
+    {
+      "term": "cancellations",
+      "explanation": "Flights or events that are called off and will not happen."
+    },
+    {
+      "term": "hail",
+      "explanation": "Small balls or lumps of ice that fall from the sky during storms."
+    },
+    {
+      "term": "Flash flood",
+      "explanation": "A sudden flood caused by very heavy rain in a short time."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What made a mess of Christmas holiday travel on Wednesday?",
+      "options": [
+        "Snow, rain and wind",
+        "Road repairs",
+        "A strike by pilots",
+        "Fog only in Florida"
+      ],
+      "correct_answer": "Snow, rain and wind"
+    },
+    {
+      "question": "Where did more than a foot of snow fall in some places?",
+      "options": [
+        "New York City",
+        "The Florida Panhandle",
+        "Central Iowa",
+        "Southern Minnesota"
+      ],
+      "correct_answer": "Central Iowa"
+    },
+    {
+      "question": "How many crashes did Minnesota report?",
+      "options": [
+        "Close to 200",
+        "More than 7,000",
+        "Nearly 400",
+        "About 20"
+      ],
+      "correct_answer": "Close to 200"
+    },
+    {
+      "question": "By late Wednesday afternoon, how many flights had been delayed?",
+      "options": [
+        "More than 7,000",
+        "Dozens",
+        "About 40,000",
+        "Nearly 400"
+      ],
+      "correct_answer": "More than 7,000"
+    },
+    {
+      "question": "What warnings were issued across parts of the Deep South?",
+      "options": [
+        "Heat warnings",
+        "Flash flood and tornado warnings",
+        "Blizzard warnings only",
+        "No warnings"
+      ],
+      "correct_answer": "Flash flood and tornado warnings"
+    },
+    {
+      "question": "How much rain was possible in New York City by Friday morning?",
+      "options": [
+        "Up to 3 inches",
+        "More than a foot",
+        "48 inches",
+        "None"
+      ],
+      "correct_answer": "Up to 3 inches"
+    }
+  ],
+  "background_read": [
+    "Holiday travel brings very large numbers of people onto roads and into airports at the same time, so bad weather can quickly cause long delays. Snow and ice make driving slippery, while heavy rain can flood roads and strong winds can make flying unsafe. Weather warnings tell people where dangerous conditions are expected so they can change plans. When power lines are damaged, homes may lose electricity until repair crews can reach them."
+  ],
+  "Article_Structure": [
+    "LEAD: Snow, rain and wind disrupt Christmas holiday travel across the United States.",
+    "KEY EVENT: Blizzard-like snow strands drivers in the Midwest while storms hit the South.",
+    "  ├─ WHERE: Central Iowa, southern Minnesota, the Gulf Coast, the Great Lakes and the East Coast.",
+    "  └─ WHEN: Wednesday, in the final hours before Christmas Day.",
+    "EVIDENCE: More than 7,000 flights were delayed and Minnesota reported close to 200 crashes.",
+    "OPEN QUESTION: Will heavy rain on Thursday bring flooding from New York to Maine?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Iowa officials",
+      "description": "They advised drivers not to travel on snow-covered roads near Des Moines."
+    },
+    {
+      "perspective": "Forecasters",
+      "description": "They expected rainy, slippery and windy weather from the Gulf Coast to the Great Lakes and along the East Coast."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 12:19:49 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+  "category": "News",
+  "source_word_count": 791,
+  "detail_status": "full"
+}

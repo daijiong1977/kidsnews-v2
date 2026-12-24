@@ -1,0 +1,126 @@
+{
+  "title": "Walmart's Digital Price Tags Raise Questions About Fair Prices",
+  "summary": "As Americans rushed to finish last-minute holiday shopping, some shoppers worried that stores might collect information about them and use it to charge higher prices. A visit to a Walmart Supercenter in Vienna, Virginia, looked at one new tool behind those worries: digital shelf labels.\n\nAt that store, the price label for Fruity Dyno Bites recently went digital. Walmart vice president Brooks Forrest explained that overnight, when stores are closed, a digital label can change to show a new price. He said the labels are simple for workers to look after.\n\nA consumer group called Groundwork Collaborative has accused Walmart of planning to set prices by algorithm, pointing to its patents. Elizabeth Pancotti said the group examined 315 patents and found technology that could connect to a wearable device and look at heart rate or blood sugar.\n\nWalmart disagrees. The company insists the technology is used to lower prices, giving an example of a label changing from $5.90 to $4.97. Critics still want to know what data stores collect, and whether two shoppers could one day see different prices.",
+  "why_it_matters": "Fair prices matter when families shop, because everyone wants to pay a clear and honest price for the same item.",
+  "image_url": "/article_images/news-se4868fc0e8c75a21.webp",
+  "keywords": [
+    {
+      "term": "digital shelf labels",
+      "explanation": "Digital shelf labels are small screens on store shelves that show prices."
+    },
+    {
+      "term": "consumer group",
+      "explanation": "A consumer group works to protect people who buy things."
+    },
+    {
+      "term": "algorithm",
+      "explanation": "An algorithm is a set of steps a computer follows to make a decision."
+    },
+    {
+      "term": "patents",
+      "explanation": "Patents are official rights for new inventions or ideas."
+    },
+    {
+      "term": "wearable device",
+      "explanation": "A wearable device is technology a person wears, like a smart watch."
+    },
+    {
+      "term": "critics",
+      "explanation": "Critics are people who question or disagree with something."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What new tool was looked at in a Walmart Supercenter in Vienna, Virginia?",
+      "options": [
+        "A wearable device",
+        "A shopping cart",
+        "Digital shelf labels",
+        "Paper coupons"
+      ],
+      "correct_answer": "Digital shelf labels"
+    },
+    {
+      "question": "When did Brooks Forrest say a digital label can change to show a new price?",
+      "options": [
+        "While shoppers watch",
+        "Overnight, when stores are closed",
+        "Only on holidays",
+        "At noon"
+      ],
+      "correct_answer": "Overnight, when stores are closed"
+    },
+    {
+      "question": "Which consumer group accused Walmart of planning to set prices by algorithm?",
+      "options": [
+        "The European Commission",
+        "The National Weather Service",
+        "The state patrol",
+        "Groundwork Collaborative"
+      ],
+      "correct_answer": "Groundwork Collaborative"
+    },
+    {
+      "question": "How many patents did Elizabeth Pancotti say the group examined?",
+      "options": [
+        "48",
+        "315",
+        "7,000",
+        "200"
+      ],
+      "correct_answer": "315"
+    },
+    {
+      "question": "What could the technology found in the patents look at?",
+      "options": [
+        "Heart rate or blood sugar",
+        "Flight status",
+        "Snow depth",
+        "Christmas trees"
+      ],
+      "correct_answer": "Heart rate or blood sugar"
+    },
+    {
+      "question": "What example did Walmart give of a label price changing?",
+      "options": [
+        "From $10 to $9",
+        "From $5.90 to $4.97",
+        "From $4.97 to $5.90",
+        "No example was given"
+      ],
+      "correct_answer": "From $5.90 to $4.97"
+    }
+  ],
+  "background_read": [
+    "Digital shelf labels are small screens that can show a new price without workers swapping a paper tag.",
+    "Stores can change prices more easily with these labels, including overnight when stores are closed.",
+    "Some shoppers worry stores might collect information and use it to charge different people different prices, while Walmart says the labels are used to lower prices."
+  ],
+  "Article_Structure": [
+    "WHO: Walmart, shoppers, Groundwork Collaborative and critics",
+    "WHAT: Digital shelf labels raised questions about whether stores could charge different prices",
+    "WHERE: A Walmart Supercenter in Vienna, Virginia",
+    "WHY: Critics want to know what data stores collect, while Walmart says the labels are used to lower prices"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Groundwork Collaborative",
+      "description": "The group accused Walmart of planning to set prices by algorithm and pointed to its patents."
+    },
+    {
+      "perspective": "Walmart",
+      "description": "The company insists the technology is used to lower prices."
+    },
+    {
+      "perspective": "Critics",
+      "description": "Critics want to know what data stores collect and whether two shoppers could one day see different prices."
+    }
+  ],
+  "mined_at": "2026-12-24T11:12:00+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 18:30:32 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
+  "category": "News",
+  "source_word_count": 378,
+  "detail_status": "full"
+}
