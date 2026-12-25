@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-24-science-1",
-      "source": "ScienceDaily Most Popular",
-      "time_ago": "Tue, 22 Dec 2026 08:59:40 EST",
-      "mined_at": "2026-12-24T11:12:00+00:00",
-      "source_published_at": "Tue, 22 Dec 2026 08:59:40 EST",
-      "image_url": "/article_images/science-sd006fb9b3f850cd9.webp",
+      "id": "2026-12-25-science-1",
+      "source": "Space.com",
+      "time_ago": "Thu, 24 Dec 2026 19:08:06 +0000",
+      "mined_at": "2026-12-25T11:12:56+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 19:08:06 +0000",
+      "image_url": "/article_images/science-s06ca25b256c9299a.webp",
       "category": "Science",
-      "title": "Moon Rocks Sealed Since 1972 Hold a Surprising Chemical Clue",
-      "summary": "Apollo 17 samples kept sealed for more than five decades show sulfur unlike Earth's, hinting the early Moon may once have had a thin atmosphere."
+      "title": "A Stuck Pipe Pauses a Christmas Eve Spacewalk",
+      "summary": "Two astronauts began replacing a failed ISS cooling pump on Christmas Eve, but a stuck fluid line forced them to pause and prepare for another spacewalk."
     },
     {
-      "id": "2026-12-24-science-2",
-      "source": "Live Science",
-      "time_ago": "Wed, 23 Dec 2026 17:02:26 +0000",
-      "mined_at": "2026-12-24T11:12:00+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 17:02:26 +0000",
-      "image_url": "/article_images/science-sc0192f2e4a516962.webp",
+      "id": "2026-12-25-science-2",
+      "source": "ScienceDaily Top Technology",
+      "time_ago": "Wed, 23 Dec 2026 12:27:40 EST",
+      "mined_at": "2026-12-25T11:12:56+00:00",
+      "source_published_at": "Wed, 23 Dec 2026 12:27:40 EST",
+      "image_url": "/article_images/science-s01ec22d00ed033c2.webp",
       "category": "Science",
-      "title": "Giant Black Holes in the Early Universe Are Rewriting the Story",
-      "summary": "The James Webb Space Telescope keeps finding black holes that grew surprisingly large surprisingly early, and astronomers are testing new ideas for how they formed."
+      "title": "Ordinary Wood Becomes Clear, Flexible and Strong",
+      "summary": "Swedish researchers used chemistry to turn balsa wood into a transparent, flexible film whose strength for its density rivals aluminum."
     },
     {
-      "id": "2026-12-24-science-3",
-      "source": "Popular Mechanics",
-      "time_ago": "Wed, 23 Dec 2026 20:58:10 +0000",
-      "mined_at": "2026-12-24T11:12:00+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 20:58:10 +0000",
-      "image_url": "/article_images/science-s348fe71be1341a86.webp",
+      "id": "2026-12-25-science-3",
+      "source": "Popular Science",
+      "time_ago": "Thu, 24 Dec 2026 11:07:00 -0500",
+      "mined_at": "2026-12-25T11:12:56+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 11:07:00 -0500",
+      "image_url": "/article_images/science-s246fd98ba5ff2a85.webp",
       "category": "Science",
-      "title": "A California Hospital Built to Keep Working Through a Big Earthquake",
-      "summary": "Loma Linda's hospital sits on sliding base isolators and shock absorbers so it can move up to seven feet in a quake and stay open afterward."
+      "title": "Building Worlds for Animals at the Zoo",
+      "summary": "Habitat specialist Ron Darling uses theatre carpentry skills to build climbing spaces, shelters and nest boxes for animals at Woodland Park Zoo."
     }
   ]
 }

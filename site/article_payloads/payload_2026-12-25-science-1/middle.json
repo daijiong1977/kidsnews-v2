@@ -1,0 +1,121 @@
+{
+  "title": "A Stuck Pipe Pauses a Christmas Eve Spacewalk",
+  "summary": "Two astronauts spent Christmas Eve outside the International Space Station, wrestling with a stubborn piece of plumbing. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began work on Thursday, December 24, to restore the station's full cooling system. Their main job was to replace a failed coolant pump module, but one fluid line refused to let go.\n\nFor about three hours, they tried to free a half-inch quick disconnect from the pump. They used pry bars and other tools, and tried to make an alignment aid called a spool positioning device cooperate. It would not. Mission Control finally told them to move on while engineers on the ground kept troubleshooting. \"We're going to call this and come back to it another day,\" radioed capcom Steven Bowen from Houston.\n\nMenon and Kutryk released two of the failed pump's four fluid lines and three of its five electrical lines. They broke torque on the bolts holding the pump in place, loosened bolts on the replacement pump, and moved a grapple bar into position.\n\nThe trouble began on Monday, December 21, when the B side of the station's two cooling loops unexpectedly shut down. The Expedition 75 crew was safe because the A loop kept working, but they powered down nonessential equipment in several modules as a precaution. Mission Control could not restart the B-side ammonia coolant pump, so replacing the hardware became the plan. NASA says restoring both loops provides critical backup for safe operations.\n\nThursday's spacewalk lasted 6 hours and 20 minutes. Menon mostly rode at the end of the Canadarm2 robotic arm, while Kutryk worked alongside, tethered to the station's backbone truss. A second spacewalk was scheduled for Saturday, December 26, with a third tentatively set for Tuesday, December 29, if needed.",
+  "why_it_matters": "The station needs reliable cooling to protect its crew and equipment. A backup loop gives astronauts time to fix failures safely instead of facing an emergency.",
+  "image_url": "/article_images/science-s06ca25b256c9299a.webp",
+  "keywords": [
+    {
+      "term": "coolant",
+      "explanation": "A liquid that carries heat away to keep machines from getting too hot."
+    },
+    {
+      "term": "quick disconnect",
+      "explanation": "A connector made to join or separate pipes quickly."
+    },
+    {
+      "term": "troubleshooting",
+      "explanation": "Searching for the cause of a problem so it can be fixed."
+    },
+    {
+      "term": "torque",
+      "explanation": "A twisting force, such as the tightness holding a bolt in place."
+    },
+    {
+      "term": "tethered",
+      "explanation": "Tied or clipped to something so you cannot drift away."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What was the astronauts' main job during the spacewalk?",
+      "options": [
+        "To repair a solar panel",
+        "To move the whole station",
+        "To install a new robotic arm",
+        "To replace a failed coolant pump module"
+      ],
+      "correct_answer": "To replace a failed coolant pump module"
+    },
+    {
+      "question": "How long did they try to free the stuck connector?",
+      "options": [
+        "About thirty minutes",
+        "All day and night",
+        "About ten hours",
+        "About three hours"
+      ],
+      "correct_answer": "About three hours"
+    },
+    {
+      "question": "When did the cooling trouble begin?",
+      "options": [
+        "On Saturday, December 26",
+        "On Tuesday, December 29",
+        "On Christmas Day",
+        "On Monday, December 21"
+      ],
+      "correct_answer": "On Monday, December 21"
+    },
+    {
+      "question": "Why was the crew still safe after one loop shut down?",
+      "options": [
+        "The other cooling loop kept working",
+        "They left the station",
+        "The pump restarted itself",
+        "Earth sent a new station"
+      ],
+      "correct_answer": "The other cooling loop kept working"
+    },
+    {
+      "question": "How long did Thursday's spacewalk last?",
+      "options": [
+        "9 hours",
+        "2 hours",
+        "6 hours and 20 minutes",
+        "4 hours and 5 minutes"
+      ],
+      "correct_answer": "6 hours and 20 minutes"
+    },
+    {
+      "question": "Where did Menon mostly work during the spacewalk?",
+      "options": [
+        "Inside a module",
+        "On the ground in Houston",
+        "At the end of the Canadarm2 robotic arm",
+        "On a replacement pump"
+      ],
+      "correct_answer": "At the end of the Canadarm2 robotic arm"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a large spacecraft where astronauts live and work while orbiting Earth.",
+    "Its cooling system moves heat away from equipment, much as a radiator helps cool a car engine.",
+    "Having two cooling loops means one can keep working if the other fails.",
+    "When a pump cannot be restarted from the ground, astronauts may go outside on a spacewalk to replace the hardware."
+  ],
+  "Article_Structure": [
+    "LEAD: Two astronauts try to replace a failed cooling pump outside the station on Christmas Eve.",
+    "KEY EVENT: A fluid line stays stuck after about three hours of work.",
+    "  ├─ WHO: Anil Menon and Joshua Kutryk, guided by Mission Control",
+    "  └─ WHEN: Thursday, December 24, after trouble began on December 21",
+    "EVIDENCE: They freed some lines and loosened bolts, but not the stuck connector.",
+    "OPEN QUESTION: Will the next spacewalks finish the pump replacement?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Mission Control",
+      "description": "It told the astronauts to move on and return to the stuck line another day while engineers kept troubleshooting."
+    },
+    {
+      "perspective": "NASA",
+      "description": "It says restoring both cooling loops provides critical backup for safe operations."
+    }
+  ],
+  "mined_at": "2026-12-25T11:12:56+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 19:08:06 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+  "category": "Science",
+  "source_word_count": 711,
+  "detail_status": "full"
+}

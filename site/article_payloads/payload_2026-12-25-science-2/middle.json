@@ -1,0 +1,117 @@
+{
+  "title": "Ordinary Wood Becomes Clear, Flexible and Strong",
+  "summary": "Wood you can see through sounds like a magic trick, but scientists in Sweden have made it in the laboratory. Researchers at Linköping University found a chemical way to transform wood into a material that is transparent, flexible and remarkably strong. Their findings were published in the journal Advanced Functional Materials.\n\nThe secret is density. Ordinary wood contains a great deal of empty space. If that space can be reduced, the material left behind can become much stronger. Earlier approaches often squeezed wood mechanically. This team instead used chemical treatment alone, with no mechanical compression needed.\n\nThey started with balsa, a lightweight wood used in boats, model aircraft and the cores of wind turbine blades. A series of chemical baths stripped away lignin and hemicellulose, two substances that help hold wood together. That left a cellulose skeleton. The researchers then chemically modified it through a process called succinylation, rinsed it with acetone and water, and let it dry naturally in air. When the liquids evaporated, a transparent cellulose film remained.\n\nFor its density, the film's tensile strength, meaning how well it resists being pulled apart, is comparable to aluminum. It is several times stronger than widely used plastics such as nylon and polypropylene, while also bending and letting light through.\n\nThe work is still basic research, not a factory product. Making it useful on a large scale will require a simpler process that industry can repeat. The team can already make the material thicker and a little bigger, but that takes more work.\n\nStill, the idea is exciting because cellulose is abundant. Researcher Peter Olsén notes that the world has many times more cellulose than fossil-based raw materials. A wood-based material could one day offer a more sustainable alternative to some building materials and plastics.",
+  "why_it_matters": "A strong material made from plentiful cellulose could one day reduce reliance on fossil-based plastics and some building materials. It is promising, but still far from everyday use.",
+  "image_url": "/article_images/science-s01ec22d00ed033c2.webp",
+  "keywords": [
+    {
+      "term": "transparent",
+      "explanation": "Clear enough for light to pass through so you can see through it."
+    },
+    {
+      "term": "density",
+      "explanation": "How much material is packed into a certain amount of space."
+    },
+    {
+      "term": "lignin",
+      "explanation": "A substance in wood that helps hold its fibers together."
+    },
+    {
+      "term": "cellulose",
+      "explanation": "A natural material that forms much of the walls of plant cells."
+    },
+    {
+      "term": "tensile strength",
+      "explanation": "How well a material resists being pulled apart."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did the researchers work?",
+      "options": [
+        "The International Space Station",
+        "Woodland Park Zoo",
+        "Linköping University in Sweden",
+        "A factory in Canada"
+      ],
+      "correct_answer": "Linköping University in Sweden"
+    },
+    {
+      "question": "What kind of wood did they start with?",
+      "options": [
+        "Oak",
+        "Bamboo",
+        "Pine",
+        "Balsa"
+      ],
+      "correct_answer": "Balsa"
+    },
+    {
+      "question": "What did the chemical baths remove?",
+      "options": [
+        "Glass and plastic",
+        "Cellulose and water",
+        "Lignin and hemicellulose",
+        "Aluminum and nylon"
+      ],
+      "correct_answer": "Lignin and hemicellulose"
+    },
+    {
+      "question": "How was this team's method different from earlier approaches?",
+      "options": [
+        "It froze the wood solid",
+        "It painted the wood clear",
+        "It used chemical treatment with no mechanical compression",
+        "It melted the wood"
+      ],
+      "correct_answer": "It used chemical treatment with no mechanical compression"
+    },
+    {
+      "question": "For its density, the film's strength is comparable to what?",
+      "options": [
+        "Paper",
+        "Rubber",
+        "Aluminum",
+        "Cotton"
+      ],
+      "correct_answer": "Aluminum"
+    },
+    {
+      "question": "What must happen before the material is widely useful?",
+      "options": [
+        "The film must stop bending",
+        "Trees must grow faster",
+        "It must become a factory product through a simpler process",
+        "Plastic must be banned"
+      ],
+      "correct_answer": "It must become a factory product through a simpler process"
+    }
+  ],
+  "background_read": [
+    "Wood is made of plant fibers held together by natural substances, with many tiny spaces between them.",
+    "Cellulose is the main building material in those fibers and is found in plants everywhere.",
+    "Scientists study ways to turn abundant plant materials into useful products that may replace some fossil-based plastics.",
+    "A laboratory discovery still needs a simpler, repeatable process before factories can make it at large scale."
+  ],
+  "Article_Structure": [
+    "LEAD: Swedish researchers turn wood into a clear, flexible and strong material.",
+    "KEY EVENT: Chemical treatment removes parts of balsa and leaves a cellulose film.",
+    "  ├─ WHO: Researchers at Linköping University, including Peter Olsén",
+    "  └─ HOW: Chemical baths, succinylation, rinsing and air drying, with no squeezing",
+    "EVIDENCE: For its density, the film rivals aluminum and beats common plastics in tensile strength.",
+    "OPEN QUESTION: Can industry make it simply and at large scale?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Peter Olsén",
+      "description": "He notes that the world has many times more cellulose than fossil-based raw materials."
+    }
+  ],
+  "mined_at": "2026-12-25T11:12:56+00:00",
+  "source_published_at": "Wed, 23 Dec 2026 12:27:40 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+  "category": "Science",
+  "source_word_count": 617,
+  "detail_status": "full"
+}

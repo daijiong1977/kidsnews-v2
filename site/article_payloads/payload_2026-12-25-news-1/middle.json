@@ -1,0 +1,116 @@
+{
+  "title": "Small Fixes Help New York City Handle Heavy Rain",
+  "summary": "New York City spent much of 2026 dealing with water where it did not belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, and the National Weather Service issued 13 flood warnings for the area over the summer.\n\nPart of the problem is age. Parts of the sewer system are more than a century old and were designed to handle about 1.75 inches of rain an hour. Over the summer, storms dropped rain at two inches or more per hour on at least six occasions. On Thanksgiving, more than two inches fell, the most ever recorded on that holiday, and the annual parade was postponed.\n\nWarmer oceans send more moisture into the air, and a warmer atmosphere can hold up to 4 percent more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration. Extreme precipitation in the Northeast is up about 60 percent since the late 1950s, according to a federal report released in 2023.\n\nBigger pipes are the obvious answer, but replacing sewers and streets can cost tens or hundreds of millions of dollars and take years. So the city has added thousands of smaller fixes. At the Jefferson Houses in East Harlem, crews buried storage tanks under a paved yard and covered them with pavers that let rain seep through. In Greenpoint, Brooklyn, volunteers are trained and given rakes to clear storm drains during storms. At some subway entrances, a raised step about six inches high helps keep rainwater from rushing down the stairs.\n\nCities in other places are trying similar ideas, including dozens in China known as sponge cities. New York now recovers from flash floods faster than it did a decade ago, with recent disruptions more localized and short-lived.",
+  "why_it_matters": "Cities everywhere face heavier downpours with aging drainage systems built for a milder climate. New York's experience shows that many small, cheaper fixes can reduce flooding while bigger rebuilding remains slow and expensive.",
+  "image_url": "/article_images/news-s34106ebb9247cddf.webp",
+  "keywords": [
+    {
+      "term": "moisture",
+      "explanation": "Moisture is a small amount of water in the air or on a surface."
+    },
+    {
+      "term": "precipitation",
+      "explanation": "Precipitation is water that falls from clouds, such as rain or snow."
+    },
+    {
+      "term": "pavers",
+      "explanation": "Pavers are flat stones or blocks used to cover the ground."
+    },
+    {
+      "term": "seep",
+      "explanation": "To seep means to flow slowly through small openings."
+    },
+    {
+      "term": "sponge cities",
+      "explanation": "Sponge cities are places designed to soak up rainwater instead of letting it flood streets."
+    },
+    {
+      "term": "localized",
+      "explanation": "Localized means limited to one small area."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many flood warnings did the National Weather Service issue for the area over the summer?",
+      "options": [
+        "60",
+        "Two",
+        "Six",
+        "13"
+      ],
+      "correct_answer": "13"
+    },
+    {
+      "question": "About how much rain an hour were parts of the sewer system designed to handle?",
+      "options": [
+        "About 1.75 inches",
+        "About six inches",
+        "More than two feet",
+        "About 4 inches"
+      ],
+      "correct_answer": "About 1.75 inches"
+    },
+    {
+      "question": "What happened on Thanksgiving?",
+      "options": [
+        "The city replaced all of its sewers",
+        "More than two inches of rain fell, the most ever recorded on that holiday, and the parade was postponed",
+        "The parade was held in sunshine",
+        "Volunteers cleared every storm drain in Brooklyn"
+      ],
+      "correct_answer": "More than two inches of rain fell, the most ever recorded on that holiday, and the parade was postponed"
+    },
+    {
+      "question": "According to the National Oceanic and Atmospheric Administration, how much more water vapor can a warmer atmosphere hold for every degree Fahrenheit?",
+      "options": [
+        "Up to 60 percent",
+        "Up to 4 percent",
+        "Up to 1.75 percent",
+        "Up to 13 percent"
+      ],
+      "correct_answer": "Up to 4 percent"
+    },
+    {
+      "question": "What did crews do at the Jefferson Houses in East Harlem?",
+      "options": [
+        "They built a sponge city",
+        "They buried storage tanks under a paved yard and covered them with pavers that let rain seep through",
+        "They raised every subway entrance",
+        "They handed rakes to volunteers"
+      ],
+      "correct_answer": "They buried storage tanks under a paved yard and covered them with pavers that let rain seep through"
+    },
+    {
+      "question": "How do volunteers in Greenpoint, Brooklyn, help during storms?",
+      "options": [
+        "They hand out umbrellas at parades",
+        "They drive pumps to subway stations",
+        "They measure rainfall for the Weather Service",
+        "They are trained and given rakes to clear storm drains"
+      ],
+      "correct_answer": "They are trained and given rakes to clear storm drains"
+    }
+  ],
+  "background_read": [
+    "A city's sewer system carries rainwater and wastewater away through underground pipes, but older pipes can only move so much water at once.",
+    "When rain falls faster than drains and sewers can handle it, water collects on streets and can rush into low places such as subway stations.",
+    "Warmer air can hold more water vapor, which can feed heavier downpours when storms form.",
+    "Small fixes such as storage tanks, permeable paving, and raised entrances slow rainwater down or keep it out, buying the drainage system time to catch up."
+  ],
+  "Article_Structure": [
+    "LEAD: New York City spent much of 2026 dealing with floodwater in streets and subway stations.",
+    "KEY EVENT: Heavy storms repeatedly dropped rain faster than the old sewer system was designed to handle.",
+    "  ├─ WHERE: Queens, Brooklyn, East Harlem, and Greenpoint",
+    "  └─ WHY: Warmer oceans and air add moisture, and extreme precipitation in the Northeast has risen",
+    "EVIDENCE: Buried storage tanks, permeable pavers, drain-clearing volunteers, and raised subway steps are among thousands of small fixes.",
+    "OPEN QUESTION: Whether small fixes can keep pace as storms grow heavier, given how costly and slow replacing sewers would be."
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-25T11:12:56+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 14:39:49 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+  "category": "News",
+  "source_word_count": 1557,
+  "detail_status": "full"
+}

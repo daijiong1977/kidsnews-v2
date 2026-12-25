@@ -1,0 +1,113 @@
+{
+  "title": "Small Fixes Help New York City in Heavy Rain",
+  "summary": "New York City had many floods in 2026. Streets in Queens and Brooklyn looked like rivers, subway stations flooded, and the National Weather Service gave 13 flood warnings over the summer.\n\nSome sewers are more than a century old. They were built for about 1.75 inches of rain an hour. But storms dropped two inches or more per hour at least six times over the summer. On Thanksgiving, more than two inches fell, the most ever recorded on that holiday, and the annual parade was postponed.\n\nWarmer oceans put more moisture into the air. A warmer atmosphere can hold up to 4 percent more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration.\n\nReplacing sewers can cost a huge amount and take years, so the city added thousands of smaller fixes. Workers buried tanks that store rainwater, volunteers clear storm drains, and some subway entrances have a raised step about six inches high. Now New York recovers from flash floods faster than it did a decade ago.",
+  "why_it_matters": "Heavy rain can flood the streets and subway stations children use to get to school and around their city.",
+  "image_url": "/article_images/news-s34106ebb9247cddf.webp",
+  "keywords": [
+    {
+      "term": "sewers",
+      "explanation": "Sewers are underground pipes that carry away dirty water and rainwater."
+    },
+    {
+      "term": "moisture",
+      "explanation": "Moisture is water held in the air or in something."
+    },
+    {
+      "term": "atmosphere",
+      "explanation": "The atmosphere is the layer of air around Earth."
+    },
+    {
+      "term": "water vapor",
+      "explanation": "Water vapor is water in the form of a gas in the air."
+    },
+    {
+      "term": "storm drains",
+      "explanation": "Storm drains are openings that carry rainwater away from streets."
+    },
+    {
+      "term": "flash floods",
+      "explanation": "Flash floods are floods that happen very quickly after heavy rain."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How many flood warnings did the National Weather Service give over the summer?",
+      "options": [
+        "Four",
+        "Six",
+        "13",
+        "Two"
+      ],
+      "correct_answer": "13"
+    },
+    {
+      "question": "About how much rain an hour were some sewers built for?",
+      "options": [
+        "About four inches",
+        "More than two inches",
+        "About 1.75 inches",
+        "About six inches"
+      ],
+      "correct_answer": "About 1.75 inches"
+    },
+    {
+      "question": "What happened to the annual parade on Thanksgiving?",
+      "options": [
+        "It was postponed",
+        "It moved to Brooklyn",
+        "It was held in a subway station",
+        "It lasted two hours"
+      ],
+      "correct_answer": "It was postponed"
+    },
+    {
+      "question": "According to the article, how much more water vapor can a warmer atmosphere hold for every degree Fahrenheit?",
+      "options": [
+        "Up to 4 percent",
+        "Up to 13 percent",
+        "Up to 2 percent",
+        "Up to 10 percent"
+      ],
+      "correct_answer": "Up to 4 percent"
+    },
+    {
+      "question": "Which small fix helps keep water out of some subway entrances?",
+      "options": [
+        "Taller buildings",
+        "A raised step about six inches high",
+        "A new parade route",
+        "A buried tank under every street"
+      ],
+      "correct_answer": "A raised step about six inches high"
+    },
+    {
+      "question": "How does New York recover from flash floods now compared with a decade ago?",
+      "options": [
+        "At the same speed",
+        "Faster",
+        "More slowly",
+        "It does not recover"
+      ],
+      "correct_answer": "Faster"
+    }
+  ],
+  "background_read": [
+    "Cities use underground pipes and drains to move rainwater away from streets and buildings.",
+    "When rain falls faster than those pipes can carry it, water can back up and flood streets and subway stations.",
+    "Smaller fixes, such as tanks that store rainwater and raised steps at entrances, can help keep water out without replacing every old pipe."
+  ],
+  "Article_Structure": [
+    "WHO: New York City workers, volunteers, and the National Weather Service",
+    "WHAT: The city added thousands of smaller fixes, including buried rainwater tanks, cleared storm drains, and raised subway steps",
+    "WHERE: New York City, including Queens and Brooklyn",
+    "WHY: Old sewers cannot handle heavy storms, and replacing them would cost a huge amount and take years"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-25T11:12:56+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 14:39:49 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+  "category": "News",
+  "source_word_count": 1557,
+  "detail_status": "full"
+}

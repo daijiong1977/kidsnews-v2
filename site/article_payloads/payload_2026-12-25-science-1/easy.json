@@ -1,0 +1,114 @@
+{
+  "title": "A Stuck Pipe Pauses a Spacewalk",
+  "summary": "Two astronauts spent Christmas Eve outside the International Space Station. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk began work on Thursday, December 24. They wanted to bring back the station's full cooling system by replacing a broken coolant pump. But one fluid line would not come free.\n\nFor about three hours, they tried to loosen a half-inch connector. They used pry bars and other tools, but it stayed stuck. Mission Control told them to move on while engineers on the ground kept working on the problem.\n\nThe trouble began on Monday, December 21, when one of the station's two cooling loops shut down. The crew stayed safe because the other loop kept working. NASA says having both loops gives an important backup.\n\nThe spacewalk lasted 6 hours and 20 minutes. Another was planned for Saturday, December 26, with a third on Tuesday, December 29, if needed.",
+  "why_it_matters": "Repairing the station helps keep astronauts safe while they do science that can help people on Earth.",
+  "image_url": "/article_images/science-s06ca25b256c9299a.webp",
+  "keywords": [
+    {
+      "term": "coolant",
+      "explanation": "A liquid or gas that carries heat away to keep something cool."
+    },
+    {
+      "term": "connector",
+      "explanation": "A part that joins two pieces together."
+    },
+    {
+      "term": "pry bars",
+      "explanation": "Strong metal tools used to lift or pull things apart."
+    },
+    {
+      "term": "Mission Control",
+      "explanation": "The team on Earth that guides astronauts during a space mission."
+    },
+    {
+      "term": "cooling loops",
+      "explanation": "Paths that carry coolant around to remove heat."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who went outside the station?",
+      "options": [
+        "The whole crew",
+        "Anil Menon and Joshua Kutryk",
+        "Mission Control",
+        "Two engineers on the ground"
+      ],
+      "correct_answer": "Anil Menon and Joshua Kutryk"
+    },
+    {
+      "question": "What were the astronauts trying to replace?",
+      "options": [
+        "A window",
+        "A broken coolant pump",
+        "A solar panel",
+        "A pry bar"
+      ],
+      "correct_answer": "A broken coolant pump"
+    },
+    {
+      "question": "Why did they stop working on the connector?",
+      "options": [
+        "It stayed stuck after about three hours",
+        "It came free at once",
+        "Their tools broke",
+        "The spacewalk ended early"
+      ],
+      "correct_answer": "It stayed stuck after about three hours"
+    },
+    {
+      "question": "When did one cooling loop shut down?",
+      "options": [
+        "Tuesday, December 29",
+        "Monday, December 21",
+        "Thursday, December 24",
+        "Saturday, December 26"
+      ],
+      "correct_answer": "Monday, December 21"
+    },
+    {
+      "question": "Why did the crew stay safe?",
+      "options": [
+        "Both loops were turned off",
+        "Mission Control repaired the pump",
+        "The other cooling loop kept working",
+        "They returned to Earth"
+      ],
+      "correct_answer": "The other cooling loop kept working"
+    },
+    {
+      "question": "How long did the spacewalk last?",
+      "options": [
+        "6 hours and 20 minutes",
+        "20 minutes",
+        "About three hours",
+        "One full day"
+      ],
+      "correct_answer": "6 hours and 20 minutes"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a large spacecraft where astronauts live and work while it circles Earth.",
+    "Its cooling system moves heat away so the station and its equipment do not get too hot.",
+    "When one part breaks, astronauts may go outside on a spacewalk to repair it while teams on the ground help them."
+  ],
+  "Article_Structure": [
+    "WHO: NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk",
+    "WHAT: They tried to replace a broken coolant pump, but a fluid-line connector stayed stuck",
+    "WHERE: Outside the International Space Station",
+    "WHY: To bring back the station's full cooling system and its backup"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA",
+      "description": "NASA says having both cooling loops gives an important backup."
+    }
+  ],
+  "mined_at": "2026-12-25T11:12:56+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 19:08:06 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+  "category": "Science",
+  "source_word_count": 711,
+  "detail_status": "full"
+}
