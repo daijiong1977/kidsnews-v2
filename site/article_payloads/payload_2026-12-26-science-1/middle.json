@@ -1,0 +1,125 @@
+{
+  "title": "When could aliens first have spotted life on Earth?",
+  "summary": "If aliens have been watching Earth, when could they first have worked out that life is here? Experts say the clues changed over billions of years, and some were much more convincing than others.\n\nDistance is the first problem. Light takes about 27,000 Earth years to travel from our planet to the frontier of our galaxy. Imagine alien astronomers with technology similar to ours on Proxima Centauri b, a super Earth 4.24 light-years away and the closest exoplanet to Earth.\n\nAround 3.7 billion years ago, Earth's earliest ecosystems were in the oceans and made of microbes. Oxygen-producing photosynthesis had not yet evolved, so aliens searching only for free oxygen might have thought Earth was barren. But exoplanet atmosphere specialist Anjali Piette of the University of Birmingham told Live Science they could have guessed at life from methane and carbon dioxide existing together. Methane breaks down over time, so something must keep replacing it. That could be methane-producing organisms, although geological processes could also do it.\n\nClearer signs came around 2.4 billion years ago during the Great Oxidation Event, when oxygen released by photosynthesizing cyanobacteria began building up in the atmosphere over millions of years. Even then, oxygen alone would not prove life, Piette said, because oxygen can accumulate without life and atmospheric chemistry can be complicated. Aliens would need context, checking for other gases such as methane and water vapour.\n\nMuch later, humans added technosignatures, signs of technology. A 2025 study found that powerful radar transmissions used to study asteroids, comets, moons, and planets could be detected up to 12,000 light-years away. SETI Institute researcher Sofia Sheikh said radar signals look different from natural radio emissions because they are concentrated in narrow frequency ranges or short bursts, making them a possible sign of a developed civilization.",
+  "why_it_matters": "Learning which clues reveal life on Earth helps scientists know what to look for on other planets. It also shows that human technology may already be announcing our presence across the galaxy.",
+  "image_url": "/article_images/science-sb97d6fb5003ae5f7.webp",
+  "keywords": [
+    {
+      "term": "exoplanet",
+      "explanation": "A planet that orbits a star outside our solar system."
+    },
+    {
+      "term": "microbes",
+      "explanation": "Living things so small they can only be seen with a microscope."
+    },
+    {
+      "term": "photosynthesis",
+      "explanation": "The process plants and some tiny organisms use to make food from sunlight, water and air, releasing oxygen."
+    },
+    {
+      "term": "cyanobacteria",
+      "explanation": "Tiny bacteria that can photosynthesize and release oxygen into the air."
+    },
+    {
+      "term": "technosignatures",
+      "explanation": "Signs of technology, such as signals, that could show an intelligent civilization exists."
+    },
+    {
+      "term": "water vapour",
+      "explanation": "Water in gas form floating in the air."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How long does light take to travel from Earth to the frontier of our galaxy?",
+      "options": [
+        "About 4.24 years",
+        "About 27,000 Earth years",
+        "About 12,000 years",
+        "About 2.4 billion years"
+      ],
+      "correct_answer": "About 27,000 Earth years"
+    },
+    {
+      "question": "What were Earth's earliest ecosystems made of around 3.7 billion years ago?",
+      "options": [
+        "Microbes in the oceans",
+        "Cyanobacteria mats on beaches",
+        "Large sea animals",
+        "Forests on land"
+      ],
+      "correct_answer": "Microbes in the oceans"
+    },
+    {
+      "question": "Why might methane and carbon dioxide together hint at life, according to Anjali Piette?",
+      "options": [
+        "Methane breaks down, so something must keep replacing it",
+        "Methane glows brightly in telescopes",
+        "Carbon dioxide only comes from animals",
+        "The two gases never occur naturally"
+      ],
+      "correct_answer": "Methane breaks down, so something must keep replacing it"
+    },
+    {
+      "question": "What happened during the Great Oxidation Event around 2.4 billion years ago?",
+      "options": [
+        "Humans began sending radar signals",
+        "Methane disappeared from the air",
+        "Oxygen from cyanobacteria built up in the atmosphere",
+        "Earth's oceans froze over"
+      ],
+      "correct_answer": "Oxygen from cyanobacteria built up in the atmosphere"
+    },
+    {
+      "question": "Why would oxygen alone not prove life exists on a planet?",
+      "options": [
+        "Oxygen can accumulate without life, so other gases must be checked too",
+        "Oxygen cannot be detected from far away",
+        "Oxygen only exists on Earth",
+        "Aliens cannot see oxygen"
+      ],
+      "correct_answer": "Oxygen can accumulate without life, so other gases must be checked too"
+    },
+    {
+      "question": "How far away could human radar transmissions be detected, according to the 2025 study?",
+      "options": [
+        "Up to 27,000 light-years",
+        "Up to 4.24 light-years",
+        "Up to 12,000 light-years",
+        "Only within our solar system"
+      ],
+      "correct_answer": "Up to 12,000 light-years"
+    }
+  ],
+  "background_read": [
+    "Scientists who study planets beyond our solar system look at the gases in a planet's atmosphere for clues about life.",
+    "Some gas mixtures are hard to explain without living things, but natural chemistry can sometimes produce similar signs, so researchers check several gases together.",
+    "Technology can leave its own clues, called technosignatures, such as radio or radar signals that look different from anything nature makes.",
+    "That is why the same planet can look lifeless in one era and clearly alive in another, depending on which clues are present."
+  ],
+  "Article_Structure": [
+    "LEAD: Experts ask when alien watchers could first have worked out that Earth has life.",
+    "KEY EVENT: The clues changed over billions of years, from ocean microbes to human technology.",
+    "  ├─ WHO: Alien astronomers imagined on Proxima Centauri b, the closest exoplanet to Earth",
+    "  └─ WHEN: From around 3.7 billion years ago to today",
+    "EVIDENCE: Methane with carbon dioxide, then oxygen from cyanobacteria, then radar technosignatures.",
+    "OPEN QUESTION: Which gas mixtures truly prove life, rather than natural chemistry?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Anjali Piette on early clues",
+      "description": "She said aliens could have guessed at life from methane and carbon dioxide together, but oxygen alone would not prove life without checking other gases."
+    },
+    {
+      "perspective": "Sofia Sheikh on radar signals",
+      "description": "She said radar signals stand out from natural radio emissions because they are concentrated in narrow frequency ranges or short bursts."
+    }
+  ],
+  "mined_at": "2026-12-26T11:14:16+00:00",
+  "source_published_at": "Sat, 26 Dec 2026 10:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/space/extraterrestrial-life/when-could-aliens-have-first-recognized-life-on-earth",
+  "category": "Science",
+  "source_word_count": 740,
+  "detail_status": "full"
+}

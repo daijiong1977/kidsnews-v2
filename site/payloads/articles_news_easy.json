@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-25-news-1",
-      "source": "NPR World",
-      "time_ago": "Thu, 24 Dec 2026 14:39:49 -0500",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 14:39:49 -0500",
-      "image_url": "/article_images/news-s34106ebb9247cddf.webp",
+      "id": "2026-12-26-news-1",
+      "source": "CBC World",
+      "time_ago": "Thu, 24 Dec 2026 04:00:00 EST",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 04:00:00 EST",
+      "image_url": "/article_images/news-s734de98d31657a7e.webp",
       "category": "News",
-      "title": "Small Fixes Help New York City in Heavy Rain",
-      "summary": "New York City is using buried tanks, drain-clearing volunteers, and raised subway steps to recover faster from heavier rainstorms."
+      "title": "Judge pauses plan to deport Somali refugees",
+      "summary": "A judge has temporarily blocked a U.S. plan to deport about 4,400 Somali refugees after rights groups sued."
     },
     {
-      "id": "2026-12-25-news-2",
-      "source": "NPR World",
-      "time_ago": "Fri, 25 Dec 2026 00:01:00 -0500",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Fri, 25 Dec 2026 00:01:00 -0500",
-      "image_url": "/article_images/news-sb1fdd66ad0c6a3b8.webp",
-      "category": "News",
-      "title": "California Asks Other States to Save Colorado River Water",
-      "summary": "Southern California says it can cover most of a required Colorado River cutback, and it wants all seven river states to save more water."
-    },
-    {
-      "id": "2026-12-25-news-3",
+      "id": "2026-12-26-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Thu, 24 Dec 2026 18:30:03 -0500",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 18:30:03 -0500",
-      "image_url": "/article_images/news-s525684b38179611b.webp",
+      "time_ago": "Fri, 25 Dec 2026 18:20:45 -0500",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Fri, 25 Dec 2026 18:20:45 -0500",
+      "image_url": "/article_images/news-s3b62f911d894b669.webp",
       "category": "News",
-      "title": "A Strange Honey Made With Help From Lanternflies",
-      "summary": "Bees that encounter invasive spotted lanternflies are making a dark, smoky honey that some people love and others cannot stand."
+      "title": "Firefighters sell Christmas trees and help their town",
+      "summary": "A Maryland volunteer fire department held its 42nd Christmas tree sale, raising money and bringing local families together."
+    },
+    {
+      "id": "2026-12-26-news-3",
+      "source": "BBC News",
+      "time_ago": "Fri, 25 Dec 2026 17:42:42 GMT",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Fri, 25 Dec 2026 17:42:42 GMT",
+      "image_url": "/article_images/news-see283bd3c0b367f2.webp",
+      "category": "News",
+      "title": "New Harry Potter TV series delights some fans",
+      "summary": "The first two episodes of the new Harry Potter TV series are out, delighting some fans while critics give mixed reviews."
     }
   ]
 }

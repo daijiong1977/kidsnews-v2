@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-25-science-1",
-      "source": "Space.com",
-      "time_ago": "Thu, 24 Dec 2026 19:08:06 +0000",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 19:08:06 +0000",
-      "image_url": "/article_images/science-s06ca25b256c9299a.webp",
+      "id": "2026-12-26-science-1",
+      "source": "Live Science",
+      "time_ago": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/science-sb97d6fb5003ae5f7.webp",
       "category": "Science",
-      "title": "A Stuck Pipe Pauses a Spacewalk",
-      "summary": "Two astronauts began replacing a broken space station cooling pump on Christmas Eve, but a stuck pipe made them pause."
+      "title": "When Could Aliens First Spot Life on Earth?",
+      "summary": "Aliens might have guessed at early life from gases billions of years ago, but human radar signals are a far clearer sign today."
     },
     {
-      "id": "2026-12-25-science-2",
-      "source": "ScienceDaily Top Technology",
-      "time_ago": "Wed, 23 Dec 2026 12:27:40 EST",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Wed, 23 Dec 2026 12:27:40 EST",
-      "image_url": "/article_images/science-s01ec22d00ed033c2.webp",
+      "id": "2026-12-26-science-2",
+      "source": "ScienceDaily All",
+      "time_ago": "Tue, 22 Dec 2026 13:40:30 EST",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Tue, 22 Dec 2026 13:40:30 EST",
+      "image_url": "/article_images/science-s89bde6ce74700f1b.webp",
       "category": "Science",
-      "title": "Wood That You Can See Through",
-      "summary": "Swedish researchers used chemicals to turn balsa wood into a clear, bendy film that is very strong for its weight."
+      "title": "A Cancer That Spreads From Fish to Fish",
+      "summary": "Scientists found the first known transmissible cancer in freshwater fish, spreading between brown bullhead catfish as living tumor cells pass from one animal to another."
     },
     {
-      "id": "2026-12-25-science-3",
-      "source": "Popular Science",
-      "time_ago": "Thu, 24 Dec 2026 11:07:00 -0500",
-      "mined_at": "2026-12-25T11:12:56+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 11:07:00 -0500",
-      "image_url": "/article_images/science-s246fd98ba5ff2a85.webp",
+      "id": "2026-12-26-science-3",
+      "source": "ScienceDaily All",
+      "time_ago": "Thu, 24 Dec 2026 06:11:57 EST",
+      "mined_at": "2026-12-26T11:14:16+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 06:11:57 EST",
+      "image_url": "/article_images/science-sf8e183d1c065511a.webp",
       "category": "Science",
-      "title": "Building Homes for Zoo Animals",
-      "summary": "Ron Darling uses theatre carpentry skills to build climbing spaces, shelters and nest boxes for animals at Woodland Park Zoo."
+      "title": "Five Minutes With AI Changed Many Minds",
+      "summary": "In a study of 1,730 people, five minutes with an AI chatbot convinced 29 percent to abandon a false belief, especially when they thought it was a human expert."
     }
   ]
 }

@@ -1,0 +1,133 @@
+{
+  "title": "Somali refugees in the U.S. await court decision on deportations",
+  "summary": "Jamal Osman arrived in Minneapolis as a child refugee from Somalia. Now 42 and a city councillor, he says many Somali refugees in the United States are scared after President Donald Trump's administration moved to deport about 4,400 of them.\n\nMinnesota has the largest Somali community in the United States. Osman told CBC News on Tuesday that many people were calling him because they did not know what the future held.\n\nThe people affected entered the United States as vetted refugees but had not yet become permanent residents. On 18 December, Secretary of State Marco Rubio said they presented serious adverse foreign policy consequences. The State Department said that determination allowed the Department of Homeland Security to begin removal operations. The White House said the move would protect Americans from national security and public safety threats, and that the refugees could not be properly screened because of conflict-related challenges in Somalia.\n\nRefugee rights groups rejected that explanation. They said Somali refugees underwent extensive security screenings before arriving. They also argued that many had not received permanent residency, known as a green card, because the administration froze decisions on their applications. Krish O'Mara Vignarajah of Global Refuge called it cruel and indefensible to threaten people over a step she said the administration itself had blocked.\n\nOsman said the community was being used for politics, arguing that people invited and vetted for years should not then be called a threat after building lives in the country.\n\nOn Tuesday, refugee and immigrant rights groups sued in federal court in Massachusetts, calling the policy unlawful and asking for it to be blocked. On Wednesday, a judge issued a temporary stay barring the deportations for now. Ghita Schwarz of the International Refugee Assistance Project, representing the plaintiffs, said the case could affect groups beyond refugees.",
+  "why_it_matters": "The case decides whether people admitted as refugees can be removed before becoming permanent residents, affecting families who have built lives in the United States. It could also affect groups beyond refugees, as one lawyer for the plaintiffs said.",
+  "image_url": "/article_images/news-s734de98d31657a7e.webp",
+  "keywords": [
+    {
+      "term": "refugee",
+      "explanation": "A person who has fled their home country to escape danger and seek safety elsewhere."
+    },
+    {
+      "term": "deport",
+      "explanation": "To force someone to leave a country, usually by government order."
+    },
+    {
+      "term": "vetted",
+      "explanation": "Carefully checked to make sure someone is suitable or safe."
+    },
+    {
+      "term": "permanent residents",
+      "explanation": "People allowed to live in a country permanently without being citizens of it."
+    },
+    {
+      "term": "green card",
+      "explanation": "The card showing that a person may live and work permanently in the United States."
+    },
+    {
+      "term": "temporary stay",
+      "explanation": "A court order that pauses an action for a limited time."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who is Jamal Osman?",
+      "options": [
+        "A Minneapolis city councillor who arrived as a child refugee from Somalia",
+        "The Secretary of State",
+        "The head of Global Refuge",
+        "A federal judge in Massachusetts"
+      ],
+      "correct_answer": "A Minneapolis city councillor who arrived as a child refugee from Somalia"
+    },
+    {
+      "question": "About how many Somali refugees did the administration move to deport?",
+      "options": [
+        "About 4,400",
+        "About 440",
+        "More than a million",
+        "About 42"
+      ],
+      "correct_answer": "About 4,400"
+    },
+    {
+      "question": "Which state has the largest Somali community in the United States?",
+      "options": [
+        "Massachusetts",
+        "Washington",
+        "Minnesota",
+        "Somalia"
+      ],
+      "correct_answer": "Minnesota"
+    },
+    {
+      "question": "What did the White House say the move would do?",
+      "options": [
+        "Move the community to Massachusetts",
+        "Help refugees get green cards faster",
+        "Protect Americans from national security and public safety threats",
+        "End all security screenings"
+      ],
+      "correct_answer": "Protect Americans from national security and public safety threats"
+    },
+    {
+      "question": "What did refugee rights groups argue about green cards?",
+      "options": [
+        "A green card is not needed to stay",
+        "Green cards were given out too quickly",
+        "Nobody had applied for one",
+        "Many had not received one because decisions on applications were frozen"
+      ],
+      "correct_answer": "Many had not received one because decisions on applications were frozen"
+    },
+    {
+      "question": "What did the judge do on Wednesday?",
+      "options": [
+        "Issued a temporary stay barring the deportations for now",
+        "Granted everyone a green card",
+        "Dismissed the case",
+        "Ordered the deportations to begin"
+      ],
+      "correct_answer": "Issued a temporary stay barring the deportations for now"
+    }
+  ],
+  "background_read": [
+    "Refugees are people who leave their home country because of danger and are accepted by another country after checks on who they are.",
+    "In the United States, refugees can later apply to become permanent residents, which gives them a more secure right to stay.",
+    "A deportation, also called removal, is when a government orders someone who is not a citizen to leave the country.",
+    "When people believe a government policy breaks the law, they can ask a court to block it, and a judge can pause it while the case is decided."
+  ],
+  "Article_Structure": [
+    "LEAD: Somali refugees in the United States fear deportation after an administration move",
+    "KEY EVENT: About 4,400 vetted refugees who are not yet permanent residents face removal",
+    "  ├─ WHO: Jamal Osman, refugee rights groups and federal officials",
+    "  └─ WHERE: Minnesota's Somali community, with a court case in Massachusetts",
+    "EVIDENCE: Officials cite security threats while groups cite extensive screening and frozen applications",
+    "OPEN QUESTION: Whether the court will block the policy for good"
+  ],
+  "perspectives": [
+    {
+      "perspective": "The White House",
+      "description": "The move would protect Americans, and the refugees could not be properly screened because of conflict-related challenges in Somalia."
+    },
+    {
+      "perspective": "Refugee rights groups",
+      "description": "Somali refugees underwent extensive security screenings, and many lacked green cards because decisions were frozen."
+    },
+    {
+      "perspective": "Krish O'Mara Vignarajah of Global Refuge",
+      "description": "It is cruel and indefensible to threaten people over a step the administration itself blocked."
+    },
+    {
+      "perspective": "Jamal Osman",
+      "description": "The community is being used for politics, and vetted people who built lives in the country should not be called a threat."
+    }
+  ],
+  "mined_at": "2026-12-26T11:14:16+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 04:00:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
+  "category": "News",
+  "source_word_count": 534,
+  "detail_status": "full"
+}

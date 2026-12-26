@@ -1,0 +1,125 @@
+{
+  "title": "A Cancer That Spreads From Fish to Fish",
+  "summary": "A strange disease in catfish has turned out to be something scientists have almost never seen before: a cancer that can spread from fish to fish.\n\nThe fish are brown bullhead catfish in Lake Memphremagog, which straddles the border between Vermont and Quebec, and in other lakes across New England and Canada. Beginning in 2012, anglers and biologists noticed more and more of them with raised black patches. By 2014, nearly one-third of the fish in the lake showed these marks.\n\nAt first, researchers thought a virus or pollution might be to blame. Brown bullhead are often used as signs of environmental health, so contamination seemed possible. Instead, tests showed the fish had melanoma, a type of skin cancer. That was puzzling, because melanoma is often linked with too much sunlight, and these fish live near the bottom.\n\nSo the team studied the DNA of the tumors. They compared cancer cells with healthy tissue from the affected fish. The result was startling. Tumors from different fish were genetically more similar to one another than they were to the fish they were growing in.\n\nThat means the cancer did not start separately in each animal. Living tumor cells are passing from one fish to another, behaving more like infectious parasites than ordinary tumors. The study, published in the journal Nature, describes the first known transmissible cancer in freshwater fish, and only the fourth known type in the animal kingdom.\n\nScientists still do not know exactly how the cells move. It seems to happen mainly in larger fish of spawning age, when brown bullhead gather closely in shallow water, so direct contact may help. Cells left in lake sediment are another possible route, since these scaleless fish spend much time near the bottom.",
+  "why_it_matters": "This is only the fourth known transmissible cancer in the animal kingdom, so it changes what scientists thought cancer could do. Understanding how it spreads could help protect fish populations in affected lakes.",
+  "image_url": "/article_images/science-s89bde6ce74700f1b.webp",
+  "keywords": [
+    {
+      "term": "melanoma",
+      "explanation": "A type of skin cancer that often starts in cells that give skin its colour."
+    },
+    {
+      "term": "tumors",
+      "explanation": "Lumps formed when cells grow and multiply out of control."
+    },
+    {
+      "term": "genetically",
+      "explanation": "In terms of DNA, the instructions inside cells that are passed from parents to offspring."
+    },
+    {
+      "term": "transmissible",
+      "explanation": "Able to be passed from one living thing to another."
+    },
+    {
+      "term": "spawning",
+      "explanation": "The time when fish lay and fertilize eggs to reproduce."
+    },
+    {
+      "term": "sediment",
+      "explanation": "Mud, sand and other material that settles at the bottom of a lake."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where were the affected brown bullhead catfish found?",
+      "options": [
+        "Only in the ocean near Vermont",
+        "In fish farms across Canada",
+        "In rivers in Quebec City",
+        "In Lake Memphremagog and other lakes in New England and Canada"
+      ],
+      "correct_answer": "In Lake Memphremagog and other lakes in New England and Canada"
+    },
+    {
+      "question": "What did people notice on the fish beginning in 2012?",
+      "options": [
+        "White spots on their tails",
+        "Raised black patches",
+        "Missing fins",
+        "Unusually large eyes"
+      ],
+      "correct_answer": "Raised black patches"
+    },
+    {
+      "question": "What did researchers first think might be causing the disease?",
+      "options": [
+        "A lack of food",
+        "Cold water",
+        "Too much sunlight",
+        "A virus or pollution"
+      ],
+      "correct_answer": "A virus or pollution"
+    },
+    {
+      "question": "Why was melanoma puzzling in these fish?",
+      "options": [
+        "Melanoma only affects humans",
+        "The patches were black, not brown",
+        "Melanoma is often linked with sunlight, but these fish live near the bottom",
+        "The fish are too young for cancer"
+      ],
+      "correct_answer": "Melanoma is often linked with sunlight, but these fish live near the bottom"
+    },
+    {
+      "question": "What did the DNA study of the tumors show?",
+      "options": [
+        "Tumors from different fish were more similar to each other than to their fish",
+        "The fish had identical DNA",
+        "Each tumor matched its own fish exactly",
+        "The tumors contained virus DNA only"
+      ],
+      "correct_answer": "Tumors from different fish were more similar to each other than to their fish"
+    },
+    {
+      "question": "How might the cancer cells move between fish, according to scientists?",
+      "options": [
+        "On the feet of birds",
+        "By direct contact when fish gather, or through cells left in lake sediment",
+        "Through the air above the lake",
+        "Through sunlight"
+      ],
+      "correct_answer": "By direct contact when fish gather, or through cells left in lake sediment"
+    }
+  ],
+  "background_read": [
+    "Cancer normally starts inside one animal's own body when its cells grow out of control, and it does not spread to other animals.",
+    "A transmissible cancer is different: living tumor cells move from one animal to another, behaving more like infectious parasites than ordinary tumors.",
+    "Scientists can test this by comparing the DNA of tumors with the DNA of the animals carrying them, to see whether the tumors match each other or their hosts.",
+    "Brown bullhead catfish are often used as signs of environmental health, which is why pollution was an early suspect in this case."
+  ],
+  "Article_Structure": [
+    "LEAD: A strange catfish disease turns out to be a cancer that spreads from fish to fish.",
+    "KEY EVENT: DNA tests show tumors in different fish match each other, not their hosts.",
+    "  ├─ WHO: Brown bullhead catfish in Lake Memphremagog and other lakes",
+    "  └─ WHEN: Black patches noticed from 2012, affecting nearly one-third of the lake's fish by 2014",
+    "EVIDENCE: The tumors are melanoma, and living tumor cells pass between animals like infectious parasites.",
+    "OPEN QUESTION: Exactly how do the cells move, by contact, sediment, or both?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Researchers' first suspicion",
+      "description": "They first thought a virus or pollution might be to blame, since brown bullhead are often used as signs of environmental health."
+    },
+    {
+      "perspective": "Scientists on how it spreads",
+      "description": "They still do not know exactly how the cells move, but direct contact during spawning gatherings and cells in lake sediment are possible routes."
+    }
+  ],
+  "mined_at": "2026-12-26T11:14:16+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 13:40:30 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+  "category": "Science",
+  "source_word_count": 617,
+  "detail_status": "full"
+}

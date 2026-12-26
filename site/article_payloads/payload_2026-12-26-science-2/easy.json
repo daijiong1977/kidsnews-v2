@@ -1,0 +1,114 @@
+{
+  "title": "A Cancer That Spreads From Fish to Fish",
+  "summary": "Scientists have found a strange disease in catfish: a cancer that can spread from fish to fish. They have almost never seen anything like it.\n\nThe fish are brown bullhead catfish in Lake Memphremagog, on the border between Vermont and Quebec, and in other lakes in New England and Canada. From 2012, people noticed more and more fish with raised black patches. By 2014, nearly one-third of the fish in the lake had these marks.\n\nAt first, researchers thought a virus or pollution might be the cause. Instead, tests showed the fish had melanoma, a type of skin cancer. That was puzzling, because melanoma is often linked with too much sunlight, and these fish live near the bottom of the lake.\n\nThen the team studied the DNA of the tumors. Tumors from different fish were more similar to each other than to the fish they were growing in. So living tumor cells must be passing from one fish to another. It is the first known transmissible cancer in freshwater fish.",
+  "why_it_matters": "It shows you that diseases in animals can spread in surprising ways, so scientists need evidence before they decide on a cause.",
+  "image_url": "/article_images/science-s89bde6ce74700f1b.webp",
+  "keywords": [
+    {
+      "term": "melanoma",
+      "explanation": "Melanoma is a type of skin cancer."
+    },
+    {
+      "term": "tumors",
+      "explanation": "Tumors are growths of cells that can be harmful."
+    },
+    {
+      "term": "DNA",
+      "explanation": "DNA is the material inside cells that carries instructions for how a living thing grows."
+    },
+    {
+      "term": "transmissible",
+      "explanation": "Transmissible means able to pass from one living thing to another."
+    },
+    {
+      "term": "freshwater",
+      "explanation": "Freshwater is water that is not salty, like the water in most lakes."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Which fish were found to have this spreading cancer?",
+      "options": [
+        "Goldfish",
+        "Trout",
+        "Sharks",
+        "Brown bullhead catfish"
+      ],
+      "correct_answer": "Brown bullhead catfish"
+    },
+    {
+      "question": "Lake Memphremagog is on the border between which two places?",
+      "options": [
+        "Florida and Georgia",
+        "California and Oregon",
+        "Vermont and Quebec",
+        "Texas and Mexico"
+      ],
+      "correct_answer": "Vermont and Quebec"
+    },
+    {
+      "question": "What marks did people notice on more and more fish?",
+      "options": [
+        "Raised black patches",
+        "Bright red stripes",
+        "White spots",
+        "Missing fins"
+      ],
+      "correct_answer": "Raised black patches"
+    },
+    {
+      "question": "What did researchers first think might be the cause?",
+      "options": [
+        "Other fish biting them",
+        "Too much food",
+        "A virus or pollution",
+        "Cold water"
+      ],
+      "correct_answer": "A virus or pollution"
+    },
+    {
+      "question": "What did tests show the fish had?",
+      "options": [
+        "A common cold",
+        "A broken bone",
+        "No disease at all",
+        "Melanoma, a type of skin cancer"
+      ],
+      "correct_answer": "Melanoma, a type of skin cancer"
+    },
+    {
+      "question": "Why did the team conclude that living tumor cells pass from fish to fish?",
+      "options": [
+        "The fish swam together every day",
+        "The patches were black",
+        "Tumors from different fish were more similar to each other than to the fish they were growing in",
+        "The fish all lived in one small tank"
+      ],
+      "correct_answer": "Tumors from different fish were more similar to each other than to the fish they were growing in"
+    }
+  ],
+  "background_read": [
+    "Cancer is a disease in which some cells grow in a harmful way and form tumors.",
+    "Usually, a cancer stays in the body where it began, so a cancer that can pass between animals is very unusual.",
+    "Brown bullhead catfish live in freshwater lakes, including places near the bottom."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists studying brown bullhead catfish with raised black patches.",
+    "WHAT: They found melanoma whose living tumor cells pass from one fish to another.",
+    "WHERE: In Lake Memphremagog, on the border between Vermont and Quebec, and in other lakes in New England and Canada.",
+    "WHY: It is the first known transmissible cancer in freshwater fish, and scientists have almost never seen anything like it."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Researchers at first",
+      "description": "They first thought a virus or pollution might be the cause."
+    }
+  ],
+  "mined_at": "2026-12-26T11:14:16+00:00",
+  "source_published_at": "Tue, 22 Dec 2026 13:40:30 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+  "category": "Science",
+  "source_word_count": 617,
+  "detail_status": "full"
+}

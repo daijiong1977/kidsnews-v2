@@ -1,0 +1,126 @@
+{
+  "title": "Judge pauses plan to deport Somali refugees",
+  "summary": "Jamal Osman came to Minneapolis as a child refugee from Somalia. Now 42 and a city councillor, he says many Somali refugees in the United States are scared. President Donald Trump's administration moved to deport about 4,400 of them.\n\nMinnesota has the largest Somali community in the United States. The people affected came as checked refugees but had not yet become permanent residents. The White House said the move would protect Americans and that the refugees could not be properly screened.\n\nRefugee rights groups disagreed. They said the refugees had extensive security checks before arriving, and that many had not received a green card because decisions were frozen.\n\nGroups sued in federal court in Massachusetts, calling the policy unlawful. A judge then issued a temporary stay, barring the deportations for now.",
+  "why_it_matters": "This matters to children because decisions about refugees can affect whether families who came for safety can stay in their new home.",
+  "image_url": "/article_images/news-s734de98d31657a7e.webp",
+  "keywords": [
+    {
+      "term": "refugee",
+      "explanation": "A person who has left their home country to find safety in another country."
+    },
+    {
+      "term": "deport",
+      "explanation": "To force someone to leave a country and return to another country."
+    },
+    {
+      "term": "councillor",
+      "explanation": "A person chosen to help make decisions for a city or town."
+    },
+    {
+      "term": "permanent residents",
+      "explanation": "People who are allowed to live in a country for good, without being citizens yet."
+    },
+    {
+      "term": "green card",
+      "explanation": "A card showing that a person is allowed to live and work permanently in the United States."
+    },
+    {
+      "term": "temporary stay",
+      "explanation": "A judge's order that pauses something for a short time."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did Jamal Osman come to as a child refugee?",
+      "options": [
+        "Massachusetts",
+        "Somalia",
+        "Minneapolis",
+        "Washington, D.C."
+      ],
+      "correct_answer": "Minneapolis"
+    },
+    {
+      "question": "About how many Somali refugees did the administration move to deport?",
+      "options": [
+        "About 400,000",
+        "About seven",
+        "About 4,400",
+        "About 42"
+      ],
+      "correct_answer": "About 4,400"
+    },
+    {
+      "question": "Which state has the largest Somali community in the United States?",
+      "options": [
+        "Massachusetts",
+        "Minnesota",
+        "Somalia",
+        "Maryland"
+      ],
+      "correct_answer": "Minnesota"
+    },
+    {
+      "question": "What did the White House say about the move?",
+      "options": [
+        "It would give everyone a green card.",
+        "A judge had already stopped it forever.",
+        "It would protect Americans and the refugees could not be properly screened.",
+        "The refugees had passed extensive checks."
+      ],
+      "correct_answer": "It would protect Americans and the refugees could not be properly screened."
+    },
+    {
+      "question": "What did refugee rights groups say?",
+      "options": [
+        "Jamal Osman was not scared at all.",
+        "The policy should start at once.",
+        "No refugees lived in Minnesota.",
+        "The refugees had extensive security checks before arriving, and many had not received a green card because decisions were frozen."
+      ],
+      "correct_answer": "The refugees had extensive security checks before arriving, and many had not received a green card because decisions were frozen."
+    },
+    {
+      "question": "What did the judge do?",
+      "options": [
+        "Ordered the deportations to begin",
+        "Moved the case to Minneapolis",
+        "Issued a temporary stay, barring the deportations for now",
+        "Gave out green cards"
+      ],
+      "correct_answer": "Issued a temporary stay, barring the deportations for now"
+    }
+  ],
+  "background_read": [
+    "A refugee is a person who leaves home to find safety in another country.",
+    "After arriving, refugees may need official permission to stay permanently, and a green card is one sign of that permission in the United States.",
+    "When people disagree about a government plan, they can ask a court to decide whether the plan follows the law, and a judge can pause it while the case continues."
+  ],
+  "Article_Structure": [
+    "WHO: Jamal Osman, President Donald Trump's administration, refugee rights groups and a judge",
+    "WHAT: The judge issued a temporary stay barring the deportations for now",
+    "WHERE: Groups sued in federal court in Massachusetts, while Minnesota has the largest Somali community in the United States",
+    "WHY: The groups called the policy unlawful, while the White House said it would protect Americans"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jamal Osman",
+      "description": "He says many Somali refugees in the United States are scared."
+    },
+    {
+      "perspective": "The White House",
+      "description": "It said the move would protect Americans and that the refugees could not be properly screened."
+    },
+    {
+      "perspective": "Refugee rights groups",
+      "description": "They said the refugees had extensive security checks before arriving and many had not received a green card because decisions were frozen."
+    }
+  ],
+  "mined_at": "2026-12-26T11:14:16+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 04:00:00 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184?cmp=rss",
+  "category": "News",
+  "source_word_count": 534,
+  "detail_status": "full"
+}
