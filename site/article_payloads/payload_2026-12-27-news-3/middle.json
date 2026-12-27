@@ -1,0 +1,125 @@
+{
+  "title": "A huge water bill turned one family into rainwater champions",
+  "summary": "A shocking water bill changed one Virginia family's life. Tyrone and Leslie Jarvis opened Go Green Auto Care in Newport News more than 15 years ago. A few years later, their monthly water bill jumped from an average of $50 to about $5,000. A pipe had cracked under the parking lot and caused a big leak. Then a city water department employee jokingly asked whether they were going to catch rain. Tyrone took the idea seriously. Rainwater harvesting means capturing rain for later use instead of letting it wash down storm drains. He built a system that diverted rain from the shop roof into a big indoor tank, with filters, including ultraviolet light, to disinfect the water. When the next big storm came, it worked.\n\nBut there was a problem. Virginia had guidelines for rainwater capture, yet it did not regulate the practice, so cities could decide for themselves. Newport News briefly shut down the shop until it reconnected to the municipal water system, citing public health concerns.\n\nInstead of giving up, Tyrone worked with a state lawmaker on a bill to formalize rainwater-harvesting rules. The law passed unanimously in 2018, although writing and approving the regulations took six more years. Leslie went back to school to study environmental science, and their son Alex now runs the family's nonprofit, the Society for a Secure and Sustainable Water Future.\n\nThe family says capturing rain is a cheap, easy way to save water. It can also keep polluted runoff out of storm drains that lead toward the Chesapeake Bay. One recent project installed a giant rain barrel at a George Mason University greenhouse to help water plants. Back at the shop, rain barrels are sold alongside tires.",
+  "why_it_matters": "The family's story shows how saving rainwater can cut water use and keep polluted runoff out of storm drains. It also shows that new ideas may need clear public-health rules before cities will accept them.",
+  "image_url": "/article_images/news-sf53c9163861c787d.webp",
+  "keywords": [
+    {
+      "term": "Rainwater harvesting",
+      "explanation": "Capturing rain and storing it for later use instead of letting it run into storm drains."
+    },
+    {
+      "term": "ultraviolet",
+      "explanation": "A type of light beyond what human eyes can see; it can be used to kill germs in water."
+    },
+    {
+      "term": "disinfect",
+      "explanation": "To clean something in a way that kills germs that could make people sick."
+    },
+    {
+      "term": "municipal",
+      "explanation": "Belonging to or run by a city or town government."
+    },
+    {
+      "term": "unanimously",
+      "explanation": "With everyone voting or agreeing the same way, and no one against it."
+    },
+    {
+      "term": "runoff",
+      "explanation": "Rainwater that flows over the ground or pavement instead of soaking in, often carrying pollution with it."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How did the Jarvis family's monthly water bill change?",
+      "options": [
+        "It stayed at $50 every month",
+        "It rose by exactly $15",
+        "It jumped from an average of $50 to about $5,000",
+        "It fell from $5,000 to $50"
+      ],
+      "correct_answer": "It jumped from an average of $50 to about $5,000"
+    },
+    {
+      "question": "What caused the huge water bill?",
+      "options": [
+        "The city raised every bill to $5,000",
+        "Rain filled the indoor tank",
+        "The shop washed too many cars",
+        "A cracked pipe under the parking lot caused a big leak"
+      ],
+      "correct_answer": "A cracked pipe under the parking lot caused a big leak"
+    },
+    {
+      "question": "How did Tyrone's system collect and clean rainwater?",
+      "options": [
+        "It caught rain in tires and sold it",
+        "It pumped water from the Chesapeake Bay",
+        "It sent roof rain into a big indoor tank with filters, including ultraviolet light",
+        "It used only a giant rain barrel at a greenhouse"
+      ],
+      "correct_answer": "It sent roof rain into a big indoor tank with filters, including ultraviolet light"
+    },
+    {
+      "question": "Why did Newport News briefly shut down the shop?",
+      "options": [
+        "The parking lot pipe cracked again",
+        "The shop stopped selling tires",
+        "Virginia had already banned all rain barrels",
+        "It cited public health concerns until the shop reconnected to the municipal water system"
+      ],
+      "correct_answer": "It cited public health concerns until the shop reconnected to the municipal water system"
+    },
+    {
+      "question": "What happened to the rainwater-harvesting law Tyrone worked on?",
+      "options": [
+        "It was written by George Mason University",
+        "It failed in 2018",
+        "It applied only to auto shops",
+        "It passed unanimously in 2018, but the regulations took six more years"
+      ],
+      "correct_answer": "It passed unanimously in 2018, but the regulations took six more years"
+    },
+    {
+      "question": "What did one recent family project install, and where?",
+      "options": [
+        "A giant rain barrel at a George Mason University greenhouse",
+        "An ultraviolet lamp at a museum",
+        "A new parking lot in Newport News",
+        "A kinara in Detroit"
+      ],
+      "correct_answer": "A giant rain barrel at a George Mason University greenhouse"
+    }
+  ],
+  "background_read": [
+    "Rainwater harvesting captures rain from roofs and stores it for later use instead of letting it wash into storm drains.",
+    "Filters and disinfection matter because stored rainwater must be kept clean enough for its intended use.",
+    "Rules for rainwater capture help cities protect public health while still allowing people to save water.",
+    "Keeping polluted runoff out of storm drains can also protect nearby rivers and bays that the drains flow toward."
+  ],
+  "Article_Structure": [
+    "LEAD: A shocking water bill changed the Jarvis family's life and work.",
+    "KEY EVENT: After a leaking pipe, Tyrone built a system to capture roof rain in a filtered indoor tank.",
+    "  ├─ WHO: Tyrone and Leslie Jarvis, their son Alex, city officials and a state lawmaker.",
+    "  └─ WHERE: Go Green Auto Care in Newport News, Virginia.",
+    "EVIDENCE: The bill jumped from an average of $50 to about $5,000, and the 2018 law passed unanimously.",
+    "OPEN QUESTION: How widely rainwater capture will spread now that Virginia has formal rules."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The Jarvis family",
+      "description": "They say capturing rain is a cheap, easy way to save water and can keep polluted runoff out of storm drains."
+    },
+    {
+      "perspective": "Newport News",
+      "description": "The city briefly shut down the shop, citing public health concerns, until it reconnected to the municipal water system."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Sat, 26 Dec 2026 05:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+  "category": "News",
+  "source_word_count": 1155,
+  "detail_status": "full"
+}

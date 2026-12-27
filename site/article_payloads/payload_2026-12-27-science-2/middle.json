@@ -1,0 +1,125 @@
+{
+  "title": "This Insect Uses a Tiny Catapult to Flick Away Its Waste",
+  "summary": "For people, gravity does most of the work when we pee. For a tiny insect, physics is trickier. A droplet may not simply fall away, so some bugs need clever ways to put distance between themselves and their waste.\n\nBiophysicist Saad Bhamla of the University of Colorado has studied this problem in cicadas and leafhoppers. His latest subject is the spotted lanternfly, an invasive insect that has become well known on the East Coast over the past decade. Lanternflies feed on phloem sap, a sugar-rich, gooey liquid from plants. Their urine is sticky because of surface tension, which makes it hard to remove.\n\nThat stickiness matters. If the waste coats a lanternfly's body, Bhamla says, fungus can grow. Lanternflies also often feed in large swarms, so dropping waste nearby could foul a neighbor. Instead, adults have a special structure called an anal stylus. Researchers nicknamed it a butt flicker because it works like a tiny catapult.\n\nUsing high-speed cameras in the lab, Bhamla's team watched droplets collect on the stylus and then launch away. The droplets spun more than 500 times a second. Bhamla says any faster and a droplet would shatter, so the insects are operating near a physical limit. Young lanternflies cannot flick with the same force. They use the stylus more like a hinge, squeezing the droplet out as a door closes.\n\nThe study appeared in the journal PNAS Nexus. Virginia Tech fluid dynamicist Anne Staples, who was not involved, says insects can teach scientists about fluids at very small scales. Bhamla suggests those lessons might someday help engineers remove water from smartwatches, microrobots, electronics, or hearing aids.",
+  "why_it_matters": "The finding shows how insects solve fluid problems at very small scales, where stickiness beats gravity. Those lessons might someday help engineers keep smartwatches, microrobots, electronics, or hearing aids dry.",
+  "image_url": "/article_images/science-s65876f571a85644e.webp",
+  "keywords": [
+    {
+      "term": "biophysicist",
+      "explanation": "A biophysicist studies living things using the ideas and tools of physics."
+    },
+    {
+      "term": "phloem sap",
+      "explanation": "Phloem sap is the sugar-rich liquid that moves through plants and that lanternflies feed on."
+    },
+    {
+      "term": "surface tension",
+      "explanation": "Surface tension is the force that makes a liquid's surface act sticky or stretchy."
+    },
+    {
+      "term": "invasive",
+      "explanation": "An invasive species is one that spreads in a new place and can cause harm there."
+    },
+    {
+      "term": "anal stylus",
+      "explanation": "An anal stylus is the special structure lanternflies use to flick waste droplets away."
+    },
+    {
+      "term": "fluid dynamicist",
+      "explanation": "A fluid dynamicist studies how liquids and gases move."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Why is lanternfly urine hard to remove?",
+      "options": [
+        "It is heavier than water",
+        "It is sticky because of surface tension",
+        "It freezes on contact",
+        "It dries into powder"
+      ],
+      "correct_answer": "It is sticky because of surface tension"
+    },
+    {
+      "question": "What do lanternflies feed on?",
+      "options": [
+        "Nectar from flowers only",
+        "Other insects",
+        "Phloem sap from plants",
+        "Tree bark"
+      ],
+      "correct_answer": "Phloem sap from plants"
+    },
+    {
+      "question": "What is the anal stylus nicknamed?",
+      "options": [
+        "A catapult arm",
+        "A droplet spinner",
+        "A hinge",
+        "A butt flicker"
+      ],
+      "correct_answer": "A butt flicker"
+    },
+    {
+      "question": "How fast did the launched droplets spin?",
+      "options": [
+        "More than 500 times a second",
+        "Exactly 5 times a second",
+        "More than 50 times a second",
+        "Once a second"
+      ],
+      "correct_answer": "More than 500 times a second"
+    },
+    {
+      "question": "How do young lanternflies remove droplets?",
+      "options": [
+        "They wait for rain",
+        "They shake their wings",
+        "They flick them faster than adults",
+        "They use the stylus like a hinge, squeezing the droplet out"
+      ],
+      "correct_answer": "They use the stylus like a hinge, squeezing the droplet out"
+    },
+    {
+      "question": "Where did the study appear?",
+      "options": [
+        "Neuron",
+        "A smartwatch manual",
+        "A NASA report",
+        "PNAS Nexus"
+      ],
+      "correct_answer": "PNAS Nexus"
+    }
+  ],
+  "background_read": [
+    "Spotted lanternflies are plant-feeding insects that gather in large groups to drink sugary sap.",
+    "At very small scales, sticky forces like surface tension can matter more than gravity, so tiny droplets do not simply fall away.",
+    "High-speed cameras let scientists slow down movements that happen far too fast for the human eye to follow.",
+    "Studying how insects move fluids may give engineers ideas for keeping tiny devices dry."
+  ],
+  "Article_Structure": [
+    "LEAD: A tiny insect uses a catapult-like structure to flick away sticky waste",
+    "KEY EVENT: Researchers filmed spotted lanternflies launching droplets",
+    "  ├─ WHO: Saad Bhamla's team at the University of Colorado",
+    "  └─ HOW: High-speed cameras in the lab",
+    "EVIDENCE: Droplets spun more than 500 times a second, near a physical limit",
+    "OPEN QUESTION: Whether the lessons can help engineers remove water from tiny devices"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Saad Bhamla",
+      "description": "He says fungus can grow if waste coats a lanternfly, and suggests the lessons might help engineers remove water from small devices."
+    },
+    {
+      "perspective": "Anne Staples",
+      "description": "The Virginia Tech fluid dynamicist, who was not involved, says insects can teach scientists about fluids at very small scales."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Fri, 25 Dec 2026 12:33:44 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+  "category": "Science",
+  "source_word_count": 620,
+  "detail_status": "full"
+}

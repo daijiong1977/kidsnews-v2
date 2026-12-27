@@ -1,0 +1,118 @@
+{
+  "title": "Mapping the Brain Cells That Act Like Conductors",
+  "summary": "Inside the brain, neurons pass messages through tiny junctions called synapses. Each synapse can contain different molecules, depending on the cell it connects with. Scientists still know little about how this variety shapes brain activity.\n\nMIT researchers have now mapped the molecules in synapses that act on parvalbumin interneurons, or PV interneurons. Their paper was published December 9 in the journal Neuron. PV interneurons are few in number but powerful. Researcher Menglong Zeng compares them to a conductor who tells an orchestra which neurons should play, how strongly, and together.\n\nUsing a labeling system, the team found 174 unique proteins in these synapses. Forty-five are linked to autism spectrum disorder. They also found tightly clustered AMPA receptors, which help signals move quickly and accurately. The findings may help researchers design more precise future treatments for brain disorders.",
+  "why_it_matters": "Understanding how brain cells work together could lead to better help for people with brain disorders.",
+  "image_url": "/article_images/science-s1e34e09a5017e9d1.webp",
+  "keywords": [
+    {
+      "term": "neurons",
+      "explanation": "Brain cells that pass messages to one another."
+    },
+    {
+      "term": "synapses",
+      "explanation": "Tiny junctions where one neuron passes a message to another cell."
+    },
+    {
+      "term": "molecules",
+      "explanation": "Very small groups of atoms that make up substances."
+    },
+    {
+      "term": "parvalbumin interneurons",
+      "explanation": "A small but powerful group of brain cells that help control other neurons."
+    },
+    {
+      "term": "proteins",
+      "explanation": "Tiny building blocks that do many jobs inside cells."
+    },
+    {
+      "term": "AMPA receptors",
+      "explanation": "Parts of a cell that receive signals and help them move quickly."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Through what do neurons pass messages?",
+      "options": [
+        "Bones",
+        "Skin",
+        "Blood vessels only",
+        "Tiny junctions called synapses"
+      ],
+      "correct_answer": "Tiny junctions called synapses"
+    },
+    {
+      "question": "Which cells did MIT researchers focus on?",
+      "options": [
+        "Skin cells",
+        "PV interneurons",
+        "Eye cells only",
+        "Muscle cells"
+      ],
+      "correct_answer": "PV interneurons"
+    },
+    {
+      "question": "How does Menglong Zeng compare PV interneurons?",
+      "options": [
+        "To a drum",
+        "To a library",
+        "To a conductor of an orchestra",
+        "To a river"
+      ],
+      "correct_answer": "To a conductor of an orchestra"
+    },
+    {
+      "question": "How many unique proteins did the team find?",
+      "options": [
+        "45",
+        "500",
+        "174",
+        "10"
+      ],
+      "correct_answer": "174"
+    },
+    {
+      "question": "How many proteins are linked to autism spectrum disorder?",
+      "options": [
+        "Forty-five",
+        "174",
+        "Two",
+        "None"
+      ],
+      "correct_answer": "Forty-five"
+    },
+    {
+      "question": "What do AMPA receptors help signals do?",
+      "options": [
+        "Move slowly",
+        "Move quickly and accurately",
+        "Stop completely",
+        "Change color"
+      ],
+      "correct_answer": "Move quickly and accurately"
+    }
+  ],
+  "background_read": [
+    "Neurons are brain cells that pass messages through tiny junctions called synapses.",
+    "PV interneurons are few in number but help control which other neurons are active and how strongly.",
+    "Mapping the molecules in their synapses may help scientists understand brain activity and brain disorders better."
+  ],
+  "Article_Structure": [
+    "WHO: MIT researchers, including Menglong Zeng",
+    "WHAT: They mapped molecules in synapses that act on PV interneurons",
+    "WHERE: Inside the brain, at synapses connected to PV interneurons",
+    "WHY: To learn how synapse variety shapes brain activity and may guide future treatments"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Menglong Zeng",
+      "description": "Zeng compares PV interneurons to a conductor who tells an orchestra which neurons should play, how strongly, and together."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 10:50:00 -0500",
+  "source_name": "MIT News",
+  "source_url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+  "category": "Science",
+  "source_word_count": 1088,
+  "detail_status": "full"
+}

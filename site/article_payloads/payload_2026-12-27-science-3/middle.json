@@ -1,0 +1,125 @@
+{
+  "title": "Mapping the Hidden Wiring of Brain Cells That Act Like Conductors",
+  "summary": "Inside the brain, neurons pass messages through tiny junctions called synapses. Each synapse can contain a different set of molecules, depending on the cell it connects with. Scientists still know little about how that variety shapes brain activity, or how changes might contribute to brain disorders.\n\nMIT researchers at the McGovern Institute for Brain Research have now revealed the molecular makeup of synapses acting on parvalbumin interneurons, often shortened to PV interneurons. Their open-access paper was published December 9 in the journal Neuron. Senior author Guoping Feng says the new method details the unique architecture of synapses and may help explain how their features contribute to neurological disorders.\n\nPV interneurons are few in number but powerful. Researcher Menglong Zeng compares the brain's neurons to a symphony orchestra and PV interneurons to its conductor. They direct which neurons should play, how strongly, and which should play together, mainly by silencing other neurons at the right moments. Problems with these cells have been linked to autism spectrum disorder, schizophrenia, and Alzheimer's disease.\n\nThe team focused on excitatory synapses, which encourage PV interneurons to act. These synapses are hard to study because they are densely mixed into brain tissue. Using a labeling system with biotin to tag proteins, the researchers identified 174 unique proteins in them. Forty-five are encoded by genes linked to autism spectrum disorder.\n\nThey also used expansion revealing, an imaging method that expands tissue samples 16- to 20-fold while keeping molecules intact. That revealed tightly clustered AMPA receptors, which help signals move rapidly and accurately. When researchers weakened that organization, PV interneurons could not properly suppress activity in rodents. The team also found active GABA receptors in some excitatory synapses, a surprising mix that may help researchers design more precise future treatments.",
+  "why_it_matters": "PV interneurons help control brain activity, and problems with them are linked to several disorders. Mapping their synapses in detail may help researchers design more precise future treatments.",
+  "image_url": "/article_images/science-s1e34e09a5017e9d1.webp",
+  "keywords": [
+    {
+      "term": "synapses",
+      "explanation": "Synapses are tiny junctions where neurons pass messages to one another."
+    },
+    {
+      "term": "parvalbumin interneurons",
+      "explanation": "Parvalbumin interneurons are a small group of brain cells that control other neurons' activity."
+    },
+    {
+      "term": "excitatory",
+      "explanation": "Excitatory signals encourage a neuron to become active."
+    },
+    {
+      "term": "biotin",
+      "explanation": "Biotin is a substance the researchers used to tag proteins so they could identify them."
+    },
+    {
+      "term": "AMPA receptors",
+      "explanation": "AMPA receptors are proteins that help signals move rapidly and accurately between neurons."
+    },
+    {
+      "term": "expansion revealing",
+      "explanation": "Expansion revealing is an imaging method that enlarges tissue samples while keeping molecules intact."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What are PV interneurons compared to?",
+      "options": [
+        "A single violin",
+        "The audience",
+        "A symphony orchestra's conductor",
+        "A drum"
+      ],
+      "correct_answer": "A symphony orchestra's conductor"
+    },
+    {
+      "question": "Where was the paper published?",
+      "options": [
+        "Neuron on December 9",
+        "An orchestra program",
+        "A NASA journal",
+        "PNAS Nexus"
+      ],
+      "correct_answer": "Neuron on December 9"
+    },
+    {
+      "question": "How many unique proteins did the team identify?",
+      "options": [
+        "16",
+        "20",
+        "45",
+        "174"
+      ],
+      "correct_answer": "174"
+    },
+    {
+      "question": "How many of those proteins are encoded by genes linked to autism spectrum disorder?",
+      "options": [
+        "45",
+        "9",
+        "174",
+        "None"
+      ],
+      "correct_answer": "45"
+    },
+    {
+      "question": "What does expansion revealing do?",
+      "options": [
+        "Expands tissue samples 16- to 20-fold while keeping molecules intact",
+        "Shrinks tissue samples",
+        "Silences neurons",
+        "Tags proteins with biotin"
+      ],
+      "correct_answer": "Expands tissue samples 16- to 20-fold while keeping molecules intact"
+    },
+    {
+      "question": "What surprising receptors were found in some excitatory synapses?",
+      "options": [
+        "Active GABA receptors",
+        "AMPA receptors only",
+        "No receptors",
+        "Biotin receptors"
+      ],
+      "correct_answer": "Active GABA receptors"
+    }
+  ],
+  "background_read": [
+    "Neurons are brain cells that communicate through electrical and chemical signals at junctions called synapses.",
+    "Interneurons are neurons that connect with other neurons and help control patterns of activity in brain circuits.",
+    "Proteins at a synapse help determine how a signal is received and passed on.",
+    "Mapping those proteins can show researchers where brain signaling may go wrong in disorders."
+  ],
+  "Article_Structure": [
+    "LEAD: MIT researchers mapped the molecular makeup of synapses acting on PV interneurons",
+    "KEY EVENT: A new method revealed 174 unique proteins in excitatory synapses",
+    "  ├─ WHO: Researchers at the McGovern Institute for Brain Research",
+    "  └─ WHEN: Paper published December 9 in Neuron",
+    "EVIDENCE: Tightly clustered AMPA receptors help signals move rapidly and accurately",
+    "OPEN QUESTION: How these features contribute to neurological disorders and future treatments"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Guoping Feng",
+      "description": "The senior author says the method details the unique architecture of synapses and may help explain how their features contribute to neurological disorders."
+    },
+    {
+      "perspective": "Menglong Zeng",
+      "description": "He compares the brain's neurons to a symphony orchestra and PV interneurons to its conductor."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Thu, 24 Dec 2026 10:50:00 -0500",
+  "source_name": "MIT News",
+  "source_url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+  "category": "Science",
+  "source_word_count": 1088,
+  "detail_status": "full"
+}

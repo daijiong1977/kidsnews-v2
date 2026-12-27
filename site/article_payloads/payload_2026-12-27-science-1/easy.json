@@ -1,0 +1,114 @@
+{
+  "title": "Astronauts Go Outside to Fix the Space Station's Cooling System",
+  "summary": "Two astronauts are going outside the International Space Station on Sunday, December 27, to keep fixing its cooling system. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk are set to start at 7:30 a.m. Eastern Time. Their spacewalk should last about six and a half hours.\n\nThis is their second spacewalk in a series. On Christmas Eve, December 24, they started removing a broken coolant pump. But a clamp on one fluid line would not come free. Engineers in Houston have planned several fixes. One idea is to take apart a handle that may be blocking the clamp.\n\nIf a fix works, they will disconnect two of four fluid lines, move the broken pump to storage, and, if time allows, install a replacement. NASA says the crew is safe and another cooling loop, Loop A, works normally. If work remains, NASA will plan a third spacewalk.",
+  "why_it_matters": "Fixing equipment in space shows why careful teamwork matters when something you depend on breaks.",
+  "image_url": "/article_images/science-s97d726ea5917d131.webp",
+  "keywords": [
+    {
+      "term": "cooling system",
+      "explanation": "Equipment that moves heat away so machines and people do not get too hot."
+    },
+    {
+      "term": "spacewalk",
+      "explanation": "Work done by an astronaut outside a spacecraft while wearing a spacesuit."
+    },
+    {
+      "term": "coolant pump",
+      "explanation": "A machine that pushes cooling fluid through pipes."
+    },
+    {
+      "term": "clamp",
+      "explanation": "A tool or part that holds something tightly in place."
+    },
+    {
+      "term": "fluid line",
+      "explanation": "A pipe or tube that carries liquid from one place to another."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who is going outside the station on Sunday, December 27?",
+      "options": [
+        "The whole crew",
+        "Two engineers in Houston",
+        "No one yet",
+        "Anil Menon and Joshua Kutryk"
+      ],
+      "correct_answer": "Anil Menon and Joshua Kutryk"
+    },
+    {
+      "question": "How long should the spacewalk last?",
+      "options": [
+        "All day",
+        "About six and a half hours",
+        "Two days",
+        "About one hour"
+      ],
+      "correct_answer": "About six and a half hours"
+    },
+    {
+      "question": "What problem stopped the first repair from finishing?",
+      "options": [
+        "A missing spacesuit",
+        "A clamp on a fluid line would not come free",
+        "Bad weather",
+        "Loop A stopped working"
+      ],
+      "correct_answer": "A clamp on a fluid line would not come free"
+    },
+    {
+      "question": "What may the astronauts do if a fix works?",
+      "options": [
+        "Move the broken pump to storage",
+        "Build a new station",
+        "Turn off Loop A",
+        "Leave the station"
+      ],
+      "correct_answer": "Move the broken pump to storage"
+    },
+    {
+      "question": "What does NASA say about the crew?",
+      "options": [
+        "They must leave at once",
+        "They are sleeping",
+        "They cannot talk to Houston",
+        "They are safe"
+      ],
+      "correct_answer": "They are safe"
+    },
+    {
+      "question": "What will NASA plan if work remains?",
+      "options": [
+        "A third spacewalk",
+        "A trip to the Moon",
+        "Nothing at all",
+        "A party"
+      ],
+      "correct_answer": "A third spacewalk"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a large spacecraft where astronauts live and work while it circles Earth.",
+    "Its cooling system carries extra heat away so equipment and the crew stay safe.",
+    "A broken coolant pump must be removed and replaced, but a stuck clamp is making the repair hard."
+  ],
+  "Article_Structure": [
+    "WHO: NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk",
+    "WHAT: They will continue removing a broken coolant pump during a spacewalk",
+    "WHERE: Outside the International Space Station",
+    "WHY: To fix the station's cooling system after a clamp would not come free"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA",
+      "description": "NASA says the crew is safe and Loop A works normally, and it will plan a third spacewalk if work remains."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Sun, 27 Dec 2026 11:00:00 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+  "category": "Science",
+  "source_word_count": 572,
+  "detail_status": "full"
+}

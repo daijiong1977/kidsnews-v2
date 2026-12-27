@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-26-news-1",
-      "source": "CBC World",
-      "time_ago": "Thu, 24 Dec 2026 04:00:00 EST",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 04:00:00 EST",
-      "image_url": "/article_images/news-s734de98d31657a7e.webp",
+      "id": "2026-12-27-news-1",
+      "source": "NPR World",
+      "time_ago": "Sat, 26 Dec 2026 18:30:51 -0500",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Sat, 26 Dec 2026 18:30:51 -0500",
+      "image_url": "/article_images/news-sa587cbcdea53402e.webp",
       "category": "News",
-      "title": "Somali refugees in the U.S. await court decision on deportations",
-      "summary": "Somali community leaders and refugee groups are challenging a U.S. plan to deport about 4,400 Somali refugees, which a judge has temporarily blocked."
+      "title": "A nor'easter could slow the trip home after Christmas",
+      "summary": "Forecasters expect heavy rain, strong winds and some inland snow as millions travel home after the holidays."
     },
     {
-      "id": "2026-12-26-news-2",
+      "id": "2026-12-27-news-2",
       "source": "PBS NewsHour",
-      "time_ago": "Fri, 25 Dec 2026 18:20:45 -0500",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Fri, 25 Dec 2026 18:20:45 -0500",
-      "image_url": "/article_images/news-s3b62f911d894b669.webp",
+      "time_ago": "Sat, 26 Dec 2026 17:35:30 -0500",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Sat, 26 Dec 2026 17:35:30 -0500",
+      "image_url": "/article_images/news-s1612fa1182359329.webp",
       "category": "News",
-      "title": "Fire station Christmas tree sale brings a community together",
-      "summary": "A Maryland volunteer fire department's 42nd annual Christmas tree sale raises tens of thousands of dollars while connecting firefighters with local families."
+      "title": "Kwanzaa turns 60, with public celebrations in many cities",
+      "summary": "Kwanzaa, founded 60 years ago, is being celebrated publicly in Detroit, New York and other cities this week."
     },
     {
-      "id": "2026-12-26-news-3",
-      "source": "BBC News",
-      "time_ago": "Fri, 25 Dec 2026 17:42:42 GMT",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Fri, 25 Dec 2026 17:42:42 GMT",
-      "image_url": "/article_images/news-see283bd3c0b367f2.webp",
+      "id": "2026-12-27-news-3",
+      "source": "NPR World",
+      "time_ago": "Sat, 26 Dec 2026 05:00:00 -0500",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Sat, 26 Dec 2026 05:00:00 -0500",
+      "image_url": "/article_images/news-sf53c9163861c787d.webp",
       "category": "News",
-      "title": "Harry Potter TV series delights some fans, divides critics",
-      "summary": "The first two episodes of the new Harry Potter series are out, with fans praising extra book details and critics giving mixed reviews."
+      "title": "A huge water bill turned one family into rainwater champions",
+      "summary": "After a leak sent their shop's water bill soaring, a Virginia family built a rain-capture system and helped change state law."
     }
   ]
 }

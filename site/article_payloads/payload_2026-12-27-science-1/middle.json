@@ -1,0 +1,125 @@
+{
+  "title": "Astronauts Head Outside the Space Station to Fix Its Cooling System",
+  "summary": "Two astronauts are heading outside the International Space Station on Sunday, December 27, to continue repairing its cooling system. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk are scheduled to begin at 7:30 a.m. Eastern Time. Their spacewalk is expected to last about six and a half hours, and NASA coverage begins earlier that morning.\n\nThis is the second in a series of U.S. spacewalks for the pair. On Christmas Eve, December 24, they began disconnecting a failed coolant pump. The work hit a snag when a clamp on one fluid line would not come free. That stubborn part is called a spool positioning device.\n\nEngineers at NASA's Johnson Space Center in Houston have prepared several possible fixes. One idea is to take apart a bail handle that may be blocking the clamp's removal. NASA describes the bail handle as a pivoted lever that helps engage, lock, or release pressurized fluid lines. Think of it as a handle that gives astronauts extra leverage, like a wrench helping turn a tight bolt.\n\nIf a fix works, Menon and Kutryk will finish disconnecting two of four quick-disconnect fluid lines attached to the coolant pump module. The module sits on the port side of the station's truss, its backbone-like structure. They will move the failed unit to temporary storage. If time permits, they will install a replacement, secure it with bolts, and connect its fluid lines and electrical cables.\n\nNASA says the crew is safe and the station is stable, with a second cooling loop, Loop A, working normally. Restoring both loops would provide important backup. If tasks remain, NASA will schedule a third spacewalk. This outing will be Menon's seventh, Kutryk's fourth, and the 288th supporting the station.",
+  "why_it_matters": "Restoring both cooling loops would give the station an important backup, helping keep the crew safe and its equipment working. The repair also shows how engineers on Earth and astronauts in orbit solve unexpected hardware problems together.",
+  "image_url": "/article_images/science-s97d726ea5917d131.webp",
+  "keywords": [
+    {
+      "term": "coolant",
+      "explanation": "A coolant is a fluid that carries heat away to keep equipment from getting too hot."
+    },
+    {
+      "term": "spool positioning device",
+      "explanation": "A spool positioning device is the clamp-like part that would not come free from a fluid line."
+    },
+    {
+      "term": "bail handle",
+      "explanation": "A bail handle is a pivoted lever that helps lock or release pressurized fluid lines."
+    },
+    {
+      "term": "truss",
+      "explanation": "A truss is a strong framework, here the backbone-like structure of the space station."
+    },
+    {
+      "term": "quick-disconnect",
+      "explanation": "Quick-disconnect lines are fluid connections designed to be separated and rejoined."
+    },
+    {
+      "term": "leverage",
+      "explanation": "Leverage is extra turning force gained by using a handle or tool."
+    }
+  ],
+  "questions": [
+    {
+      "question": "When are Menon and Kutryk scheduled to begin their spacewalk?",
+      "options": [
+        "7:30 p.m. on December 27",
+        "7:30 a.m. Eastern Time on December 27",
+        "Noon on December 24",
+        "Early on December 9"
+      ],
+      "correct_answer": "7:30 a.m. Eastern Time on December 27"
+    },
+    {
+      "question": "What problem did the pair hit on Christmas Eve?",
+      "options": [
+        "Their radios stopped working",
+        "A clamp on one fluid line would not come free",
+        "A bolt floated away",
+        "A solar panel would not unfold"
+      ],
+      "correct_answer": "A clamp on one fluid line would not come free"
+    },
+    {
+      "question": "What is the stubborn part called?",
+      "options": [
+        "A spool positioning device",
+        "A bail handle",
+        "A truss",
+        "Loop A"
+      ],
+      "correct_answer": "A spool positioning device"
+    },
+    {
+      "question": "What might engineers have the astronauts take apart?",
+      "options": [
+        "The station's backbone",
+        "An electrical cable",
+        "A replacement pump",
+        "A bail handle that may be blocking the clamp"
+      ],
+      "correct_answer": "A bail handle that may be blocking the clamp"
+    },
+    {
+      "question": "How many quick-disconnect fluid lines would they finish disconnecting if a fix works?",
+      "options": [
+        "Three of six",
+        "One of two",
+        "Two of four",
+        "Four of four"
+      ],
+      "correct_answer": "Two of four"
+    },
+    {
+      "question": "What does NASA say about the crew and the station?",
+      "options": [
+        "The crew is safe and the station is stable, with Loop A working normally",
+        "A third spacewalk is already finished",
+        "The crew must leave at once",
+        "Both cooling loops have failed"
+      ],
+      "correct_answer": "The crew is safe and the station is stable, with Loop A working normally"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a crewed laboratory orbiting Earth, where astronauts live and work for long periods.",
+    "Its cooling system moves fluid through loops to carry away heat made by equipment and people on board.",
+    "A spacewalk lets astronauts in protective suits work outside the station to repair or replace parts that cannot be reached from inside.",
+    "Having more than one cooling loop gives the station a backup if part of the system fails."
+  ],
+  "Article_Structure": [
+    "LEAD: Two astronauts spacewalk on December 27 to continue fixing the station's cooling system",
+    "KEY EVENT: A second spacewalk after a clamp stuck during the first attempt",
+    "  ├─ WHO: Anil Menon and Joshua Kutryk",
+    "  └─ WHEN: Starting 7:30 a.m. Eastern Time, lasting about six and a half hours",
+    "EVIDENCE: Engineers prepared fixes, including taking apart a bail handle",
+    "OPEN QUESTION: Whether a fix works and a replacement can be installed, or a third spacewalk is needed"
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA",
+      "description": "NASA says the crew is safe and the station is stable, with Loop A working normally, and it will schedule a third spacewalk if tasks remain."
+    },
+    {
+      "perspective": "Engineers at Johnson Space Center",
+      "description": "They have prepared several possible fixes, including taking apart a bail handle that may block the clamp."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Sun, 27 Dec 2026 11:00:00 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+  "category": "Science",
+  "source_word_count": 572,
+  "detail_status": "full"
+}

@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-26-science-1",
-      "source": "Live Science",
-      "time_ago": "Sat, 26 Dec 2026 10:00:00 +0000",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Sat, 26 Dec 2026 10:00:00 +0000",
-      "image_url": "/article_images/science-sb97d6fb5003ae5f7.webp",
+      "id": "2026-12-27-science-1",
+      "source": "Space.com",
+      "time_ago": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Sun, 27 Dec 2026 11:00:00 +0000",
+      "image_url": "/article_images/science-s97d726ea5917d131.webp",
       "category": "Science",
-      "title": "When Could Aliens First Spot Life on Earth?",
-      "summary": "Aliens might have guessed at early life from gases billions of years ago, but human radar signals are a far clearer sign today."
+      "title": "Astronauts Go Outside to Fix the Space Station's Cooling System",
+      "summary": "Two astronauts will spacewalk on December 27 to finish removing a failed ISS coolant pump and, if time allows, install its replacement."
     },
     {
-      "id": "2026-12-26-science-2",
-      "source": "ScienceDaily All",
-      "time_ago": "Tue, 22 Dec 2026 13:40:30 EST",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Tue, 22 Dec 2026 13:40:30 EST",
-      "image_url": "/article_images/science-s89bde6ce74700f1b.webp",
+      "id": "2026-12-27-science-2",
+      "source": "NPR World",
+      "time_ago": "Fri, 25 Dec 2026 12:33:44 -0500",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Fri, 25 Dec 2026 12:33:44 -0500",
+      "image_url": "/article_images/science-s65876f571a85644e.webp",
       "category": "Science",
-      "title": "A Cancer That Spreads From Fish to Fish",
-      "summary": "Scientists found the first known transmissible cancer in freshwater fish, spreading between brown bullhead catfish as living tumor cells pass from one animal to another."
+      "title": "This Insect Flicks Away Its Waste Like a Tiny Catapult",
+      "summary": "Spotted lanternflies catapult sticky waste droplets with a special structure, spinning them more than 500 times a second."
     },
     {
-      "id": "2026-12-26-science-3",
-      "source": "ScienceDaily All",
-      "time_ago": "Thu, 24 Dec 2026 06:11:57 EST",
-      "mined_at": "2026-12-26T11:14:16+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 06:11:57 EST",
-      "image_url": "/article_images/science-sf8e183d1c065511a.webp",
+      "id": "2026-12-27-science-3",
+      "source": "MIT News",
+      "time_ago": "Thu, 24 Dec 2026 10:50:00 -0500",
+      "mined_at": "2026-12-27T11:22:49+00:00",
+      "source_published_at": "Thu, 24 Dec 2026 10:50:00 -0500",
+      "image_url": "/article_images/science-s1e34e09a5017e9d1.webp",
       "category": "Science",
-      "title": "Five Minutes With AI Changed Many Minds",
-      "summary": "In a study of 1,730 people, five minutes with an AI chatbot convinced 29 percent to abandon a false belief, especially when they thought it was a human expert."
+      "title": "Mapping the Brain Cells That Act Like Conductors",
+      "summary": "MIT researchers mapped 174 proteins in key brain synapses and found tightly packed receptors that help conductor-like neurons control activity."
     }
   ]
 }

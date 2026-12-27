@@ -1,0 +1,121 @@
+{
+  "title": "A Sandworm-Inspired Robot That Studies Soil",
+  "summary": "A robot inspired by the giant sandworms in “Dune” can burrow through sand and study the soil as it moves. Researchers at ETH Zurich in Switzerland developed the worm-like probe. Its reveal was timed for the cinema release of “Dune: Part 3” on December 18, but the machine has a serious job. It could help engineers investigate ground in places where ordinary drilling is difficult.\n\nBuildings, bridges, and roads depend on what lies beneath them, researcher Simone Alber explained in a university video. Soil can have complex properties, so engineers need to know what is underground before they build or repair structures. Traditional site investigations often need large drilling equipment. That equipment can be hard to use near existing buildings, in tight spaces, or offshore.\n\nThe prototype moves with two mechanical anchors. One anchor grips the surrounding soil while the other helps push the probe forward. Then they switch roles. Repeating that pattern gradually moves the device deeper, a little like inching through sand. Sensors measure the forces created as the anchors grip and push. Those measurements can show how the soil behaves mechanically and help researchers describe underground conditions.\n\nAlber said the team is not only making a probe that can move through soil, but one that can understand it. Offshore, smaller vessels might deploy several probes at different locations instead of relying on one large, expensive vessel and heavy drilling equipment. For now, the sandworm-inspired machine is still an experimental prototype shown burrowing through dense sand in a laboratory. More development and testing are needed before it can be used for practical site investigations.",
+  "why_it_matters": "Knowing what lies underground helps engineers build safer buildings, bridges, and roads. A smaller probe could make those checks possible in tight or offshore places where large drilling equipment is hard to use.",
+  "image_url": "/article_images/fun-sc5d132db026bb9f6.webp",
+  "keywords": [
+    {
+      "term": "burrow",
+      "explanation": "To dig a tunnel or hole through the ground."
+    },
+    {
+      "term": "probe",
+      "explanation": "A tool or device used to explore or measure something."
+    },
+    {
+      "term": "offshore",
+      "explanation": "In the sea, away from the land."
+    },
+    {
+      "term": "prototype",
+      "explanation": "A first test version of a machine or product."
+    },
+    {
+      "term": "anchors",
+      "explanation": "Parts that grip something firmly to hold a device in place."
+    },
+    {
+      "term": "Sensors",
+      "explanation": "Devices that detect and measure things such as force or movement."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where was the worm-like probe developed?",
+      "options": [
+        "At a film studio",
+        "On an offshore vessel",
+        "In a museum",
+        "At ETH Zurich in Switzerland"
+      ],
+      "correct_answer": "At ETH Zurich in Switzerland"
+    },
+    {
+      "question": "When was the probe's reveal timed for?",
+      "options": [
+        "The cinema release of “Dune: Part 3” on December 18",
+        "The opening of a new bridge",
+        "A university graduation",
+        "The launch of a research ship"
+      ],
+      "correct_answer": "The cinema release of “Dune: Part 3” on December 18"
+    },
+    {
+      "question": "Why do engineers need to know what is underground?",
+      "options": [
+        "Soil always looks the same",
+        "Buildings, bridges, and roads depend on what lies beneath them",
+        "Sandworms live under roads",
+        "Drilling machines are too quiet"
+      ],
+      "correct_answer": "Buildings, bridges, and roads depend on what lies beneath them"
+    },
+    {
+      "question": "How does the prototype move?",
+      "options": [
+        "It rolls on large wheels",
+        "It floats through water",
+        "Two mechanical anchors take turns gripping and pushing",
+        "It is pulled by a cable"
+      ],
+      "correct_answer": "Two mechanical anchors take turns gripping and pushing"
+    },
+    {
+      "question": "What do the sensors measure?",
+      "options": [
+        "The temperature of the air",
+        "The forces created as the anchors grip and push",
+        "The colour of the sand",
+        "The speed of passing trains"
+      ],
+      "correct_answer": "The forces created as the anchors grip and push"
+    },
+    {
+      "question": "What is the machine's status for now?",
+      "options": [
+        "A replacement for all drilling equipment",
+        "A finished tool used on every building site",
+        "A toy sold with cinema tickets",
+        "An experimental prototype that needs more development and testing"
+      ],
+      "correct_answer": "An experimental prototype that needs more development and testing"
+    }
+  ],
+  "background_read": [
+    "Before people build on land or in the sea, engineers study the soil and rock below the surface to learn whether the ground can support a structure.",
+    "This checking is called a site investigation, and it often uses drilling equipment to reach underground layers and test how they behave.",
+    "Drilling can be difficult where space is tight, buildings are already nearby, or the work is offshore.",
+    "A small device that can move through soil while measuring it could reach places that large drilling machines cannot easily reach."
+  ],
+  "Article_Structure": [
+    "LEAD: A sandworm-inspired robot can burrow through sand and study soil as it moves.",
+    "KEY EVENT: ETH Zurich researchers revealed the worm-like probe alongside the cinema release of “Dune: Part 3”.",
+    "  ├─ WHO: Researchers at ETH Zurich, including Simone Alber",
+    "  └─ WHY: To investigate ground where ordinary drilling is difficult",
+    "HOW IT WORKS: Two anchors alternate gripping and pushing while sensors measure the forces.",
+    "OPEN QUESTION: Whether more development and testing will make it practical for real site investigations."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Researcher Simone Alber",
+      "description": "Alber explained that buildings, bridges, and roads depend on what lies beneath them, and said the team is making a probe that can not only move through soil but also understand it."
+    }
+  ],
+  "mined_at": "2026-12-27T11:22:49+00:00",
+  "source_published_at": "Fri, 25 Dec 2026 17:00:00 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+  "category": "Fun",
+  "source_word_count": 641,
+  "detail_status": "full"
+}
