@@ -1,0 +1,129 @@
+{
+  "title": "U.S. Says It Struck Targets in Havana, Cuba",
+  "summary": "President Donald Trump said on Monday that the United States had launched military strikes on Cuba. He said the strikes were meant to eliminate what he described as Cuba's drone and missile program, which he said could threaten the United States. The report noted that it was not clear whether Cuba has such a program, and that American military officials had not publicly highlighted a military threat from Cuba during Trump's time in office.\n\nTrump announced the action on social media early Monday. He said a military facility and a naval shipyard in the Port of Havana had been destroyed, and that Cuba had been building attack drones there. The Pentagon said American F-35 fighter jets carried out what it called precision strikes on a naval shipyard in Havana. The administration used the term precision strikes to indicate that it considered the attack less extensive than major combat operations.\n\nCuba's capital, Havana, was described as calm early Monday, with no visible military presence. After an initial silence from Cuban officials, Cuba's Ministry of Communications called the attack a violation of international law and posted, \"We demand respect for Cuban sovereignty.\" Trump and Defense Secretary Pete Hegseth warned Cuba's leaders against retaliation. Secretary of State Marco Rubio said the targeted drone program was a threat to United States national security.\n\nThe Federal Aviation Administration banned United States airlines from Cuban airspace from the early hours of Monday until the afternoon because of risks linked to ongoing military activity. The strikes followed months of threats and tighter economic pressure on Cuba, including sanctions and an oil blockade that the report said had worsened energy problems and made nationwide blackouts more common. Top congressional Democrats had spent the weekend warning against attacking the island.",
+  "why_it_matters": "A strike by one country on another can raise the risk of retaliation and a wider conflict. It also affects travel and daily life, including flights and energy supplies.",
+  "image_url": "/article_images/news-s9d5780c03db75f44.webp",
+  "keywords": [
+    {
+      "term": "naval shipyard",
+      "explanation": "A place where navy ships are built or repaired."
+    },
+    {
+      "term": "precision strikes",
+      "explanation": "Attacks aimed carefully at specific targets."
+    },
+    {
+      "term": "sovereignty",
+      "explanation": "A country's right to govern itself without outside control."
+    },
+    {
+      "term": "retaliation",
+      "explanation": "Striking back after being attacked."
+    },
+    {
+      "term": "sanctions",
+      "explanation": "Penalties, often limits on trade, used to pressure a country."
+    },
+    {
+      "term": "oil blockade",
+      "explanation": "Stopping oil from reaching a place."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did President Donald Trump say the strikes were meant to eliminate?",
+      "options": [
+        "Cuba's airlines",
+        "Cuba's blackouts",
+        "Havana's port",
+        "Cuba's drone and missile program"
+      ],
+      "correct_answer": "Cuba's drone and missile program"
+    },
+    {
+      "question": "What did the Pentagon say carried out the precision strikes?",
+      "options": [
+        "Ships",
+        "Missiles from Cuba",
+        "Attack drones",
+        "American F-35 fighter jets"
+      ],
+      "correct_answer": "American F-35 fighter jets"
+    },
+    {
+      "question": "How was Havana described early Monday?",
+      "options": [
+        "Calm, with no visible military presence",
+        "Without electricity everywhere",
+        "Closed to all visitors",
+        "Crowded with soldiers"
+      ],
+      "correct_answer": "Calm, with no visible military presence"
+    },
+    {
+      "question": "What did Cuba's Ministry of Communications call the attack?",
+      "options": [
+        "A national security threat",
+        "A precision strike",
+        "A violation of international law",
+        "A warning"
+      ],
+      "correct_answer": "A violation of international law"
+    },
+    {
+      "question": "What did the Federal Aviation Administration ban until Monday afternoon?",
+      "options": [
+        "Ships from the Port of Havana",
+        "Flights inside the United States",
+        "United States airlines from Cuban airspace",
+        "Social media posts"
+      ],
+      "correct_answer": "United States airlines from Cuban airspace"
+    },
+    {
+      "question": "What had happened in the months before the strikes?",
+      "options": [
+        "Top congressional Democrats supported an attack",
+        "Cuban airlines expanded service",
+        "Cuba and the United States signed a peace deal",
+        "Threats and tighter economic pressure, including sanctions and an oil blockade"
+      ],
+      "correct_answer": "Threats and tighter economic pressure, including sanctions and an oil blockade"
+    }
+  ],
+  "background_read": [
+    "Havana is the capital of Cuba, an island country near the United States, and a naval shipyard there is a place where navy ships are built or repaired.",
+    "Attack drones and missiles are weapons, and countries that fear such weapons may try to destroy the places where they are made.",
+    "Sovereignty means a country has the right to rule itself, so attacks on another country's territory can raise questions under international law.",
+    "Before the strikes, the United States had already been putting economic pressure on Cuba through sanctions and an oil blockade."
+  ],
+  "Article_Structure": [
+    "LEAD: Trump said the United States struck Cuba over a claimed drone and missile program.",
+    "KEY EVENT: F-35 jets hit a naval shipyard in Havana.",
+    "  ├─ WHO: President Donald Trump, the Pentagon, and Cuban officials",
+    "  └─ WHEN: Early Monday",
+    "EVIDENCE: Havana was calm, Cuba protested, and U.S. airlines were banned from Cuban airspace.",
+    "OPEN QUESTION: It was not clear whether Cuba has the drone and missile program Trump described."
+  ],
+  "perspectives": [
+    {
+      "perspective": "President Donald Trump and Secretary of State Marco Rubio",
+      "description": "They said Cuba's drone program threatened United States security."
+    },
+    {
+      "perspective": "Cuba's Ministry of Communications",
+      "description": "It called the attack a violation of international law and demanded respect for Cuban sovereignty."
+    },
+    {
+      "perspective": "Top congressional Democrats",
+      "description": "They had spent the weekend warning against attacking the island."
+    }
+  ],
+  "mined_at": "2026-12-28T11:19:43+00:00",
+  "source_published_at": "Mon, 28 Dec 2026 03:35:41 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+  "category": "News",
+  "source_word_count": 772,
+  "detail_status": "full"
+}

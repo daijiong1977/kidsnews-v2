@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-27-science-1",
+      "id": "2026-12-28-science-1",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Sun, 27 Dec 2026 10:58:36 EST",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Sun, 27 Dec 2026 10:58:36 EST",
+      "image_url": "/article_images/science-sdccc29cba80c6cac.webp",
+      "category": "Science",
+      "title": "The Mummy's Curse May Be Germs, Not Magic",
+      "summary": "Researchers found microbial growth and poor safety guidance in 128 online listings for mummified remains, and want stronger rules."
+    },
+    {
+      "id": "2026-12-28-science-2",
+      "source": "Live Science",
+      "time_ago": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Mon, 28 Dec 2026 10:00:00 +0000",
+      "image_url": "/article_images/science-s0dfe6fe1879922ff.webp",
+      "category": "Science",
+      "title": "Why Time Seems to Speed Up as We Grow Older",
+      "summary": "New events, memory boundaries, time cells, and dopamine may help explain why time feels faster with age."
+    },
+    {
+      "id": "2026-12-28-science-3",
       "source": "Space.com",
-      "time_ago": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Sun, 27 Dec 2026 11:00:00 +0000",
-      "image_url": "/article_images/science-s97d726ea5917d131.webp",
+      "time_ago": "Sun, 27 Dec 2026 13:00:00 +0000",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Sun, 27 Dec 2026 13:00:00 +0000",
+      "image_url": "/article_images/science-s13af23f3ede08cb4.webp",
       "category": "Science",
-      "title": "Astronauts Go Outside to Fix the Space Station's Cooling System",
-      "summary": "Two astronauts will spacewalk on December 27 to finish removing a failed ISS coolant pump and, if time allows, install its replacement."
-    },
-    {
-      "id": "2026-12-27-science-2",
-      "source": "NPR World",
-      "time_ago": "Fri, 25 Dec 2026 12:33:44 -0500",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Fri, 25 Dec 2026 12:33:44 -0500",
-      "image_url": "/article_images/science-s65876f571a85644e.webp",
-      "category": "Science",
-      "title": "This Insect Flicks Away Its Waste Like a Tiny Catapult",
-      "summary": "Spotted lanternflies catapult sticky waste droplets with a special structure, spinning them more than 500 times a second."
-    },
-    {
-      "id": "2026-12-27-science-3",
-      "source": "MIT News",
-      "time_ago": "Thu, 24 Dec 2026 10:50:00 -0500",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Thu, 24 Dec 2026 10:50:00 -0500",
-      "image_url": "/article_images/science-s1e34e09a5017e9d1.webp",
-      "category": "Science",
-      "title": "Mapping the Brain Cells That Act Like Conductors",
-      "summary": "MIT researchers mapped 174 proteins in key brain synapses and found tightly packed receptors that help conductor-like neurons control activity."
+      "title": "Six Favorite Space Photos of 2026 Show the Sky at Its Best",
+      "summary": "Six favorite 2026 astrophotos show Earthshine on the moon, northern lights from a Dreamliner, solar loops, and a Blood Moon eclipse."
     }
   ]
 }

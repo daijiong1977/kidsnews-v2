@@ -1,0 +1,125 @@
+{
+  "title": "Astronauts Swap a Giant Pump Outside the Space Station",
+  "summary": "Canadian astronaut Joshua Kutryk went back outside the International Space Station on Sunday for his fourth spacewalk. Just three days earlier, on Christmas Eve, he had spent much of the day trying to repair the station's cooling system. This time, working with NASA astronaut Anil Menon, he finished a major part of the job.\n\nThe pair removed a faulty pump that weighed about 350 kilograms. Then they bolted a spare pump into place. That spare had been delivered to the station 17 years ago and had been waiting for the moment it was needed. The spacewalk lasted just over six hours and extended Kutryk's Canadian record for total time spent walking in space, a record he had set on Thursday.\n\nThe repair began after one of the station's two external cooling loops unexpectedly shut down on Monday. The system uses ammonia to carry heat away from equipment inside the station to radiators outside, which release the heat into space. NASA said the crew was safe and the other cooling loop was working normally, but fixing both loops would give the station an important backup.\n\nThe first attempt hit a snag: a stuck clamp kept the astronauts from disconnecting an ammonia line. Canadian astronaut David Saint-Jacques said teams on Earth worked for two days over the Christmas holidays to find a solution. On Sunday, the line finally came free.\n\nA Canadian-built robotic arm called Canadarm2 helped move the broken pump, which Saint-Jacques described as the size of two refrigerators, to temporary storage. Menon, positioned at the end of the arm, helped guide the spare into place. Kutryk then connected its five electrical cables. The astronauts worked so quickly that Mission Control asked them to pause briefly to catch up.",
+  "why_it_matters": "The cooling system protects equipment and helps keep the station working safely. A backup loop matters because the crew depends on the station's systems every day.",
+  "image_url": "/article_images/news-sdd6db1ee242fd83d.webp",
+  "keywords": [
+    {
+      "term": "spacewalk",
+      "explanation": "Work done by an astronaut outside a spacecraft."
+    },
+    {
+      "term": "faulty",
+      "explanation": "Not working correctly."
+    },
+    {
+      "term": "cooling loops",
+      "explanation": "Systems that move fluid around to carry heat away."
+    },
+    {
+      "term": "ammonia",
+      "explanation": "A chemical used here to carry heat away from equipment."
+    },
+    {
+      "term": "radiators",
+      "explanation": "Panels that release heat into space."
+    },
+    {
+      "term": "clamp",
+      "explanation": "A device that holds things tightly together."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who worked with Joshua Kutryk on the Sunday spacewalk?",
+      "options": [
+        "David Saint-Jacques",
+        "Anil Menon",
+        "Canadarm2",
+        "Mission Control"
+      ],
+      "correct_answer": "Anil Menon"
+    },
+    {
+      "question": "How much did the faulty pump weigh?",
+      "options": [
+        "About 350 kilograms",
+        "About six kilograms",
+        "About two kilograms",
+        "About 17 kilograms"
+      ],
+      "correct_answer": "About 350 kilograms"
+    },
+    {
+      "question": "How long had the spare pump been at the station?",
+      "options": [
+        "17 years",
+        "Six hours",
+        "Two days",
+        "Three days"
+      ],
+      "correct_answer": "17 years"
+    },
+    {
+      "question": "Why did the repair begin?",
+      "options": [
+        "A refrigerator stopped working",
+        "The robotic arm broke",
+        "A cooling loop shut down on Monday",
+        "The crew ran out of cables"
+      ],
+      "correct_answer": "A cooling loop shut down on Monday"
+    },
+    {
+      "question": "What stopped the first repair attempt?",
+      "options": [
+        "A stuck clamp on an ammonia line",
+        "Bad weather on Earth",
+        "A broken robotic arm",
+        "A missing spare pump"
+      ],
+      "correct_answer": "A stuck clamp on an ammonia line"
+    },
+    {
+      "question": "What helped move the broken pump to temporary storage?",
+      "options": [
+        "A spare pump",
+        "Five electrical cables",
+        "A radiator",
+        "Canadarm2, a Canadian-built robotic arm"
+      ],
+      "correct_answer": "Canadarm2, a Canadian-built robotic arm"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a home and laboratory in orbit where astronauts live and work.",
+    "Equipment inside the station makes heat, so cooling loops use ammonia to carry that heat to radiators outside, which release it into space.",
+    "A spacewalk lets astronauts repair or replace parts outside the station, sometimes with help from a robotic arm.",
+    "Having two working cooling loops matters because one can serve as a backup if the other shuts down."
+  ],
+  "Article_Structure": [
+    "LEAD: Kutryk returned outside the station on Sunday to finish a cooling repair.",
+    "KEY EVENT: He and Menon replaced a faulty pump with a spare.",
+    "  ├─ WHO: Joshua Kutryk and Anil Menon",
+    "  └─ WHEN: Sunday, after a Christmas Eve attempt",
+    "EVIDENCE: The spacewalk lasted just over six hours and Canadarm2 helped move the pump.",
+    "OPEN QUESTION: Fixing both cooling loops would give the station an important backup."
+  ],
+  "perspectives": [
+    {
+      "perspective": "NASA",
+      "description": "NASA said the crew was safe and the other cooling loop was working normally."
+    },
+    {
+      "perspective": "David Saint-Jacques",
+      "description": "He said teams on Earth worked over the Christmas holidays to solve the stuck-clamp problem and described the broken pump as the size of two refrigerators."
+    }
+  ],
+  "mined_at": "2026-12-28T11:19:43+00:00",
+  "source_published_at": "Sun, 27 Dec 2026 21:16:33 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss",
+  "category": "News",
+  "source_word_count": 522,
+  "detail_status": "full"
+}

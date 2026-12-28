@@ -1,0 +1,118 @@
+{
+  "title": "Astronauts Swap a Giant Pump Outside the Space Station",
+  "summary": "Canadian astronaut Joshua Kutryk went outside the International Space Station again on Sunday for his fourth spacewalk. Three days earlier, on Christmas Eve, he had tried to repair the station's cooling system. This time, working with NASA astronaut Anil Menon, he finished a major part of the job.\n\nThe pair removed a broken pump that weighed about 350 kilograms. Then they bolted a spare pump into place. That spare had been delivered to the station 17 years ago and had waited until it was needed. The spacewalk lasted just over six hours and extended Kutryk's Canadian record for total time walking in space.\n\nThe repair began after one of the station's two outside cooling loops shut down on Monday. The system uses ammonia to carry heat away from equipment inside to radiators outside. NASA said the crew was safe and the other loop worked normally.\n\nA stuck clamp stopped the first attempt. Teams on Earth worked for two days to find a solution. A robotic arm called Canadarm2 helped move the broken pump, described as the size of two refrigerators.",
+  "why_it_matters": "Fixing the station helps astronauts stay safe while they do science that can teach us about Earth and space.",
+  "image_url": "/article_images/news-sdd6db1ee242fd83d.webp",
+  "keywords": [
+    {
+      "explanation": "Work done by an astronaut outside a spacecraft.",
+      "term": "spacewalk"
+    },
+    {
+      "explanation": "An extra part kept ready in case it is needed.",
+      "term": "spare"
+    },
+    {
+      "explanation": "Paths that carry heat away to keep equipment from getting too hot.",
+      "term": "cooling loops"
+    },
+    {
+      "explanation": "A chemical used here to carry heat away from equipment.",
+      "term": "ammonia"
+    },
+    {
+      "explanation": "Panels that release heat into space.",
+      "term": "radiators"
+    },
+    {
+      "explanation": "A tool or part that holds something tightly in place.",
+      "term": "clamp"
+    }
+  ],
+  "questions": [
+    {
+      "correct_answer": "Joshua Kutryk",
+      "options": [
+        "Ursula von der Leyen",
+        "Aleksandar Vucic",
+        "Marco Rubio",
+        "Joshua Kutryk"
+      ],
+      "question": "Who went outside the International Space Station with Anil Menon?"
+    },
+    {
+      "correct_answer": "A broken pump",
+      "options": [
+        "A broken pump",
+        "A food container",
+        "A window",
+        "A solar panel"
+      ],
+      "question": "What did the pair remove and replace?"
+    },
+    {
+      "correct_answer": "About 350 kilograms",
+      "options": [
+        "About 350 kilograms",
+        "About 17 kilograms",
+        "About 3,500 kilograms",
+        "About 35 kilograms"
+      ],
+      "question": "About how much did the broken pump weigh?"
+    },
+    {
+      "correct_answer": "17 years",
+      "options": [
+        "17 years",
+        "Three days",
+        "Two days",
+        "Six hours"
+      ],
+      "question": "How long had the spare pump waited at the station?"
+    },
+    {
+      "correct_answer": "A stuck clamp",
+      "options": [
+        "A storm on Earth",
+        "A stuck clamp",
+        "A missing spacesuit",
+        "An empty battery"
+      ],
+      "question": "What stopped the first repair attempt?"
+    },
+    {
+      "correct_answer": "A robotic arm called Canadarm2",
+      "options": [
+        "The cooling loop",
+        "A small rocket",
+        "A crane on Earth",
+        "A robotic arm called Canadarm2"
+      ],
+      "question": "What helped move the broken pump?"
+    }
+  ],
+  "background_read": [
+    "The International Space Station is a home and laboratory orbiting Earth, where astronauts live and do experiments.",
+    "Its cooling system moves heat from equipment inside to radiators outside, a bit like keeping a computer from overheating.",
+    "When part of that system stops working, astronauts may need to go outside on a spacewalk to repair or replace it."
+  ],
+  "Article_Structure": [
+    "WHO: Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon",
+    "WHAT: They removed a broken pump and bolted a spare pump into place during a spacewalk",
+    "WHERE: Outside the International Space Station",
+    "WHY: One of the station's outside cooling loops had shut down"
+  ],
+  "perspectives": [
+    {
+      "description": "NASA said the crew was safe and the other cooling loop worked normally.",
+      "perspective": "NASA"
+    }
+  ],
+  "mined_at": "2026-12-28T11:19:43+00:00",
+  "source_published_at": "Sun, 27 Dec 2026 21:16:33 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss",
+  "category": "News",
+  "source_word_count": 522,
+  "detail_status": "full"
+}

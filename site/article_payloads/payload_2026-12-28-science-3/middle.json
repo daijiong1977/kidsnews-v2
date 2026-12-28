@@ -1,0 +1,118 @@
+{
+  "title": "Six Favorite Space Photos of 2026 Show the Sky at Its Best",
+  "summary": "A new collection celebrates six favorite astrophotos of 2026 shared by readers and contributors, showing eclipses, glowing nebulas, and auroras.\n\nAstrophotographer Zachary Cooper captured a composite view of the first quarter moon over Yorba Linda, California, on the night of March 25. The moon's night side is not completely dark. Sunlight reflecting off Earth's oceans and clouds slightly illuminates it, a phenomenon called Earthshine. But that gentle glow is far dimmer than the sunlit side, so both cannot be captured properly in one photograph. Cooper used an 80-millimeter refractor telescope and an astronomy camera. He combined 15 exposures of 5 milliseconds each for the sunlit side, then stacked 10 exposures of 5 seconds for the night side, before merging them into one detailed lunar portrait.\n\nNext comes a view from the cockpit of a Boeing 787 Dreamliner cruising at 37,000 feet. Pilot Matt Melnyk captured the northern lights on September 22 during a flight from Calgary, Canada, to London in the United Kingdom. Northern lights occur when energy from solar wind accelerates electrons toward Earth's polar regions. There they collide with gases in the upper atmosphere and produce light. Vivid green auroras dance below the stars, competing with the glowing controls in front of the pilot's seat.\n\nMark Johnston photographed a coronal loop arcade in the sun's atmosphere from his back garden in Scottsdale, Arizona, on August 21, using a refractor telescope with hydrogen-alpha equipment. Coronal loops are vast arcs of super hot plasma around curving lines of the sun's magnetic field. His image is a single frame from more than two hours of observations.\n\nTharuman Gnanamoorthy took a seven-hour road trip across Malaysia to photograph the March 3 Blood Moon total lunar eclipse over the South China Sea.",
+  "why_it_matters": "These photographs turn complex sky science into images anyone can appreciate. They also show how patient observation and clever technique can reveal details the eye alone would miss.",
+  "image_url": "/article_images/science-s13af23f3ede08cb4.webp",
+  "keywords": [
+    {
+      "term": "astrophotos",
+      "explanation": "Photographs of objects and events in the sky, such as the moon, stars, and auroras."
+    },
+    {
+      "term": "composite",
+      "explanation": "Made by combining several separate parts or images into one."
+    },
+    {
+      "term": "Earthshine",
+      "explanation": "Sunlight reflected from Earth that faintly lights the moon's dark side."
+    },
+    {
+      "term": "refractor",
+      "explanation": "A type of telescope that uses lenses to gather and focus light."
+    },
+    {
+      "term": "auroras",
+      "explanation": "Colored lights in the sky caused by charged particles colliding with gases high in the atmosphere."
+    },
+    {
+      "term": "coronal",
+      "explanation": "Relating to the corona, the sun's outer atmosphere."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Why did Zachary Cooper combine different exposures for his moon photograph?",
+      "options": [
+        "The sunlit side and the Earthshine-lit night side differ too much in brightness for one photograph",
+        "His camera could only take one exposure per night",
+        "He wanted to add auroras to the image",
+        "The moon moved behind clouds"
+      ],
+      "correct_answer": "The sunlit side and the Earthshine-lit night side differ too much in brightness for one photograph"
+    },
+    {
+      "question": "What causes Earthshine?",
+      "options": [
+        "Light from city streets",
+        "Auroras above the poles",
+        "Sunlight reflecting off Earth's oceans and clouds",
+        "The moon producing its own light"
+      ],
+      "correct_answer": "Sunlight reflecting off Earth's oceans and clouds"
+    },
+    {
+      "question": "Where was Matt Melnyk when he captured the northern lights?",
+      "options": [
+        "On a road trip across Malaysia",
+        "In a back garden in Arizona",
+        "At an observatory in California",
+        "In the cockpit of a Boeing 787 Dreamliner"
+      ],
+      "correct_answer": "In the cockpit of a Boeing 787 Dreamliner"
+    },
+    {
+      "question": "How do northern lights occur, according to the article?",
+      "options": [
+        "Airplane controls shine into the sky",
+        "Moonlight reflects off snow",
+        "Clouds glow green at high altitude",
+        "Solar wind energy accelerates electrons that collide with gases in the upper atmosphere"
+      ],
+      "correct_answer": "Solar wind energy accelerates electrons that collide with gases in the upper atmosphere"
+    },
+    {
+      "question": "What are coronal loops?",
+      "options": [
+        "Vast arcs of super hot plasma around curving lines of the sun's magnetic field",
+        "Telescope parts used for focusing",
+        "Rings around the moon",
+        "Paths taken by airplanes"
+      ],
+      "correct_answer": "Vast arcs of super hot plasma around curving lines of the sun's magnetic field"
+    },
+    {
+      "question": "What did Tharuman Gnanamoorthy travel across Malaysia to photograph?",
+      "options": [
+        "The northern lights from an airplane",
+        "The first quarter moon",
+        "A coronal loop arcade",
+        "The March 3 Blood Moon total lunar eclipse"
+      ],
+      "correct_answer": "The March 3 Blood Moon total lunar eclipse"
+    }
+  ],
+  "background_read": [
+    "Astrophotography uses cameras and telescopes to capture sky events that are often too faint, bright, or brief for a single ordinary photograph.",
+    "Photographers may combine or stack many exposures so both bright and dim details can appear in one image.",
+    "Auroras form when energy from solar wind sends electrons toward Earth's polar regions, where they collide with gases in the upper atmosphere and produce light.",
+    "Eclipses, the moon's Earthshine, and loops of hot plasma in the sun's atmosphere each require careful timing, equipment, and location."
+  ],
+  "Article_Structure": [
+    "LEAD: A collection celebrates favorite astrophotos showing eclipses, nebulas, and auroras",
+    "KEY EVENT: Photographers capture difficult sky scenes from very different places",
+    "  ├─ MOON: Zachary Cooper merges exposures to show both the sunlit side and Earthshine",
+    "  ├─ AURORA: Matt Melnyk photographs northern lights from an airplane cockpit",
+    "  ├─ SUN: Mark Johnston records a coronal loop arcade from his back garden",
+    "  └─ ECLIPSE: Tharuman Gnanamoorthy travels across Malaysia for a Blood Moon eclipse",
+    "EVIDENCE: Telescopes, stacked exposures, and long observation sessions make faint details visible",
+    "OPEN QUESTION: Which techniques best balance bright and dim features in a single sky image"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-28T11:19:43+00:00",
+  "source_published_at": "Sun, 27 Dec 2026 13:00:00 +0000",
+  "source_name": "Space.com",
+  "source_url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
+  "category": "Science",
+  "source_word_count": 643,
+  "detail_status": "full"
+}

@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-27-news-1",
-      "source": "NPR World",
-      "time_ago": "Sat, 26 Dec 2026 18:30:51 -0500",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Sat, 26 Dec 2026 18:30:51 -0500",
-      "image_url": "/article_images/news-sa587cbcdea53402e.webp",
-      "category": "News",
-      "title": "A big coastal storm may slow trips home after Christmas",
-      "summary": "A powerful coastal storm may bring flooding rain, strong winds and inland snow during busy holiday travel."
-    },
-    {
-      "id": "2026-12-27-news-2",
+      "id": "2026-12-28-news-1",
       "source": "PBS NewsHour",
-      "time_ago": "Sat, 26 Dec 2026 17:35:30 -0500",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Sat, 26 Dec 2026 17:35:30 -0500",
-      "image_url": "/article_images/news-s1612fa1182359329.webp",
+      "time_ago": "Mon, 28 Dec 2026 03:35:41 -0500",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Mon, 28 Dec 2026 03:35:41 -0500",
+      "image_url": "/article_images/news-s9d5780c03db75f44.webp",
       "category": "News",
-      "title": "Kwanzaa turns 60 with celebrations in many cities",
-      "summary": "Kwanzaa turns 60 this month, with candle lightings, art and shared meals in Detroit, New York and other cities."
+      "title": "U.S. Says It Struck Targets in Havana, Cuba",
+      "summary": "Trump said U.S. jets struck a Havana naval shipyard; Cuba called the attack a violation of international law, and the drone-program claim remained unclear."
     },
     {
-      "id": "2026-12-27-news-3",
-      "source": "NPR World",
-      "time_ago": "Sat, 26 Dec 2026 05:00:00 -0500",
-      "mined_at": "2026-12-27T11:22:49+00:00",
-      "source_published_at": "Sat, 26 Dec 2026 05:00:00 -0500",
-      "image_url": "/article_images/news-sf53c9163861c787d.webp",
+      "id": "2026-12-28-news-2",
+      "source": "CBC World",
+      "time_ago": "Sun, 27 Dec 2026 21:16:33 EST",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Sun, 27 Dec 2026 21:16:33 EST",
+      "image_url": "/article_images/news-sdd6db1ee242fd83d.webp",
       "category": "News",
-      "title": "A huge water bill led one family to save rainwater",
-      "summary": "After a leaking pipe sent their water bill soaring, one Virginia family built a rainwater system and helped change state rules."
+      "title": "Astronauts Swap a Giant Pump Outside the Space Station",
+      "summary": "Kutryk and Menon replaced a faulty 350-kilogram cooling pump during a six-hour spacewalk, using a spare delivered 17 years ago."
+    },
+    {
+      "id": "2026-12-28-news-3",
+      "source": "BBC News",
+      "time_ago": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "mined_at": "2026-12-28T11:19:43+00:00",
+      "source_published_at": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "image_url": "/article_images/news-s6e59d4d85981d64b.webp",
+      "category": "News",
+      "title": "Student-Backed Candidate Wins Serbia's Presidential Vote",
+      "summary": "Chemistry professor Radomir Saicic won Serbia's presidential vote, extending the student-led movement's victories after it ousted the long-time leader."
     }
   ]
 }
