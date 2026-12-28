@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/podcast/feed.xml",
-      "destination": "https://lfknsvavhiqrsasdfyrs.supabase.co/storage/v1/object/public/podcast/kidsnews/feed.xml"
+      "destination": "https://podcast.6ray.com/kidsnews/feed.xml"
     },
     {
       "source": "/archive/:path*",
