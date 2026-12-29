@@ -12,8 +12,8 @@
 //   Tree level          <- middle
 //   Chinese summary card<- cn  (no detail page — summary only)
 
-const SUPABASE_URL = 'https://lfknsvavhiqrsasdfyrs.supabase.co';
-const ARCHIVE_BASE = `${SUPABASE_URL}/storage/v1/object/public/redesign-daily-content`;
+const SUPABASE_URL = 'https://api.21mins.com';
+const ARCHIVE_BASE = 'https://file.6ray.com/storage/v1/object/public/redesign-daily-content';
 
 // ─── Per-vertical site config ─────────────────────────────────────────
 // Single point of truth for the daily-reading model + brand. Future
@@ -296,7 +296,7 @@ function getClientId() {
   return id;
 }
 
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxma25zdmF2aGlxcnNhc2RmeXJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjI3MzMwMjcsImV4cCI6MjA3ODMwOTAyN30.2YPvOkZOWi4hDjtwZYkVt9a-RwYSnfotjV6Raj24ZjE';
+const SUPABASE_ANON_KEY = 'sb_publishable_kidsnews';
 const FEEDBACK_FN = `${SUPABASE_URL}/functions/v1/feedback-rewrite`;
 
 // Call the feedback-rewrite edge function. Returns either

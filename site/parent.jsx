@@ -6,8 +6,8 @@ const { useState, useEffect, useMemo } = React;
 // Supabase init — same project + publishable key as admin.html. The
 // publishable key is anon-equivalent; RLS gates every read to the
 // signed-in parent's own kids only.
-const SUPABASE_URL = 'https://lfknsvavhiqrsasdfyrs.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_C0UF9RR0ui0XnmF5OdYwGg_W7628Yex';
+const SUPABASE_URL = 'https://api.21mins.com';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_kidsnews';
 const sb = (window.supabase && window.supabase.createClient)
   ? window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },

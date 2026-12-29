@@ -71,8 +71,8 @@ const { useState, useEffect, useMemo, useRef } = React;
 // Supabase init — publishable (anon-equivalent) key. Auth + RLS gate
 // every write; the key alone gives no admin power.
 // ─────────────────────────────────────────────────────────────────────
-const SUPABASE_URL = 'https://lfknsvavhiqrsasdfyrs.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_C0UF9RR0ui0XnmF5OdYwGg_W7628Yex';
+const SUPABASE_URL = 'https://api.21mins.com';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_kidsnews';
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
 });

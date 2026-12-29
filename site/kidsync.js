@@ -8,8 +8,8 @@
 (function () {
   'use strict';
 
-  var SUPABASE_URL = 'https://lfknsvavhiqrsasdfyrs.supabase.co';
-  var SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_C0UF9RR0ui0XnmF5OdYwGg_W7628Yex';
+  var SUPABASE_URL = 'https://api.21mins.com';
+  var SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_kidsnews';
 
   // The Supabase JS UMD bundle is not loaded by default on index.html. We
   // pull it in lazily so the kid's first paint isn't blocked. If the load
