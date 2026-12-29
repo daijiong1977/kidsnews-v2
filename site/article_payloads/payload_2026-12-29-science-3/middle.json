@@ -1,0 +1,116 @@
+{
+  "title": "Ancient Proteins Reveal a Rare Bone From a Mysterious Human Relative",
+  "summary": "Denisovans are a mysterious group of extinct human relatives that once inhabited Asia. Scientists first identified them through genetic analysis, but their fossils are remarkably rare, especially bones from below the skull.\n\nNow researchers in Southwest China have identified five Denisovan fossils from Bianfu Cave in Yunnan Province. Among them is the first confirmed Denisovan radius, one of the two long bones that make up the forearm. The study, published in Nature, was led by Professor Qiaomei Fu of the Institute of Vertebrate Paleontology and Paleoanthropology.\n\nMore than 60,000 bone fragments were recovered from the cave. A technique called ZooMS can identify bone fragments from distinctive patterns in preserved proteins, using very small samples. But testing every fragment would have been expensive and inefficient.\n\nSo the team first examined the bones' physical characteristics, then used ZooMS on the most promising ones. That narrowed the search to 22 possible hominin specimens, and testing confirmed three: two fragments from the upper sides of the skull and one from the upper end of the radius. Two more specimens were teeth, a lower fourth premolar and a lower second molar.\n\nDating places some of the fossils in a layer about 134,000 to 148,000 years old. One skull fragment came from an older layer, about 150,000 to 167,000 years old.\n\nTo confirm who the fossils belonged to, researchers studied ancient proteins in bone, dentine and enamel. All five specimens contained a Denisovan-specific protein variant, providing strong evidence they belonged to Denisovans. Protein evidence from the teeth also showed both teeth came from males.\n\nThe forearm bone gives scientists an unprecedented chance to examine Denisovan anatomy beyond the skull, and the cave helps fill a major gap in where they lived.",
+  "why_it_matters": "A confirmed forearm bone gives scientists a rare chance to study Denisovan anatomy beyond the skull. The cave also helps fill a major gap in where these human relatives lived.",
+  "image_url": "/article_images/science-se9ba35019e7d0162.webp",
+  "keywords": [
+    {
+      "term": "Denisovans",
+      "explanation": "An extinct group of human relatives that once lived in Asia."
+    },
+    {
+      "term": "extinct",
+      "explanation": "No longer living anywhere, with no members of the group left alive."
+    },
+    {
+      "term": "radius",
+      "explanation": "One of the two long bones that make up the forearm."
+    },
+    {
+      "term": "ZooMS",
+      "explanation": "A technique that identifies bone fragments from patterns in preserved proteins."
+    },
+    {
+      "term": "hominin",
+      "explanation": "A member of the group that includes modern humans and their close extinct relatives."
+    },
+    {
+      "term": "enamel",
+      "explanation": "The hard outer layer that covers the crown of a tooth."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where were the five Denisovan fossils identified?",
+      "options": [
+        "Anan Creek in Alaska",
+        "Washington, D.C.",
+        "The Dakota Formation in Kansas",
+        "Bianfu Cave in Yunnan Province"
+      ],
+      "correct_answer": "Bianfu Cave in Yunnan Province"
+    },
+    {
+      "question": "Why is the radius fossil especially important?",
+      "options": [
+        "It was found outside Asia",
+        "It is a lower second molar",
+        "It is the first confirmed Denisovan radius",
+        "It came from a modern human"
+      ],
+      "correct_answer": "It is the first confirmed Denisovan radius"
+    },
+    {
+      "question": "What does ZooMS use to identify bone fragments?",
+      "options": [
+        "Complete skeletons only",
+        "Footprints in sediment",
+        "The color of the cave walls",
+        "Distinctive patterns in preserved proteins"
+      ],
+      "correct_answer": "Distinctive patterns in preserved proteins"
+    },
+    {
+      "question": "Why did the team not test every one of the more than 60,000 fragments with ZooMS?",
+      "options": [
+        "No fragments looked promising",
+        "ZooMS cannot use small samples",
+        "The cave had no proteins",
+        "Testing every fragment would have been expensive and inefficient"
+      ],
+      "correct_answer": "Testing every fragment would have been expensive and inefficient"
+    },
+    {
+      "question": "What did all five specimens contain?",
+      "options": [
+        "A complete forearm",
+        "A Denisovan-specific protein variant",
+        "Evidence both teeth came from females",
+        "Fresh DNA from living Denisovans"
+      ],
+      "correct_answer": "A Denisovan-specific protein variant"
+    },
+    {
+      "question": "What did protein evidence from the teeth show?",
+      "options": [
+        "The teeth belonged to another species",
+        "The teeth were the oldest layer",
+        "Both teeth were premolars",
+        "Both teeth came from males"
+      ],
+      "correct_answer": "Both teeth came from males"
+    }
+  ],
+  "background_read": [
+    "Denisovans are extinct human relatives known mainly from genetic evidence because their fossils are very rare.",
+    "Bones below the skull are especially important because they can show how a group was built and moved, not just what its head looked like.",
+    "Ancient proteins can survive in bone and teeth and carry patterns that help scientists identify which group a fragment came from.",
+    "When a cave holds huge numbers of fragments, researchers first sort by physical features so costly tests are used on the most promising pieces."
+  ],
+  "Article_Structure": [
+    "LEAD: Denisovans are mysterious extinct human relatives with remarkably rare fossils.",
+    "KEY EVENT: Researchers identified five Denisovan fossils in Bianfu Cave, including the first confirmed Denisovan radius.",
+    "  ├─ WHO: The study was led by Professor Qiaomei Fu.",
+    "  └─ HOW: The team sorted fragments by physical features, then used ZooMS and ancient protein evidence.",
+    "EVIDENCE: All five specimens contained a Denisovan-specific protein variant.",
+    "OPEN QUESTION: What will the forearm bone reveal about Denisovan anatomy beyond the skull?"
+  ],
+  "perspectives": [],
+  "mined_at": "2026-12-29T11:21:09+00:00",
+  "source_published_at": "Mon, 28 Dec 2026 04:53:23 EST",
+  "source_name": "ScienceDaily Top Environment",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+  "category": "Science",
+  "source_word_count": 759,
+  "detail_status": "full"
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Crime Keeps Falling, and Researchers Are Finding What Helps",
+  "summary": "Crime is falling across the United States, and researchers are trying to learn which ideas help most so the drop can last.\n\nResearchers expect 2026 to have one of the lowest murder rates ever recorded in the U.S. Murders are down 15 percent compared with last year. Property crimes and other categories of violent crime are also down. This is the fourth year in a row of declining crime, after a rise during the pandemic.\n\nWhat is working? Earlier this month, Thomas Abt of the University of Maryland and his colleagues published a meta-review, a study that examines many earlier studies together. Theirs analyzed hundreds of research papers released between 1990 and 2023.\n\nThey identified 11 strategies with strong evidence. Therapy was particularly effective, including cognitive behavioral interventions, family therapy, and treatment for substance abuse. Strategic policing also helped, such as concentrating resources on a crime hot spot or a specific problem.\n\nThe message was not policing or community help. According to the review, both are essential. One reason is that most community violence is committed by a very small group of people, so staying focused on the highest-risk people, places, and behaviors matters.\n\nAnother group reached similar conclusions this fall. The Council on Criminal Justice brought together nearly 50 researchers. No single factor was viewed as the main explanation for fewer homicides, but community violence intervention programs and focused policing stood out, along with easing pandemic-era disruptions.\n\nThere is still a worry. Many community programs grew with federal grants, and the report says the Trump administration cut funding for this type of work last year. Violent crime has not increased, and some researchers suspect groups are doing the same work with fewer resources. Others worry cities and states cannot fill the gaps, and violence could creep up again.",
+  "why_it_matters": "Knowing which strategies actually reduce violence helps communities spend limited money where it saves the most lives. The funding question will shape whether the current drop continues.",
+  "image_url": "/article_images/news-sf7c4df2b33e15bcf.webp",
+  "keywords": [
+    {
+      "term": "meta-review",
+      "explanation": "A study that examines many earlier studies together to find overall patterns."
+    },
+    {
+      "term": "cognitive behavioral interventions",
+      "explanation": "Therapy approaches that help people change harmful thoughts and habits."
+    },
+    {
+      "term": "Strategic policing",
+      "explanation": "Policing that concentrates resources on a specific place or problem."
+    },
+    {
+      "term": "homicides",
+      "explanation": "Killings of one person by another."
+    },
+    {
+      "term": "federal grants",
+      "explanation": "Money given by the national government to support programs."
+    },
+    {
+      "term": "substance abuse",
+      "explanation": "Harmful use of drugs or alcohol."
+    }
+  ],
+  "questions": [
+    {
+      "question": "By how much are murders down compared with last year?",
+      "options": [
+        "40 percent",
+        "15 percent",
+        "5 percent",
+        "They are not down"
+      ],
+      "correct_answer": "15 percent"
+    },
+    {
+      "question": "How many years in a row has crime been declining?",
+      "options": [
+        "Ten",
+        "Four",
+        "Three",
+        "Two"
+      ],
+      "correct_answer": "Four"
+    },
+    {
+      "question": "What did Thomas Abt and his colleagues publish?",
+      "options": [
+        "A new police training manual",
+        "A book about the pandemic",
+        "A survey of one city",
+        "A meta-review of hundreds of research papers"
+      ],
+      "correct_answer": "A meta-review of hundreds of research papers"
+    },
+    {
+      "question": "How many strategies with strong evidence did the review identify?",
+      "options": [
+        "3",
+        "7",
+        "50",
+        "11"
+      ],
+      "correct_answer": "11"
+    },
+    {
+      "question": "What does the review say about policing and community help?",
+      "options": [
+        "Neither helps",
+        "Both are essential",
+        "Only community help matters",
+        "Only policing matters"
+      ],
+      "correct_answer": "Both are essential"
+    },
+    {
+      "question": "What worry do some researchers have?",
+      "options": [
+        "Hot spots will move overseas",
+        "Cities and states may not fill funding gaps and violence could creep up",
+        "Therapy is too popular",
+        "Crime data will stop being collected"
+      ],
+      "correct_answer": "Cities and states may not fill funding gaps and violence could creep up"
+    }
+  ],
+  "background_read": [
+    "Crime rates measure how often offenses such as murder, violent crime, and property crime happen, and researchers track them to see whether communities are becoming safer.",
+    "Programs that try to prevent violence can work in different ways, from therapy and family support to policing focused on the places and people at highest risk.",
+    "A meta-review combines results from many earlier studies, which helps researchers judge which strategies have strong evidence rather than relying on one program's results.",
+    "Funding matters because community programs often depend on grants, so cuts can shrink the work even when crime is still falling."
+  ],
+  "Article_Structure": [
+    "LEAD: Crime is falling across the United States for a fourth year, and researchers are studying what helps.",
+    "KEY EVENT: A meta-review by Thomas Abt and colleagues analyzed hundreds of papers from 1990 to 2023.",
+    "  ├─ FINDING: Therapy and strategic policing were among 11 strategies with strong evidence.",
+    "  └─ CONFIRMATION: The Council on Criminal Justice, with nearly 50 researchers, reached similar conclusions.",
+    "EVIDENCE: Murders are down 15 percent, and 2026 may have one of the lowest murder rates ever recorded.",
+    "OPEN QUESTION: Can the drop last after federal funding cuts to community programs?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Thomas Abt and colleagues",
+      "description": "Their review found therapy and strategic policing effective and said both policing and community help are essential."
+    },
+    {
+      "perspective": "Council on Criminal Justice researchers",
+      "description": "They viewed no single factor as the main explanation, but highlighted community violence intervention and focused policing."
+    },
+    {
+      "perspective": "Some researchers",
+      "description": "They suspect groups are doing the same work with fewer resources after funding cuts."
+    },
+    {
+      "perspective": "Other researchers",
+      "description": "They worry cities and states cannot fill the gaps and violence could creep up again."
+    }
+  ],
+  "mined_at": "2026-12-29T11:21:09+00:00",
+  "source_published_at": "Mon, 28 Dec 2026 05:00:00 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+  "category": "News",
+  "source_word_count": 795,
+  "detail_status": "full"
+}

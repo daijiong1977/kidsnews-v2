@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-28-news-1",
+      "id": "2026-12-29-news-1",
+      "source": "NPR World",
+      "time_ago": "Tue, 29 Dec 2026 01:16:19 -0500",
+      "mined_at": "2026-12-29T11:21:09+00:00",
+      "source_published_at": "Tue, 29 Dec 2026 01:16:19 -0500",
+      "image_url": "/article_images/news-se3aaea151603168a.webp",
+      "category": "News",
+      "title": "Powerful Storm Brings Snow, Rain, and Travel Trouble to the East Coast",
+      "summary": "A Monday storm knocked out power, flooded roads, stranded drivers in deep snow, and canceled more than 1,750 flights."
+    },
+    {
+      "id": "2026-12-29-news-2",
+      "source": "NPR World",
+      "time_ago": "Mon, 28 Dec 2026 05:00:00 -0500",
+      "mined_at": "2026-12-29T11:21:09+00:00",
+      "source_published_at": "Mon, 28 Dec 2026 05:00:00 -0500",
+      "image_url": "/article_images/news-sf7c4df2b33e15bcf.webp",
+      "category": "News",
+      "title": "Crime Keeps Falling, and Researchers Are Finding What Helps",
+      "summary": "U.S. crime fell for a fourth year, and researchers say focused policing plus community help and therapy have the strongest evidence."
+    },
+    {
+      "id": "2026-12-29-news-3",
       "source": "PBS NewsHour",
-      "time_ago": "Mon, 28 Dec 2026 03:35:41 -0500",
-      "mined_at": "2026-12-28T11:19:43+00:00",
-      "source_published_at": "Mon, 28 Dec 2026 03:35:41 -0500",
-      "image_url": "/article_images/news-s9d5780c03db75f44.webp",
+      "time_ago": "Mon, 28 Dec 2026 18:35:40 -0500",
+      "mined_at": "2026-12-29T11:21:09+00:00",
+      "source_published_at": "Mon, 28 Dec 2026 18:35:40 -0500",
+      "image_url": "/article_images/news-sb6cbe49dbd7164fd.webp",
       "category": "News",
-      "title": "U.S. Says It Struck Targets in Havana, Cuba",
-      "summary": "Trump said U.S. jets struck a Havana naval shipyard; Cuba called the attack a violation of international law, and the drone-program claim remained unclear."
-    },
-    {
-      "id": "2026-12-28-news-2",
-      "source": "CBC World",
-      "time_ago": "Sun, 27 Dec 2026 21:16:33 EST",
-      "mined_at": "2026-12-28T11:19:43+00:00",
-      "source_published_at": "Sun, 27 Dec 2026 21:16:33 EST",
-      "image_url": "/article_images/news-sdd6db1ee242fd83d.webp",
-      "category": "News",
-      "title": "Astronauts Swap a Giant Pump Outside the Space Station",
-      "summary": "Kutryk and Menon replaced a faulty 350-kilogram cooling pump during a six-hour spacewalk, using a spare delivered 17 years ago."
-    },
-    {
-      "id": "2026-12-28-news-3",
-      "source": "BBC News",
-      "time_ago": "Mon, 28 Dec 2026 03:10:33 GMT",
-      "mined_at": "2026-12-28T11:19:43+00:00",
-      "source_published_at": "Mon, 28 Dec 2026 03:10:33 GMT",
-      "image_url": "/article_images/news-s6e59d4d85981d64b.webp",
-      "category": "News",
-      "title": "Serbia's Student-Backed Candidate Wins Presidential Vote",
-      "summary": "Chemistry professor Radomir Saicic won Serbia's presidential vote, extending the student-led movement's victories after it ousted the long-time leader."
+      "title": "A New Class of Veterans Is Heading to Congress",
+      "summary": "Eighteen incoming members of Congress have worn a military uniform, including a record number of female veterans, as a new Congress prepares to take up unfinished defense business."
     }
   ]
 }

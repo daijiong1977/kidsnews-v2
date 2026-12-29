@@ -1,0 +1,122 @@
+{
+  "title": "Big Storm Brings Snow, Rain, and Travel Trouble",
+  "summary": "A powerful storm moved through the East Coast on Monday, bringing heavy rain, strong winds, flooding, and deep snow. It knocked down trees and power lines and made travel hard after the Christmas holiday.\n\nAt least three people died, authorities said. Two people in rural Virginia were killed by a falling tree early Monday. Later, a man in a New York City suburb died when a tree fell on his car, and a passenger was hurt and taken to the hospital.\n\nIn western Virginia, heavy snow stranded drivers for hours. Collin Terenzini, traveling from North Carolina toward Vermont with his wife and three children, said they were stuck on Interstate 81 for 12 hours. Some areas of western Virginia and West Virginia got 18 to 20 inches of snow, the National Weather Service said.\n\nHundreds of thousands of homes and businesses lost power. FlightAware reported more than 1,750 flight cancellations by Monday night. Experts say an especially strong El Nino is adding to the stormy weather.",
+  "why_it_matters": "Big storms can close roads and schools and cut power at home, so families need to stay safe and plan ahead.",
+  "image_url": "/article_images/news-se3aaea151603168a.webp",
+  "keywords": [
+    {
+      "term": "flooding",
+      "explanation": "Flooding is when water covers land that is usually dry."
+    },
+    {
+      "term": "rural",
+      "explanation": "Rural means in the countryside, away from cities and towns."
+    },
+    {
+      "term": "suburb",
+      "explanation": "A suburb is a town or area just outside a big city."
+    },
+    {
+      "term": "stranded",
+      "explanation": "Stranded means stuck somewhere and unable to leave."
+    },
+    {
+      "term": "cancellations",
+      "explanation": "Cancellations are planned trips or events that will not happen."
+    },
+    {
+      "term": "El Nino",
+      "explanation": "El Nino is a warming of ocean water that can change weather patterns."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the storm bring to the East Coast on Monday?",
+      "options": [
+        "A heat wave",
+        "Only light snow",
+        "Clear skies",
+        "Heavy rain, strong winds, flooding, and deep snow"
+      ],
+      "correct_answer": "Heavy rain, strong winds, flooding, and deep snow"
+    },
+    {
+      "question": "How many people died, at least?",
+      "options": [
+        "Three",
+        "Ten",
+        "None",
+        "One"
+      ],
+      "correct_answer": "Three"
+    },
+    {
+      "question": "How long was Collin Terenzini stuck on Interstate 81?",
+      "options": [
+        "All day and night",
+        "12 hours",
+        "30 minutes",
+        "Two hours"
+      ],
+      "correct_answer": "12 hours"
+    },
+    {
+      "question": "How much snow did some areas of western Virginia and West Virginia get?",
+      "options": [
+        "No snow at all",
+        "2 to 3 inches",
+        "6 inches",
+        "18 to 20 inches"
+      ],
+      "correct_answer": "18 to 20 inches"
+    },
+    {
+      "question": "What happened to hundreds of thousands of homes and businesses?",
+      "options": [
+        "They gained power",
+        "They lost power",
+        "They were painted",
+        "They closed for a holiday"
+      ],
+      "correct_answer": "They lost power"
+    },
+    {
+      "question": "What do experts say is adding to the stormy weather?",
+      "options": [
+        "Fewer clouds than usual",
+        "Cold ocean water",
+        "A strong El Nino",
+        "A full moon"
+      ],
+      "correct_answer": "A strong El Nino"
+    }
+  ],
+  "background_read": [
+    "A big winter storm can bring rain, wind, flooding, and snow all at once, which can knock down trees and power lines.",
+    "When roads fill with deep snow or water, drivers can get stuck and flights can be cancelled.",
+    "El Nino is a warming of ocean water that can shift weather patterns and make some places stormier than usual."
+  ],
+  "Article_Structure": [
+    "WHO: People on the East Coast, including drivers, families, and authorities",
+    "WHAT: A powerful storm knocked down trees and power lines, stranded drivers, and cancelled many flights",
+    "WHERE: The East Coast, including Virginia, West Virginia, and a New York City suburb",
+    "WHY: Heavy rain, strong winds, flooding, and deep snow made travel hard, and experts link the stormy weather to a strong El Nino"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Experts",
+      "description": "Experts say an especially strong El Nino is adding to the stormy weather."
+    },
+    {
+      "perspective": "Collin Terenzini",
+      "description": "He said his family was stuck on Interstate 81 for 12 hours."
+    }
+  ],
+  "mined_at": "2026-12-29T11:21:09+00:00",
+  "source_published_at": "Tue, 29 Dec 2026 01:16:19 -0500",
+  "source_name": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+  "category": "News",
+  "source_word_count": 979,
+  "detail_status": "full"
+}
