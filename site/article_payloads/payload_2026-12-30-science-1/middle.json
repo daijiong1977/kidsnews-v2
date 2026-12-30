@@ -1,0 +1,121 @@
+{
+  "title": "The Ground Curved During an Earthquake, and a Camera Caught It",
+  "summary": "A security camera caught something earthquake scientists had never directly seen before: the ground moving along a curved path.\n\nThe footage was recorded during the magnitude 7.7 earthquake that struck Myanmar on March 28, 2025, when part of the country's Sagaing Fault ruptured. The camera sat about 20 meters east of the fault, roughly 66 feet away, and 120 kilometers from the hypocenter, the place beneath Earth's surface where the rupture began.\n\nGeophysicist Jesse Kearse first saw the dramatic video on YouTube. It was only on his fifth or sixth viewing that he noticed the extra detail. Instead of sliding straight across the screen, the ground first followed a curved path. Kearse and his colleague Yoshihiro Kaneko at Kyoto University studied the footage closely. They believe it is the first direct visual evidence of curved fault slip.\n\nScientists already knew about curved scratches and grooves, called slickenlines, left on fault surfaces when blocks of rock scrape past each other. Those markings hinted that curved movement happened, but nobody had watched it happen. Kearse had studied such markings from other earthquakes, including the magnitude 7.8 Kaikoura earthquake in New Zealand in 2016.\n\nTo measure the Myanmar movement, the researchers compared patterns of pixels frame by frame, a technique called pixel cross-correlation. They found the fault moved about 2.5 meters, just over 8 feet, in roughly 1.3 seconds. At its fastest, the ground slid at around 3.2 meters per second.\n\nThe curve was strongest as the ground first sped up. After reaching top speed, it moved straight as it slowed. The results, published in The Seismic Record, could help researchers build more realistic computer models of how earthquake ruptures unfold.",
+  "why_it_matters": "Seeing curved fault slip directly, instead of only inferring it from scratches, could make earthquake models more realistic and improve understanding of how ruptures unfold.",
+  "image_url": "/article_images/science-s84f261164ad58d1e.webp",
+  "keywords": [
+    {
+      "term": "Sagaing Fault",
+      "explanation": "A fault in Myanmar where part of the ground ruptured during the earthquake."
+    },
+    {
+      "term": "hypocenter",
+      "explanation": "The place beneath Earth's surface where an earthquake rupture begins."
+    },
+    {
+      "term": "geophysicist",
+      "explanation": "A scientist who studies Earth's physical processes, including earthquakes."
+    },
+    {
+      "term": "curved fault slip",
+      "explanation": "Movement along a fault that follows a curved path instead of a straight one."
+    },
+    {
+      "term": "slickenlines",
+      "explanation": "Curved scratches and grooves left on fault surfaces when blocks of rock scrape past each other."
+    },
+    {
+      "term": "pixel cross-correlation",
+      "explanation": "A technique that compares patterns of pixels frame by frame to measure movement."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the security camera catch?",
+      "options": [
+        "Lightning striking a fault",
+        "A volcano erupting",
+        "A river flooding",
+        "The ground moving along a curved path"
+      ],
+      "correct_answer": "The ground moving along a curved path"
+    },
+    {
+      "question": "When did the Myanmar earthquake strike?",
+      "options": [
+        "Last week",
+        "In 2016",
+        "On March 28, 2016",
+        "On March 28, 2025"
+      ],
+      "correct_answer": "On March 28, 2025"
+    },
+    {
+      "question": "How strong was the Myanmar earthquake?",
+      "options": [
+        "Magnitude 6.7",
+        "Magnitude 5.7",
+        "Magnitude 8.7",
+        "Magnitude 7.7"
+      ],
+      "correct_answer": "Magnitude 7.7"
+    },
+    {
+      "question": "Who first noticed the curved movement in the video?",
+      "options": [
+        "A camera operator",
+        "Jesse Kearse",
+        "A YouTube viewer in New Zealand",
+        "Yoshihiro Kaneko"
+      ],
+      "correct_answer": "Jesse Kearse"
+    },
+    {
+      "question": "How far did the fault move, and in about how long?",
+      "options": [
+        "About 8 meters in 3 seconds",
+        "About 2.5 meters in roughly 1.3 seconds",
+        "About 1 meter in 10 seconds",
+        "About 25 meters in 13 seconds"
+      ],
+      "correct_answer": "About 2.5 meters in roughly 1.3 seconds"
+    },
+    {
+      "question": "When was the curve strongest?",
+      "options": [
+        "After the shaking ended",
+        "As the ground first sped up",
+        "Before the earthquake began",
+        "While the ground slowed down"
+      ],
+      "correct_answer": "As the ground first sped up"
+    }
+  ],
+  "background_read": [
+    "A fault is a crack in Earth's crust where blocks of rock can suddenly slip past each other, releasing energy as an earthquake.",
+    "Scientists usually learn how the ground moved from instruments and from marks left on rocks after the shaking stops.",
+    "Scratches on fault surfaces had long hinted that the slip sometimes curves, but a hint from markings is different from watching the motion itself.",
+    "A camera recording the ground during the slip lets researchers measure the path, distance and speed of the movement directly."
+  ],
+  "Article_Structure": [
+    "LEAD: A security camera directly recorded the ground curving during an earthquake for the first time.",
+    "KEY EVENT: During the magnitude 7.7 Myanmar earthquake, part of the Sagaing Fault ruptured and the ground slipped along a curved path.",
+    "  ├─ WHO: Geophysicist Jesse Kearse spotted the curve; he and Yoshihiro Kaneko at Kyoto University studied it.",
+    "  └─ WHEN: March 28, 2025, recorded about 20 meters east of the fault.",
+    "EVIDENCE: Pixel cross-correlation showed about 2.5 meters of movement in roughly 1.3 seconds, fastest at around 3.2 meters per second.",
+    "OPEN QUESTION: How curved slip should be built into more realistic computer models of earthquake ruptures."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Jesse Kearse and Yoshihiro Kaneko",
+      "description": "They believe the footage is the first direct visual evidence of curved fault slip."
+    }
+  ],
+  "mined_at": "2026-12-30T11:08:05+00:00",
+  "source_published_at": "Tue, 29 Dec 2026 07:31:37 EST",
+  "source_name": "ScienceDaily Most Popular",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+  "category": "Science",
+  "source_word_count": 666,
+  "detail_status": "full"
+}

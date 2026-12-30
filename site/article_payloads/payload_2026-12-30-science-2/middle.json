@@ -1,0 +1,121 @@
+{
+  "title": "Wavy Dark Matter Might Bend Cosmic Light in Strange Ways",
+  "summary": "Dark matter is one of physics' biggest mysteries. It is estimated to make up 85% of all matter in the universe, yet it cannot be seen directly because it does not emit, absorb, or reflect light. Scientists know it is there only from its gravity, which pulls on visible matter and bends light.\n\nNow astrophysicists from The University of Hong Kong, working with a team led by Beijing Normal University, have found a more realistic way to test whether dark matter behaves like waves. The idea involves ultralight dark matter, nicknamed fuzzy dark matter. If its particles are extraordinarily light, together they might act like overlapping ocean waves, making complex interference patterns.\n\nThose patterns might show up in gravitational lensing. That is when a massive object bends light from something farther away, acting like a cosmic lens and producing multiple distorted images of one distant galaxy or quasar.\n\nFor the first time, the researchers used direct computer simulations of fuzzy dark matter waves in three spatial dimensions to predict these lensing effects. Their simulations predicted the positions of multiple images of a well-studied quasar more accurately than conventional modeling methods.\n\nThat does not prove dark matter is made of ultralight particles. The researchers are careful about that. What it does show is that detailed lensing observations could become a powerful way to test the idea.\n\nThe team included Professor Jeremy Lim and Dr. Amruth Alfred from Hong Kong, and the study's lead author was PhD student Jiajun Zhou, working with Professor Zong-Hong Zhu's group in Beijing. Published in The Astrophysical Journal Letters, the work opens new ways to investigate dark matter. Next, the researchers are exploring whether fuzzy dark matter might also change the brightness of lensed images.",
+  "why_it_matters": "Dark matter makes up most matter yet stays invisible, so a realistic way to test the wavy-particle idea with bent cosmic light could open a new route to understanding it.",
+  "image_url": "/article_images/science-sb8c97d95f48b9868.webp",
+  "keywords": [
+    {
+      "term": "dark matter",
+      "explanation": "Invisible matter known only from its gravity, estimated to make up most matter in the universe."
+    },
+    {
+      "term": "ultralight dark matter",
+      "explanation": "A proposed kind of dark matter made of extraordinarily light particles."
+    },
+    {
+      "term": "fuzzy dark matter",
+      "explanation": "A nickname for ultralight dark matter that might behave like overlapping waves."
+    },
+    {
+      "term": "interference patterns",
+      "explanation": "Complex patterns formed when waves overlap and combine."
+    },
+    {
+      "term": "gravitational lensing",
+      "explanation": "When a massive object bends light from something farther away, acting like a cosmic lens."
+    },
+    {
+      "term": "quasar",
+      "explanation": "A very bright, distant object in space whose light can be bent into multiple images."
+    }
+  ],
+  "questions": [
+    {
+      "question": "About how much of all matter is dark matter estimated to make up?",
+      "options": [
+        "100%",
+        "50%",
+        "15%",
+        "85%"
+      ],
+      "correct_answer": "85%"
+    },
+    {
+      "question": "Why can dark matter not be seen directly?",
+      "options": [
+        "It only exists at night",
+        "It is too far away",
+        "It hides behind the Sun",
+        "It does not emit, absorb, or reflect light"
+      ],
+      "correct_answer": "It does not emit, absorb, or reflect light"
+    },
+    {
+      "question": "What is fuzzy dark matter?",
+      "options": [
+        "Ultralight dark matter that might act like overlapping waves",
+        "Dark matter covered in dust",
+        "A type of galaxy",
+        "Light bent by a lens"
+      ],
+      "correct_answer": "Ultralight dark matter that might act like overlapping waves"
+    },
+    {
+      "question": "What is gravitational lensing?",
+      "options": [
+        "When waves cancel each other out",
+        "A way to photograph dark matter directly",
+        "A telescope made of glass",
+        "When a massive object bends light from something farther away"
+      ],
+      "correct_answer": "When a massive object bends light from something farther away"
+    },
+    {
+      "question": "What did the simulations predict especially well?",
+      "options": [
+        "The positions of multiple images of a well-studied quasar",
+        "The weather on a distant planet",
+        "The age of the universe",
+        "The brightness of the Sun"
+      ],
+      "correct_answer": "The positions of multiple images of a well-studied quasar"
+    },
+    {
+      "question": "Does this work prove dark matter is made of ultralight particles?",
+      "options": [
+        "Yes, completely",
+        "No, it shows lensing could become a powerful way to test the idea",
+        "Yes, but only in Hong Kong",
+        "No, it disproves the idea"
+      ],
+      "correct_answer": "No, it shows lensing could become a powerful way to test the idea"
+    }
+  ],
+  "background_read": [
+    "Most of the matter in the universe cannot be seen directly, so scientists study it through the gravity it exerts on stars, galaxies and light.",
+    "Gravity can bend light passing near a massive object, much as a glass lens bends light, sometimes splitting one distant object into several images.",
+    "One idea says dark matter is made of extremely light particles that behave like waves, creating patterns where the waves overlap.",
+    "Computer simulations let researchers predict what those wave patterns would do to bent light, then compare the predictions with real observations."
+  ],
+  "Article_Structure": [
+    "LEAD: Wavy, fuzzy dark matter might leave detectable patterns in light bent by gravity.",
+    "KEY EVENT: Researchers ran the first direct three-dimensional simulations of fuzzy dark matter waves to predict lensing effects.",
+    "  ├─ WHO: Astrophysicists from The University of Hong Kong with a team led by Beijing Normal University; lead author Jiajun Zhou.",
+    "  └─ WHAT: The simulations predicted a quasar's multiple lensed images more accurately than conventional methods.",
+    "EVIDENCE: Dark matter is estimated at 85% of all matter and is known only through its gravity bending light.",
+    "OPEN QUESTION: Whether detailed lensing observations, and next image brightness, can test the ultralight-particle idea."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The researchers",
+      "description": "They are careful that the result does not prove dark matter is made of ultralight particles, but say lensing could become a powerful test."
+    }
+  ],
+  "mined_at": "2026-12-30T11:08:05+00:00",
+  "source_published_at": "Mon, 28 Dec 2026 11:53:48 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+  "category": "Science",
+  "source_word_count": 665,
+  "detail_status": "full"
+}

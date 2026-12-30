@@ -1,0 +1,118 @@
+{
+  "title": "Tiny Antennas Power a New Kind of LED",
+  "summary": "Scientists at the University of Cambridge have found a way to power special light-making materials that many thought could never work in normal electronic devices. Their trick uses tiny molecular antennas.\n\nThe materials are called lanthanide-doped nanoparticles. They are incredibly small particles containing lanthanides, a family of rare earth elements. They make very steady light at exact wavelengths, including infrared light our eyes cannot see. That light can pass fairly deep into body tissues, so it could help doctors take medical pictures.\n\nBut there was a problem. These particles do not let electricity flow through them, so scientists could not power them directly in LEDs. Professor Akshay Rao, who led the research, called the solution finding a back door.\n\nThe team coated the particles with an organic dye called 9-ACA. The dye catches electrical charge and passes energy to the particles. This made the world's first LEDs of this kind, called LnLEDs. They run at about 5 volts and make very pure infrared light.\n\nOne day, tiny devices like these might help image deep inside the body or spot diseases such as cancer.",
+  "why_it_matters": "This could one day help doctors find illness inside a child's body more easily.",
+  "image_url": "/article_images/science-s6cd9daf5985c68e3.webp",
+  "keywords": [
+    {
+      "term": "molecular antennas",
+      "explanation": "Tiny structures made of molecules that catch energy and pass it on."
+    },
+    {
+      "term": "lanthanide-doped nanoparticles",
+      "explanation": "Extremely small particles that contain lanthanides."
+    },
+    {
+      "term": "lanthanides",
+      "explanation": "A family of rare earth elements."
+    },
+    {
+      "term": "wavelengths",
+      "explanation": "The distances between repeating peaks in a wave of light."
+    },
+    {
+      "term": "infrared",
+      "explanation": "Light that human eyes cannot see."
+    },
+    {
+      "term": "organic dye",
+      "explanation": "A coloring material made from carbon-based chemicals."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Where did the scientists work?",
+      "options": [
+        "Beijing Normal University",
+        "Kyoto University",
+        "The University of Hong Kong",
+        "The University of Cambridge"
+      ],
+      "correct_answer": "The University of Cambridge"
+    },
+    {
+      "question": "What are the special light-making materials called?",
+      "options": [
+        "Organic dyes",
+        "Lanthanide-doped nanoparticles",
+        "Body tissues",
+        "Molecular antennas"
+      ],
+      "correct_answer": "Lanthanide-doped nanoparticles"
+    },
+    {
+      "question": "Why could scientists not power the particles directly in LEDs?",
+      "options": [
+        "Electricity does not flow through the particles",
+        "The particles made only visible light",
+        "The dye blocked all energy",
+        "The particles were too bright"
+      ],
+      "correct_answer": "Electricity does not flow through the particles"
+    },
+    {
+      "question": "What did the team coat the particles with?",
+      "options": [
+        "Glass",
+        "A dye called 9-ACA",
+        "Water",
+        "A metal wire"
+      ],
+      "correct_answer": "A dye called 9-ACA"
+    },
+    {
+      "question": "About how many volts do the new LnLEDs run at?",
+      "options": [
+        "About 12 volts",
+        "About 2 volts",
+        "About 20 volts",
+        "About 5 volts"
+      ],
+      "correct_answer": "About 5 volts"
+    },
+    {
+      "question": "What might tiny devices like these help doctors do one day?",
+      "options": [
+        "Hear sounds inside bones",
+        "Make bones grow faster",
+        "Image deep inside the body or spot diseases such as cancer",
+        "Replace all medicine"
+      ],
+      "correct_answer": "Image deep inside the body or spot diseases such as cancer"
+    }
+  ],
+  "background_read": [
+    "LEDs are small electronic lights that glow when electricity passes through them.",
+    "Some special particles can make very steady infrared light, but electricity cannot flow through them directly.",
+    "Coating those particles with a dye that catches charge can pass energy to them like a tiny antenna."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists at the University of Cambridge, led by Professor Akshay Rao",
+    "WHAT: They coated lanthanide-doped nanoparticles with 9-ACA dye to make LnLEDs that produce pure infrared light",
+    "WHERE: At the University of Cambridge",
+    "WHY: To power materials that electricity cannot flow through and possibly help medical imaging"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Professor Akshay Rao",
+      "description": "He called the solution finding a back door."
+    }
+  ],
+  "mined_at": "2026-12-30T11:08:05+00:00",
+  "source_published_at": "Tue, 29 Dec 2026 18:07:29 EST",
+  "source_name": "ScienceDaily Top Technology",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+  "category": "Science",
+  "source_word_count": 717,
+  "detail_status": "full"
+}
