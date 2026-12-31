@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-30-fun-1",
-      "source": "/Film",
-      "time_ago": "Wed, 30 Dec 2026 09:10:00 +0000",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Wed, 30 Dec 2026 09:10:00 +0000",
-      "image_url": "/article_images/fun-s1999f13750ced42d.webp",
+      "id": "2026-12-31-fun-1",
+      "source": "Live Science",
+      "time_ago": "Tue, 29 Dec 2026 18:00:00 +0000",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Tue, 29 Dec 2026 18:00:00 +0000",
+      "image_url": "/article_images/fun-seaaa881ded2805de.webp",
       "category": "Fun",
-      "title": "Home Alone 2's New Year Line Still Makes Fans Smile",
-      "summary": "Decades after Home Alone 2, fans still quote Kevin's New Year line, and Macaulay Culkin is reportedly returning for a new film."
+      "title": "The Wildest Animal Videos of 2026",
+      "summary": "Tumbling snakes, orange cave crocodiles and a coyote swimming to Alcatraz made 2026 a wild year for animal videos."
     },
     {
-      "id": "2026-12-30-fun-2",
+      "id": "2026-12-31-fun-2",
+      "source": "IndieWire",
+      "time_ago": "Wed, 30 Dec 2026 21:00:00 +0000",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Wed, 30 Dec 2026 21:00:00 +0000",
+      "image_url": "/article_images/fun-s96d4f0e27585e21d.webp",
+      "category": "Fun",
+      "title": "Shaun the Sheep Brings Halloween to New Year's Eve",
+      "summary": "Shaun's third film mixes glowing colours, a Bigfoot-like farmer and spooky music for Halloween fun at any time of year."
+    },
+    {
+      "id": "2026-12-31-fun-3",
       "source": "BBC Tennis",
-      "time_ago": "Wed, 30 Dec 2026 09:34:42 GMT",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Wed, 30 Dec 2026 09:34:42 GMT",
-      "image_url": "/article_images/fun-saf23ebcaa67c28cc.webp",
+      "time_ago": "Wed, 30 Dec 2026 22:49:42 GMT",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Wed, 30 Dec 2026 22:49:42 GMT",
+      "image_url": "/article_images/fun-s117c611e60da2395.webp",
       "category": "Fun",
-      "title": "Emma Raducanu Is Ready to Return, but Expects Bumps",
-      "summary": "After seven months out with a leg stress fracture, Emma Raducanu returns at the United Cup on 2 January, confident but expecting hiccups."
-    },
-    {
-      "id": "2026-12-30-fun-3",
-      "source": "Billboard",
-      "time_ago": "Wed, 30 Dec 2026 06:06:16 +0000",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Wed, 30 Dec 2026 06:06:16 +0000",
-      "image_url": "/article_images/fun-sb035a4e7d528fd56.webp",
-      "category": "Fun",
-      "title": "Three Members Will Leave EXO in Early 2027",
-      "summary": "Baekhyun, Chen, and Xiumin will leave EXO on 8 January 2027 when their contracts end, leaving a reported six-member group."
+      "title": "Musetti Stuns Djokovic to Win Six Kings Title",
+      "summary": "Stand-in Lorenzo Musetti beat Medvedev, Alcaraz and Djokovic to win the Six Kings Slam and a golden racket."
     }
   ]
 }

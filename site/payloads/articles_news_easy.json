@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2026-12-30-news-1",
-      "source": "BBC News",
-      "time_ago": "Wed, 30 Dec 2026 07:34:28 GMT",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Wed, 30 Dec 2026 07:34:28 GMT",
-      "image_url": "/article_images/news-s2b5963e10877b789.webp",
+      "id": "2026-12-31-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Wed, 30 Dec 2026 19:31:26 -0500",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Wed, 30 Dec 2026 19:31:26 -0500",
+      "image_url": "/article_images/news-s6cf655837ae2473a.webp",
       "category": "News",
-      "title": "U.S. Says It Is Talking With Cuba After Strike",
-      "summary": "Trump said the U.S. is in daily talks with Cuba after Monday's strike on a Havana shipyard, while Cuba and others condemned the attack and denied Cuba posed a threat."
+      "title": "Storm Pushes Rose Parade to Another Day",
+      "summary": "Heavy rain and 45 mph gusts have pushed Pasadena's Rose Parade off New Year's Day, possibly to January 2."
     },
     {
-      "id": "2026-12-30-news-2",
+      "id": "2026-12-31-news-2",
       "source": "BBC News",
-      "time_ago": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "image_url": "/article_images/news-sefe5eb217b66137a.webp",
+      "time_ago": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "image_url": "/article_images/news-s89b92271a44367f4.webp",
       "category": "News",
-      "title": "Google Says Hackers Stole Code for Two AI Models",
-      "summary": "Google said hackers broke into a testing system on December 24 and 25 and stole code for its Gemini 4 Hydrogen and Carbon AI models, with no sign customer data was taken."
+      "title": "New U.S. Law Bans Chinese Cars Until at Least 2042",
+      "summary": "A bipartisan law bans Chinese cars and related technology in the U.S., and China says it firmly opposes the move."
     },
     {
-      "id": "2026-12-30-news-3",
-      "source": "CBC World",
-      "time_ago": "Tue, 29 Dec 2026 11:55:00 EST",
-      "mined_at": "2026-12-30T11:08:05+00:00",
-      "source_published_at": "Tue, 29 Dec 2026 11:55:00 EST",
-      "image_url": "/article_images/news-s0dbd0b19df8ab99e.webp",
+      "id": "2026-12-31-news-3",
+      "source": "BBC News",
+      "time_ago": "Thu, 31 Dec 2026 06:49:42 GMT",
+      "mined_at": "2026-12-31T11:09:46+00:00",
+      "source_published_at": "Thu, 31 Dec 2026 06:49:42 GMT",
+      "image_url": "/article_images/news-sf09a1bece7687d65.webp",
       "category": "News",
-      "title": "South Korea May End Year With No Foreign Adoptions",
-      "summary": "South Korea is set to finish 2026 with no foreign adoptions by non-relatives for the first time in seven decades, as it moves to end the program by 2029."
+      "title": "New Year Ceasefire in Ukraine Appears to Hold",
+      "summary": "Ukraine had a quiet night as a 48-hour truce began, alongside a large prisoner exchange with Russia."
     }
   ]
 }

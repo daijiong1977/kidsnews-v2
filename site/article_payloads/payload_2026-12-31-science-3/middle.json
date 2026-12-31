@@ -1,0 +1,125 @@
+{
+  "title": "Do New Year's Resolutions Work? More Than You Might Think",
+  "summary": "January arrives with big ambitions and a brand-new pair of running shoes. A few weeks later, the shoes sit untouched in the closet. So do New Year's resolutions actually work? New research led by Stockholm University offers an encouraging answer.\n\nNearly 60 percent of people who responded to a survey a year after making their resolutions reported they were still largely following through. The study, published in the scientific journal PLOS One, builds on earlier work by the same team in 2020. Of 554 people who completed the initial questionnaire, 453 responded to the final survey one year later.\n\nSuccess faded over time, but not to zero. By the end of January, 81 percent of respondents reported following through fully or partially. That dropped to 67 percent by April. By December, 59.4 percent reported successfully keeping their resolution.\n\nSurprisingly, some widely recommended strategies offered no clear advantage. A group that received traditional advice, such as asking a friend for support, setting intermediate goals, or making a goal specific or measurable, did no better overall than a group that received no advice at all. Participants who set SMART goals, meaning specific, measurable, attractive, realistic and time-bound, reported the highest success rate at around 70 percent, compared with 57.8 percent for no advice. Just over 53 percent of those with a support person and just over 56 percent of those with intermediate goals succeeded.\n\nThe most popular resolutions were exercise at 32 percent, weight loss at 13 percent, and healthier eating at 11 percent. Women and men reported nearly identical success, 59 and 60 percent.\n\nResearcher Per Carlbring advises thinking long term, like steering toward a lighthouse even when the path zigzags. Next, the team will test whether an AI coach checking in through 2027 helps people stick with their goals.",
+  "why_it_matters": "Many people assume resolutions are doomed, but the study suggests most resolution-makers keep going in some form. How a goal is framed may matter more than simply asking a friend for support.",
+  "image_url": "/article_images/science-s3741e96b42d5558f.webp",
+  "keywords": [
+    {
+      "term": "resolutions",
+      "explanation": "Firm decisions to do something, often made at the start of a new year."
+    },
+    {
+      "term": "questionnaire",
+      "explanation": "A set of written questions used to collect information from people."
+    },
+    {
+      "term": "intermediate goals",
+      "explanation": "Smaller targets set along the way toward a bigger goal."
+    },
+    {
+      "term": "measurable",
+      "explanation": "Able to be checked with numbers or clear evidence of progress."
+    },
+    {
+      "term": "SMART goals",
+      "explanation": "Goals that are specific, measurable, attractive, realistic and time-bound."
+    },
+    {
+      "term": "AI coach",
+      "explanation": "A computer program using artificial intelligence to encourage and guide someone toward a goal."
+    }
+  ],
+  "questions": [
+    {
+      "question": "About what share of respondents were still largely following their resolution after a year?",
+      "options": [
+        "More than 95 percent",
+        "Nearly 60 percent",
+        "About 10 percent",
+        "Exactly 25 percent"
+      ],
+      "correct_answer": "Nearly 60 percent"
+    },
+    {
+      "question": "Which university led the research?",
+      "options": [
+        "Stockholm University",
+        "Oxford University",
+        "The University of Tokyo",
+        "Harvard University"
+      ],
+      "correct_answer": "Stockholm University"
+    },
+    {
+      "question": "How did success change between January and December?",
+      "options": [
+        "It fell from 81 percent to 59.4 percent",
+        "It fell to zero by April",
+        "It rose from 59.4 to 81 percent",
+        "It stayed at 100 percent"
+      ],
+      "correct_answer": "It fell from 81 percent to 59.4 percent"
+    },
+    {
+      "question": "Which group reported the highest success rate?",
+      "options": [
+        "People with a support person",
+        "People who set SMART goals",
+        "People who received no advice",
+        "People with intermediate goals"
+      ],
+      "correct_answer": "People who set SMART goals"
+    },
+    {
+      "question": "What was the most popular resolution?",
+      "options": [
+        "Exercise",
+        "Weight loss",
+        "Healthier eating",
+        "Saving money"
+      ],
+      "correct_answer": "Exercise"
+    },
+    {
+      "question": "What will the team test next?",
+      "options": [
+        "Whether friends should set goals for each other",
+        "Whether an AI coach checking in through 2027 helps",
+        "Whether resolutions work better in summer",
+        "Whether running shoes improve success"
+      ],
+      "correct_answer": "Whether an AI coach checking in through 2027 helps"
+    }
+  ],
+  "background_read": [
+    "A New Year's resolution is a promise people make to change a habit or reach a goal in the year ahead, such as exercising more or eating more healthily.",
+    "Researchers often study habits by asking people questions over time and comparing how different kinds of advice or support affect what they actually do.",
+    "Breaking a large goal into clear, checkable steps is a common strategy, but whether it works better than other approaches is a question for evidence.",
+    "Following the same people for a full year shows whether early enthusiasm fades completely or whether many keep going."
+  ],
+  "Article_Structure": [
+    "LEAD: New Year's resolutions may work better than their reputation suggests.",
+    "KEY FINDING: Nearly six in ten respondents were still largely following through after a year.",
+    "  ├─ WHO: Researchers led by Stockholm University, studying hundreds of resolution-makers",
+    "  └─ WHEN: Success was tracked from January through December",
+    "EVIDENCE: Follow-through fell over time but stayed well above zero, and SMART goals did best at around 70 percent.",
+    "OPEN QUESTION: Whether an AI coach checking in through 2027 helps people stick with their goals."
+  ],
+  "perspectives": [
+    {
+      "perspective": "Per Carlbring",
+      "description": "He advises thinking long term, like steering toward a lighthouse even when the path zigzags."
+    },
+    {
+      "perspective": "The research team",
+      "description": "They offer an encouraging answer: success faded over the year, but not to zero."
+    }
+  ],
+  "mined_at": "2026-12-31T11:09:46+00:00",
+  "source_published_at": "Wed, 30 Dec 2026 09:13:57 EST",
+  "source_name": "ScienceDaily All",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+  "category": "Science",
+  "source_word_count": 682,
+  "detail_status": "full"
+}
