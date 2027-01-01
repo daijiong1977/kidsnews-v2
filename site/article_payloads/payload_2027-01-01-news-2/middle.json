@@ -1,0 +1,129 @@
+{
+  "title": "California Starts the New Year With Heavy Rain and Mountain Snow",
+  "summary": "California rang in the New Year under a powerful winter storm. On Friday, heavy rain flooded streets and caused mudslides in southern parts of the state, while blinding snow fell in the mountains. It followed a short break after three days of thunderstorms. Meteorologists warned that the strongest rain was expected to start around midnight, as people celebrated the new year, and last through much of Friday. The National Weather Service told residents not to let the break in rain fool them.\n\nAround Los Angeles, residents braced for up to 25 centimetres of rain in the city and as much as 41 centimetres at higher elevations. Wind gusts could reach 96 kilometres per hour, and forecasters said tornadoes were possible. On Thursday, a tornado with winds reaching 120 kilometres per hour touched down in Altadena, northeast of Los Angeles. One resident's trailer flipped over, but he crawled out unhurt. In Topanga Canyon, near Malibu, fire crews rescued several families trapped in their homes by a landslide and rising floodwater.\n\nThe storm even changed a famous tradition. Officials took the unusual step of postponing the 138th Rose Parade in Pasadena, which usually draws hundreds of thousands of spectators on New Year's Day. It will now take place on Saturday, although the Rose Bowl college football game was still set for Friday evening.\n\nLos Angeles's newly elected mayor, Nithya Raman, urged people to avoid unnecessary travel and stay away from flooded streets. Mandatory evacuation orders remained in place for more than 200 vulnerable properties. Farther north, heavy snow caused spinouts on Interstate 80 in the Sierra Nevada, and officials closed the road over Donner Summit. Some mountain areas could see 1.8 to 3.7 metres of snow by the end of the week.",
+  "why_it_matters": "Severe storms can quickly turn roads, homes, and hillsides dangerous, so warnings and evacuation orders can save lives. The storm also shows how weather can disrupt even long-running public traditions.",
+  "image_url": "/article_images/news-se1935d586500f904.webp",
+  "keywords": [
+    {
+      "term": "Meteorologists",
+      "explanation": "Scientists who study weather and make forecasts."
+    },
+    {
+      "term": "mudslides",
+      "explanation": "Masses of wet earth that slide down a slope."
+    },
+    {
+      "term": "elevations",
+      "explanation": "Heights of places above sea level."
+    },
+    {
+      "term": "gusts",
+      "explanation": "Sudden, strong bursts of wind."
+    },
+    {
+      "term": "mandatory evacuation orders",
+      "explanation": "Official instructions that people must leave an area for safety."
+    },
+    {
+      "term": "spinouts",
+      "explanation": "Losses of control that make a vehicle turn or slide around."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did the storm bring to southern California on Friday?",
+      "options": [
+        "Heavy rain, flooded streets, and mudslides",
+        "Volcanic ash",
+        "Only clear skies",
+        "A heat wave"
+      ],
+      "correct_answer": "Heavy rain, flooded streets, and mudslides"
+    },
+    {
+      "question": "How much rain could higher elevations near Los Angeles get?",
+      "options": [
+        "As much as 41 centimetres",
+        "Up to 5 centimetres",
+        "Exactly 96 centimetres",
+        "No rain at all"
+      ],
+      "correct_answer": "As much as 41 centimetres"
+    },
+    {
+      "question": "What happened in Altadena on Thursday?",
+      "options": [
+        "A tornado flipped a resident's trailer",
+        "A road over Donner Summit reopened",
+        "The Rose Parade was held early",
+        "Families were rescued from a canyon"
+      ],
+      "correct_answer": "A tornado flipped a resident's trailer"
+    },
+    {
+      "question": "Why was the Rose Parade unusual this year?",
+      "options": [
+        "It became a football game",
+        "It had no spectators by design",
+        "It was moved to Saturday because officials postponed it",
+        "It was held indoors"
+      ],
+      "correct_answer": "It was moved to Saturday because officials postponed it"
+    },
+    {
+      "question": "What did Mayor Nithya Raman urge people to do?",
+      "options": [
+        "Drive through flooded streets",
+        "Go to the mountains to watch snow",
+        "Ignore evacuation orders",
+        "Avoid unnecessary travel and flooded streets"
+      ],
+      "correct_answer": "Avoid unnecessary travel and flooded streets"
+    },
+    {
+      "question": "What happened on Interstate 80 in the Sierra Nevada?",
+      "options": [
+        "A tornado touched down there",
+        "The Rose Bowl game was moved there",
+        "It was widened",
+        "Heavy snow caused spinouts and officials closed the road over Donner Summit"
+      ],
+      "correct_answer": "Heavy snow caused spinouts and officials closed the road over Donner Summit"
+    }
+  ],
+  "background_read": [
+    "A winter storm can bring heavy rain to low places and snow to colder mountain areas at the same time.",
+    "Very wet ground can flood streets and loosen soil on hillsides, which can lead to mudslides or landslides.",
+    "Weather services warn people about dangerous conditions, and local officials may order evacuations when staying home is unsafe.",
+    "Big public events may be postponed when flooding or dangerous travel makes gathering unsafe."
+  ],
+  "Article_Structure": [
+    "LEAD: A powerful winter storm hit California as the new year began.",
+    "KEY EVENT: Heavy rain flooded southern areas while deep snow fell in the mountains.",
+    "  ├─ WHO: Residents, fire crews, forecasters, and local officials",
+    "  └─ WHERE: Los Angeles, Pasadena, Topanga Canyon, and the Sierra Nevada",
+    "EVIDENCE: Rain totals, wind gusts, a tornado, rescues, and a postponed parade showed the storm's force.",
+    "OPEN QUESTION: How much more rain and snow would fall before the storm ended."
+  ],
+  "perspectives": [
+    {
+      "perspective": "National Weather Service",
+      "description": "It told residents not to let the break in rain fool them."
+    },
+    {
+      "perspective": "Forecasters",
+      "description": "They said tornadoes were possible and strong wind gusts could occur."
+    },
+    {
+      "perspective": "Mayor Nithya Raman",
+      "description": "She urged people to avoid unnecessary travel and stay away from flooded streets."
+    }
+  ],
+  "mined_at": "2027-01-01T11:09:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 04:49:22 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
+  "category": "News",
+  "source_word_count": 525,
+  "detail_status": "full"
+}

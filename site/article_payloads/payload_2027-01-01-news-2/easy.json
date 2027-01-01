@@ -1,0 +1,126 @@
+{
+  "title": "California Starts the New Year With Heavy Rain and Mountain Snow",
+  "summary": "California began the new year with a powerful winter storm. On Friday, heavy rain flooded streets and caused mudslides in the south, while thick snow fell in the mountains. Weather experts warned the strongest rain would start around midnight and last through much of Friday.\n\nLos Angeles could get up to 25 centimetres of rain, and higher places as much as 41 centimetres. Gusts could reach 96 kilometres per hour, and tornadoes were possible. On Thursday, a tornado in Altadena flipped a resident's trailer, but he crawled out unhurt. In Topanga Canyon, fire crews rescued several families trapped by a landslide and rising floodwater.\n\nOfficials postponed the 138th Rose Parade in Pasadena until Saturday. The Rose Bowl football game was still planned for Friday evening.\n\nMayor Nithya Raman urged people to avoid unnecessary travel and flooded streets. More than 200 properties remained under evacuation orders. Farther north, snow closed Interstate 80 over Donner Summit; some areas could get 1.8 to 3.7 metres by week's end.",
+  "why_it_matters": "Severe storms can change a child's travel, school, and family plans and make familiar streets or roads unsafe.",
+  "image_url": "/article_images/news-se1935d586500f904.webp",
+  "keywords": [
+    {
+      "term": "mudslides",
+      "explanation": "Mudslides happen when wet earth and rocks slide down a slope."
+    },
+    {
+      "term": "Gusts",
+      "explanation": "Gusts are sudden, strong bursts of wind."
+    },
+    {
+      "term": "tornadoes",
+      "explanation": "Tornadoes are spinning columns of air that can damage buildings and trees."
+    },
+    {
+      "term": "landslide",
+      "explanation": "A landslide is a mass of earth or rock moving suddenly down a slope."
+    },
+    {
+      "term": "evacuation orders",
+      "explanation": "Evacuation orders tell people to leave an area because staying could be dangerous."
+    },
+    {
+      "term": "Summit",
+      "explanation": "A summit is the highest point of a mountain or mountain pass."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What did heavy rain cause in southern California?",
+      "options": [
+        "Closed beaches only",
+        "A heat wave",
+        "A power cut in every city",
+        "Flooded streets and mudslides"
+      ],
+      "correct_answer": "Flooded streets and mudslides"
+    },
+    {
+      "question": "How much rain could Los Angeles get?",
+      "options": [
+        "Up to 25 centimetres",
+        "Less than one centimetre",
+        "Exactly 41 centimetres",
+        "Up to 96 centimetres"
+      ],
+      "correct_answer": "Up to 25 centimetres"
+    },
+    {
+      "question": "What happened to the resident in Altadena?",
+      "options": [
+        "He was trapped by floodwater",
+        "Fire crews rescued him from a canyon",
+        "His trailer flipped in a tornado, but he crawled out unhurt",
+        "He postponed the Rose Parade"
+      ],
+      "correct_answer": "His trailer flipped in a tornado, but he crawled out unhurt"
+    },
+    {
+      "question": "Whom did fire crews rescue in Topanga Canyon?",
+      "options": [
+        "Football players",
+        "Several families trapped by a landslide and rising floodwater",
+        "Drivers on Interstate 80",
+        "People at the Rose Bowl"
+      ],
+      "correct_answer": "Several families trapped by a landslide and rising floodwater"
+    },
+    {
+      "question": "What happened to the Rose Parade in Pasadena?",
+      "options": [
+        "It was postponed until Saturday",
+        "It finished early",
+        "It was moved to Los Angeles",
+        "It was cancelled forever"
+      ],
+      "correct_answer": "It was postponed until Saturday"
+    },
+    {
+      "question": "Why was Interstate 80 closed over Donner Summit?",
+      "options": [
+        "Snow closed it",
+        "A tornado flipped a trailer there",
+        "Floodwater covered every lane",
+        "A parade blocked it"
+      ],
+      "correct_answer": "Snow closed it"
+    }
+  ],
+  "background_read": [
+    "A powerful winter storm can bring heavy rain to low places and thick snow to mountains at the same time.",
+    "Too much rain can flood streets and loosen soil on hillsides, causing mudslides or landslides.",
+    "Officials may close roads, delay events, or order people to leave when travel and homes become unsafe."
+  ],
+  "Article_Structure": [
+    "WHO: California residents, weather experts, fire crews, officials, and Mayor Nithya Raman",
+    "WHAT: A powerful winter storm flooded streets, caused mudslides and a tornado, trapped families, and closed a mountain highway with snow",
+    "WHERE: Southern California, including Los Angeles, Altadena, Topanga Canyon, and Pasadena, and farther north over Donner Summit",
+    "WHY: Officials postponed the Rose Parade, urged people to avoid flooded streets, and kept evacuation orders in place to protect people from the storm"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Weather experts",
+      "description": "They warned that the strongest rain would start around midnight and last through much of Friday."
+    },
+    {
+      "perspective": "Mayor Nithya Raman",
+      "description": "She urged people to avoid unnecessary travel and flooded streets."
+    },
+    {
+      "perspective": "Officials",
+      "description": "They postponed the Rose Parade until Saturday while keeping the Rose Bowl game planned for Friday evening."
+    }
+  ],
+  "mined_at": "2027-01-01T11:09:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 04:49:22 EST",
+  "source_name": "CBC World",
+  "source_url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
+  "category": "News",
+  "source_word_count": 525,
+  "detail_status": "full"
+}

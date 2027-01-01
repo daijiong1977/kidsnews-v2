@@ -1,0 +1,122 @@
+{
+  "title": "Slow Earthquakes May Point to Where the Next Big One Strikes",
+  "summary": "Some earthquakes are so slow that nobody feels them. These silent movements, called slow earthquakes, release stress over days or months instead of shaking the ground in seconds. Now scientists are using them to work out where future major earthquakes are most likely to happen.\n\nSeismologist Marino Protti in Costa Rica has studied slow earthquakes for years. Three months before a magnitude 7.6 earthquake struck the Nicoya Peninsula on September 5, 2012, his team had published a precise map of the locked patch of fault where stress was building up. That was exactly where the earthquake later ruptured.\n\nProtti explains that predicting an earthquake exactly, including when it will happen, remains very difficult. Instead, researchers focus on anticipation: using instruments to find where tectonic plates are locked together and measure how much energy has built up. That tells them where the next major earthquake is most likely, even if they cannot say the exact moment.\n\nSlow earthquakes usually happen at subduction zones, where one tectonic plate slides beneath another. As parts of the fault slip gently, they can push stress toward nearby locked patches. Sometimes these slow slips release energy equal to a magnitude 7.0 earthquake or more, spread over weeks or months. Occasionally, they can even help trigger a larger rupture.\n\nSlow earthquakes were first detected in Japan in 1997, once high-precision GPS networks arrived.\n\nCosta Rica is an ideal natural laboratory. The Cocos plate slides under the Caribbean plate close to the coast, and the Nicoya and Osa peninsulas sit right above the fault. There, scientists use 33 geodetic receivers anchored to bedrock to track movements of the crust to the millimeter.",
+  "why_it_matters": "If slow earthquakes reveal where stress is building up, communities near locked faults could prepare better for major earthquakes, even though the exact timing still cannot be predicted.",
+  "image_url": "/article_images/science-sd25c9112b99d65e1.webp",
+  "keywords": [
+    {
+      "term": "seismologist",
+      "explanation": "A scientist who studies earthquakes and movements inside the Earth."
+    },
+    {
+      "term": "magnitude",
+      "explanation": "A number that measures how strong an earthquake is."
+    },
+    {
+      "term": "subduction zones",
+      "explanation": "Places where one tectonic plate slides beneath another."
+    },
+    {
+      "term": "tectonic plates",
+      "explanation": "The huge pieces of Earth's outer layer that slowly move against each other."
+    },
+    {
+      "term": "geodetic receivers",
+      "explanation": "Instruments that precisely measure positions and tiny movements of the ground."
+    },
+    {
+      "term": "locked patch",
+      "explanation": "A part of a fault that is stuck while stress builds up around it."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How are slow earthquakes different from ordinary ones?",
+      "options": [
+        "They release stress over days or months instead of shaking the ground in seconds",
+        "They can be felt by everyone nearby",
+        "They are always stronger",
+        "They only happen under the ocean"
+      ],
+      "correct_answer": "They release stress over days or months instead of shaking the ground in seconds"
+    },
+    {
+      "question": "What had Marino Protti's team published three months before the 2012 Nicoya Peninsula earthquake?",
+      "options": [
+        "A warning naming the exact day",
+        "A list of slow earthquakes in Japan",
+        "A map of the Cocos plate",
+        "A precise map of the locked patch of fault where stress was building up"
+      ],
+      "correct_answer": "A precise map of the locked patch of fault where stress was building up"
+    },
+    {
+      "question": "According to Protti, what remains very difficult?",
+      "options": [
+        "Measuring ground movement",
+        "Finding locked plates",
+        "Predicting an earthquake exactly, including when it will happen",
+        "Placing receivers on bedrock"
+      ],
+      "correct_answer": "Predicting an earthquake exactly, including when it will happen"
+    },
+    {
+      "question": "Where do slow earthquakes usually happen?",
+      "options": [
+        "Under volcanoes",
+        "Only in Costa Rica",
+        "At subduction zones, where one tectonic plate slides beneath another",
+        "In the middle of tectonic plates"
+      ],
+      "correct_answer": "At subduction zones, where one tectonic plate slides beneath another"
+    },
+    {
+      "question": "How much energy can a slow slip sometimes release?",
+      "options": [
+        "Less than a magnitude 2.0 earthquake",
+        "None at all",
+        "Exactly the same as every big earthquake",
+        "Equal to a magnitude 7.0 earthquake or more, spread over weeks or months"
+      ],
+      "correct_answer": "Equal to a magnitude 7.0 earthquake or more, spread over weeks or months"
+    },
+    {
+      "question": "How do scientists in Costa Rica track movements of the crust?",
+      "options": [
+        "With rock art",
+        "With 33 geodetic receivers anchored to bedrock, to the millimeter",
+        "By counting small earthquakes only",
+        "By watching the ocean"
+      ],
+      "correct_answer": "With 33 geodetic receivers anchored to bedrock, to the millimeter"
+    }
+  ],
+  "background_read": [
+    "Earth's outer layer is broken into huge tectonic plates that move very slowly, and earthquakes happen where these plates push, pull or slide past each other.",
+    "At a subduction zone, one plate slides beneath another, and parts of the boundary can lock together while stress builds up over time.",
+    "When a locked part finally breaks, the stored energy is released suddenly as shaking, but some parts slip slowly and silently instead.",
+    "Precise instruments on the ground and in space let scientists measure these tiny movements and map where stress is gathering."
+  ],
+  "Article_Structure": [
+    "LEAD: Silent slow earthquakes may point to where the next big one strikes",
+    "KEY EVENT: A locked fault patch mapped in Costa Rica later ruptured in a magnitude 7.6 quake",
+    "  ├─ WHO: Seismologist Marino Protti and his team",
+    "  └─ WHEN: The map came three months before September 5, 2012",
+    "HOW IT WORKS: Slow slips at subduction zones push stress toward nearby locked patches",
+    "EVIDENCE: 33 geodetic receivers track crust movements to the millimeter in Costa Rica",
+    "OPEN QUESTION: Scientists can say where a major quake is most likely, but not the exact moment"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Marino Protti on prediction",
+      "description": "Predicting an earthquake exactly, including when it will happen, remains very difficult; researchers instead focus on anticipation, finding where plates are locked and how much energy has built up."
+    }
+  ],
+  "mined_at": "2027-01-01T11:09:50+00:00",
+  "source_published_at": "Thu, 31 Dec 2026 19:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+  "category": "Science",
+  "source_word_count": 972,
+  "detail_status": "full"
+}
