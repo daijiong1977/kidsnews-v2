@@ -1,0 +1,122 @@
+{
+  "title": "California Storm Brings Floods, Snow and Tornadoes",
+  "summary": "California began the new year with another powerful winter storm. Rain flooded some areas, the coast was drenched, and mountains were buried in snow. Flash flood warnings were in effect in Los Angeles, which was expected to get up to 10 inches of rain. Parts of Los Angeles County could get more than a foot by Saturday.\n\nThe city's new mayor urged people to stay off the roads unless travel was absolutely necessary. Parts of coastal Southern California were under a tornado watch. The National Weather Service confirmed one tornado in Ventura County and another in Altadena the day before. Winds of 75 miles an hour destroyed mobile homes in Altadena, including Neil Smith's home. He escaped.\n\nThe Rose Parade in Pasadena was postponed until tomorrow, its first weather delay in 138 years. The Rose Bowl game between Texas and Wake Forest was also moved to tomorrow afternoon. Crews made at least six water rescues in Los Angeles County. Forecasters said a powerful El Niño is fueling the storms, and mountains could get six to 12 feet of snow.",
+  "why_it_matters": "Storm warnings can change your travel and safety, so knowing what to do in bad weather matters.",
+  "image_url": "/article_images/news-sc90b341d4b18fc4b.webp",
+  "keywords": [
+    {
+      "term": "drenched",
+      "explanation": "Drenched means completely soaked with water."
+    },
+    {
+      "term": "Flash flood",
+      "explanation": "A flash flood is a sudden flood caused by heavy rain."
+    },
+    {
+      "term": "tornado watch",
+      "explanation": "A tornado watch means conditions could allow a tornado to form."
+    },
+    {
+      "term": "postponed",
+      "explanation": "Postponed means moved to a later time."
+    },
+    {
+      "term": "mobile homes",
+      "explanation": "Mobile homes are houses that can be moved from place to place."
+    },
+    {
+      "term": "El Niño",
+      "explanation": "El Niño is a warming pattern in the Pacific Ocean that affects weather."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How much rain was Los Angeles expected to get?",
+      "options": [
+        "Up to 2 inches",
+        "More than a foot everywhere",
+        "Up to 10 inches",
+        "Six to 12 feet"
+      ],
+      "correct_answer": "Up to 10 inches"
+    },
+    {
+      "question": "What did the city's new mayor urge people to do?",
+      "options": [
+        "Drive to the mountains",
+        "Go to the Rose Parade",
+        "Leave California",
+        "Stay off the roads unless travel was absolutely necessary"
+      ],
+      "correct_answer": "Stay off the roads unless travel was absolutely necessary"
+    },
+    {
+      "question": "Where did the National Weather Service confirm tornadoes?",
+      "options": [
+        "Los Angeles and Pasadena",
+        "The coast and the mountains",
+        "Texas and Wake Forest",
+        "Ventura County and Altadena"
+      ],
+      "correct_answer": "Ventura County and Altadena"
+    },
+    {
+      "question": "How fast were the winds that destroyed mobile homes in Altadena?",
+      "options": [
+        "100 miles an hour",
+        "50 miles an hour",
+        "25 miles an hour",
+        "75 miles an hour"
+      ],
+      "correct_answer": "75 miles an hour"
+    },
+    {
+      "question": "What was postponed for its first weather delay in 138 years?",
+      "options": [
+        "School in Los Angeles",
+        "Water rescues",
+        "The Rose Bowl game",
+        "The Rose Parade in Pasadena"
+      ],
+      "correct_answer": "The Rose Parade in Pasadena"
+    },
+    {
+      "question": "What did forecasters say is fueling the storms?",
+      "options": [
+        "Flash flood warnings",
+        "Mountain snow",
+        "A powerful El Niño",
+        "A tornado watch"
+      ],
+      "correct_answer": "A powerful El Niño"
+    }
+  ],
+  "background_read": [
+    "El Niño is a warming pattern in the Pacific Ocean that can change weather far away.",
+    "It can bring heavier rain and snow to parts of California during winter storms.",
+    "Flash floods and tornadoes can form quickly during strong storms, so warnings tell people when to stay in safer places."
+  ],
+  "Article_Structure": [
+    "WHO: People in California, Los Angeles' new mayor, the National Weather Service, rescue crews, and forecasters",
+    "WHAT: A powerful winter storm brought floods, snow, tornadoes, and damaging winds",
+    "WHERE: California, including Los Angeles, Ventura County, Altadena, and Pasadena",
+    "WHY: Forecasters said a powerful El Niño is fueling the storms"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Los Angeles' new mayor",
+      "description": "The mayor urged people to stay off the roads unless travel was absolutely necessary."
+    },
+    {
+      "perspective": "Forecasters",
+      "description": "They said a powerful El Niño is fueling the storms."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 18:55:56 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+  "category": "News",
+  "source_word_count": 584,
+  "detail_status": "full"
+}

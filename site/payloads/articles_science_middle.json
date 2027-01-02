@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2027-01-01-science-1",
-      "source": "Space.com",
-      "time_ago": "Thu, 31 Dec 2026 13:00:00 +0000",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 13:00:00 +0000",
-      "image_url": "/article_images/science-sc929d3bed8812e59.webp",
+      "id": "2027-01-02-science-1",
+      "source": "ScienceDaily Strange & Offbeat",
+      "time_ago": "Thu, 31 Dec 2026 09:48:01 EST",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Thu, 31 Dec 2026 09:48:01 EST",
+      "image_url": "/article_images/science-s8a6030b6bf23ac05.webp",
       "category": "Science",
-      "title": "2027 Is Packed With Sky Shows, From Supermoons to a Ring of Fire",
-      "summary": "2027 offers supermoons, eclipses, bright planets and meteor showers, starting with Venus and the Quadrantids in January."
+      "title": "A 'Blind Snake' Hidden in Plain Sight",
+      "summary": "Brazilian researchers identified Siphonops maria, a burrowing amphibian that had been mistaken for another species since 1902."
     },
     {
-      "id": "2027-01-01-science-2",
-      "source": "ScienceDaily Top Environment",
-      "time_ago": "Thu, 31 Dec 2026 04:07:41 EST",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 04:07:41 EST",
-      "image_url": "/article_images/science-s6b79fa6f1607fac0.webp",
-      "category": "Science",
-      "title": "Australia's Bizarre Ancient Crocodiles Ruled for 50 Million Years",
-      "summary": "Ancient mekosuchines, from giants to island dwarfs, dominated Australasia for over 50 million years before vanishing."
-    },
-    {
-      "id": "2027-01-01-science-3",
+      "id": "2027-01-02-science-2",
       "source": "Live Science",
-      "time_ago": "Thu, 31 Dec 2026 19:00:00 +0000",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 19:00:00 +0000",
-      "image_url": "/article_images/science-sd25c9112b99d65e1.webp",
+      "time_ago": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "image_url": "/article_images/science-se4db013032992026.webp",
       "category": "Science",
-      "title": "Slow Earthquakes May Point to Where the Next Big One Strikes",
-      "summary": "Silent slow earthquakes in Costa Rica help scientists map locked fault patches where major quakes are most likely."
+      "title": "Big Space Missions to Watch in 2027",
+      "summary": "In 2027, missions aim for the moon's south pole, a commercial space station, and a search for a second Earth."
+    },
+    {
+      "id": "2027-01-02-science-3",
+      "source": "Live Science",
+      "time_ago": "Sat, 02 Jan 2027 10:00:00 +0000",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Sat, 02 Jan 2027 10:00:00 +0000",
+      "image_url": "/article_images/science-sd02bc1cabf9bbb91.webp",
+      "category": "Science",
+      "title": "Could the Periodic Table Grow an Eighth Row?",
+      "summary": "Element 118 completes row seven, but scientists think heavier elements could one day start an eighth row."
     }
   ]
 }

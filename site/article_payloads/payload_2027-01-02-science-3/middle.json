@@ -1,0 +1,130 @@
+{
+  "title": "Could the Periodic Table Grow an Eighth Row?",
+  "summary": "The periodic table looks finished. Its last element is number 118, oganesson, a short-lived synthetic element at the bottom right, under radon. It completes the seventh row. But scientists say tens more heavier elements may be waiting to be created, so the table is still a work in progress.\n\nExperts say an eighth row is closer than you might think.\n\nRussian chemist Dmitri Mendeleev arranged the 63 elements known in 1869 into a grid. Rows, called periods, ordered elements by increasing atomic weight, later understood as number of protons. Columns, called groups, collected elements with similar properties. Mendeleev left gaps for elements not yet discovered.\n\nThe pattern comes from atomic structure. Protons are positively charged and repel each other. Neutrons are neutral and can act like glue, binding protons together. Nuclear scientist Christoph Düllmann described a competition between these forces. In lighter elements, the strong nuclear force usually wins. At higher atomic numbers, the push between protons, called Coulomb repulsion, grows, making heavier isotopes unstable.\n\nThe most extreme are superheavy elements, with 104 or more protons. Nuclear chemist Jacklyn Gates said scientists once thought such elements could not physically be made. Yet particle accelerators have smashed smaller nuclei together for 60 years, first creating element 104 in the 1960s and element 117 in 2010. Element 118 is still the heaviest created.\n\nTo make a new element, scientists need enough energy to overcome repulsion, but not so much that the nucleus falls apart. Fragments with a magic number of protons or neutrons help, because filled nuclear shells are especially stable. The magic numbers are 2, 8, 20, 28, 50, 82 and 126. Gates said only three ways exist to make superheavy elements. An eighth row will take careful recipes.",
+  "why_it_matters": "Creating an eighth row would test how far matter can be pushed before nuclei fall apart, and it would extend a table that has guided chemistry since Mendeleev. Each new superheavy element also checks whether the patterns behind the table still hold at the extreme edge.",
+  "image_url": "/article_images/science-sd02bc1cabf9bbb91.webp",
+  "keywords": [
+    {
+      "term": "synthetic",
+      "explanation": "Made by people in a laboratory rather than found ready-made in nature."
+    },
+    {
+      "term": "protons",
+      "explanation": "Positively charged particles in an atom's nucleus that repel each other."
+    },
+    {
+      "term": "neutrons",
+      "explanation": "Neutral particles in the nucleus that can help bind protons together."
+    },
+    {
+      "term": "Coulomb repulsion",
+      "explanation": "The push between positively charged protons that grows stronger in heavier elements."
+    },
+    {
+      "term": "superheavy elements",
+      "explanation": "Elements with 104 or more protons, the heaviest and least stable kind."
+    },
+    {
+      "term": "particle accelerators",
+      "explanation": "Machines that smash smaller nuclei together to create new elements."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the last element on the periodic table today?",
+      "options": [
+        "Radon, at the bottom right",
+        "Element 118, oganesson",
+        "Element 104, made in the 1960s",
+        "Element 117, made in 2010"
+      ],
+      "correct_answer": "Element 118, oganesson"
+    },
+    {
+      "question": "Why did Dmitri Mendeleev leave gaps in his table?",
+      "options": [
+        "For elements he thought were unimportant",
+        "For elements that had not yet been discovered",
+        "Because the grid was too small",
+        "To separate metals from gases"
+      ],
+      "correct_answer": "For elements that had not yet been discovered"
+    },
+    {
+      "question": "What roles do protons and neutrons play in the nucleus?",
+      "options": [
+        "Both protons and neutrons are positively charged",
+        "Neutrons decide the element's row and protons its column",
+        "Protons repel each other and neutrons help bind them together",
+        "Protons act like glue and neutrons repel each other"
+      ],
+      "correct_answer": "Protons repel each other and neutrons help bind them together"
+    },
+    {
+      "question": "What makes an element a superheavy element?",
+      "options": [
+        "It sits under radon in the table",
+        "It has a magic number of neutrons",
+        "It is synthetic and short-lived",
+        "It has 104 or more protons"
+      ],
+      "correct_answer": "It has 104 or more protons"
+    },
+    {
+      "question": "How have scientists created superheavy elements?",
+      "options": [
+        "By splitting oganesson into pieces",
+        "By arranging known elements in a new grid",
+        "By smashing smaller nuclei together in particle accelerators",
+        "By heating radon until it changes"
+      ],
+      "correct_answer": "By smashing smaller nuclei together in particle accelerators"
+    },
+    {
+      "question": "Why do fragments with a magic number of protons or neutrons help?",
+      "options": [
+        "They have no Coulomb repulsion",
+        "They move faster in an accelerator",
+        "Their filled nuclear shells are especially stable",
+        "They were predicted by Mendeleev"
+      ],
+      "correct_answer": "Their filled nuclear shells are especially stable"
+    }
+  ],
+  "background_read": [
+    "The periodic table arranges the chemical elements in rows and columns so that elements with similar properties sit together.",
+    "Each element is defined by the number of protons in its atoms, and heavier elements have more protons pushing against each other.",
+    "Superheavy elements do not last long, so scientists create them by smashing smaller nuclei together in particle accelerators.",
+    "Adding an eighth row would mean making elements heavier than any created so far, which takes very careful recipes."
+  ],
+  "Article_Structure": [
+    "LEAD: Element 118 completes the seventh row, but the periodic table may still grow.",
+    "KEY EVENT: Experts say an eighth row of heavier elements is closer than expected.",
+    "  ├─ HISTORY: Mendeleev arranged 63 known elements in 1869 and left gaps",
+    "  ├─ PROBLEM: Protons repel each other more strongly as atomic numbers rise",
+    "  └─ METHOD: Particle accelerators smash smaller nuclei together",
+    "EVIDENCE: Element 104 was created in the 1960s and element 117 in 2010.",
+    "OPEN QUESTION: Which careful recipes can make elements beyond 118 without the nucleus falling apart?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Experts on the eighth row",
+      "description": "They say an eighth row is closer than you might think, with tens more heavier elements possibly waiting to be created."
+    },
+    {
+      "perspective": "Nuclear scientist Christoph Düllmann",
+      "description": "He described a competition between the forces binding the nucleus and the repulsion pushing protons apart."
+    },
+    {
+      "perspective": "Nuclear chemist Jacklyn Gates",
+      "description": "She said scientists once thought superheavy elements could not physically be made, and that only three ways exist to make them."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Sat, 02 Jan 2027 10:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/chemistry/will-there-ever-be-an-eighth-row-of-the-periodic-table",
+  "category": "Science",
+  "source_word_count": 835,
+  "detail_status": "full"
+}

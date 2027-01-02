@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2027-01-01-fun-1",
-      "source": "Popular Science",
-      "time_ago": "Thu, 31 Dec 2026 13:59:00 -0500",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 13:59:00 -0500",
-      "image_url": "/article_images/fun-s2590c5747f277508.webp",
+      "id": "2027-01-02-fun-1",
+      "source": "BBC Tennis",
+      "time_ago": "Fri, 01 Jan 2027 19:00:50 GMT",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 19:00:50 GMT",
+      "image_url": "/article_images/fun-s03f8c2d6c7d2713f.webp",
       "category": "Fun",
-      "title": "Jaguar Photo Wins Top Wildlife Prize",
-      "summary": "A photo of a jaguar facing a 9-foot caiman in Brazil won the National Wildlife Photo Contest Grand Prize, beating nearly 22,000 entries."
+      "title": "14-Year-Old Aryia Wins Irish Tennis Title",
+      "summary": "Aryia Pringle-Quinn, 14, won the Irish Indoor Senior title in her first senior tournament, becoming its youngest winner ever."
     },
     {
-      "id": "2027-01-01-fun-2",
-      "source": "Space.com",
-      "time_ago": "Thu, 31 Dec 2026 15:52:16 +0000",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 15:52:16 +0000",
-      "image_url": "/article_images/fun-s62cfbfa048d039b0.webp",
+      "id": "2027-01-02-fun-2",
+      "source": "Variety",
+      "time_ago": "Sat, 02 Jan 2027 08:08:08 +0000",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Sat, 02 Jan 2027 08:08:08 +0000",
+      "image_url": "/article_images/fun-s6852b102982af2e4.webp",
       "category": "Fun",
-      "title": "A Laser Party at the Moon Rocket Pad",
-      "summary": "NASA families celebrated at Kennedy Space Center with colorful lasers around the Artemis III rocket."
+      "title": "Big Films Bring Cinema Fans Back",
+      "summary": "Spider-Man: Brand New Day, The Odyssey and Avengers: Doomsday led a huge 2026 for cinemas in the United Kingdom and Ireland."
     },
     {
-      "id": "2027-01-01-fun-3",
-      "source": "/Film",
-      "time_ago": "Fri, 01 Jan 2027 02:31:02 +0000",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Fri, 01 Jan 2027 02:31:02 +0000",
-      "image_url": "/article_images/fun-s3fcb558660cfa130.webp",
+      "id": "2027-01-02-fun-3",
+      "source": "Rolling Stone Music",
+      "time_ago": "Fri, 01 Jan 2027 16:32:54 +0000",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 16:32:54 +0000",
+      "image_url": "/article_images/fun-saf7cad329702cd69.webp",
       "category": "Fun",
-      "title": "Ahsoka Season 2 Trailer Brings Back Thrawn and Old Friends",
-      "summary": "A new Ahsoka trailer shows Thrawn attacking the New Republic and old friends reuniting before the show returns on January 20, 2027."
+      "title": "London Fireworks Remember Dolly Parton and Bonnie Tyler",
+      "summary": "London's 12-minute New Year fireworks show used songs by Dolly Parton and Bonnie Tyler to remember musicians lost in 2026."
     }
   ]
 }

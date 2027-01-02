@@ -1,0 +1,125 @@
+{
+  "title": "California Storm Brings Floods, Snow and Tornadoes",
+  "summary": "Californians began the new year with another powerful winter storm, continuing a pattern that has drenched the coast, flooded inland areas and buried mountains in snow. Flash flood warnings were in effect as rain poured down on Los Angeles. The city was expected to receive up to 10 inches of rain, while parts of Los Angeles County could see more than a foot by Saturday.\n\nLos Angeles' new mayor urged people to stay off the roads unless travel was absolutely necessary. Conditions could change within minutes, the mayor warned, and residents should keep monitoring emergency alerts even if the rain eased. Parts of coastal Southern California were under a tornado watch. The National Weather Service confirmed that one tornado touched down in Ventura County and another hit Altadena the day before. Winds of 75 miles an hour destroyed mobile homes there, including Neil Smith's home, which flipped over. Smith escaped, after also losing a home in the Eaton Wildfire nearly two years earlier.\n\nThe Rose Parade in Pasadena was postponed until tomorrow, the first weather delay in its 138-year history. The Rose Bowl football game between Texas and Wake Forest was also pushed to tomorrow afternoon. Emergency crews in Los Angeles County conducted at least six water rescues, while officials in Ventura County cleared mudslides from recently burned areas.\n\nForecasters said a powerful El Niño is fueling the series of storms hitting the West Coast. Mountain areas could receive six to 12 feet of snow by the end of the weekend, and heavy snow might knock out power. An extreme avalanche warning closed some ski resorts. Rain was expected to ease along the Southern California coast tomorrow, but a winter storm warning remained in effect until Saturday morning near Lake Tahoe.",
+  "why_it_matters": "Severe storms can flood roads, destroy homes and knock out power, so warnings and staying off the roads can save lives. The storm also disrupted famous New Year events that many families plan around.",
+  "image_url": "/article_images/news-sc90b341d4b18fc4b.webp",
+  "keywords": [
+    {
+      "term": "Flash flood",
+      "explanation": "A flash flood is a sudden flood caused by very heavy rain in a short time."
+    },
+    {
+      "term": "tornado watch",
+      "explanation": "A tornado watch means conditions could produce a tornado, so people should be ready."
+    },
+    {
+      "term": "mobile homes",
+      "explanation": "Mobile homes are houses built to be moved, often lighter than regular houses."
+    },
+    {
+      "term": "mudslides",
+      "explanation": "Mudslides happen when wet earth and rock slide down a slope."
+    },
+    {
+      "term": "El Niño",
+      "explanation": "El Niño is a warming of Pacific Ocean water that can change weather patterns."
+    },
+    {
+      "term": "avalanche",
+      "explanation": "An avalanche is a large mass of snow sliding quickly down a mountain."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How much rain was Los Angeles expected to receive?",
+      "options": [
+        "Up to 2 inches",
+        "Up to 10 inches",
+        "Exactly one foot everywhere",
+        "More than 20 inches"
+      ],
+      "correct_answer": "Up to 10 inches"
+    },
+    {
+      "question": "Besides Altadena the day before, where did the National Weather Service confirm a tornado touched down?",
+      "options": [
+        "Los Angeles County",
+        "Lake Tahoe",
+        "Ventura County",
+        "Pasadena"
+      ],
+      "correct_answer": "Ventura County"
+    },
+    {
+      "question": "How fast were the winds that destroyed mobile homes in Altadena?",
+      "options": [
+        "25 miles an hour",
+        "75 miles an hour",
+        "120 miles an hour",
+        "50 miles an hour"
+      ],
+      "correct_answer": "75 miles an hour"
+    },
+    {
+      "question": "Why was the Rose Parade postponement historic?",
+      "options": [
+        "Texas refused to play",
+        "It had never been held in Pasadena",
+        "Snow buried the parade route",
+        "It was the first weather delay in its 138-year history"
+      ],
+      "correct_answer": "It was the first weather delay in its 138-year history"
+    },
+    {
+      "question": "Which teams were to play in the Rose Bowl football game?",
+      "options": [
+        "Texas and Wake Forest",
+        "Ventura and Tahoe",
+        "Los Angeles and Texas",
+        "Pasadena and Altadena"
+      ],
+      "correct_answer": "Texas and Wake Forest"
+    },
+    {
+      "question": "What did forecasters say is fueling the series of storms?",
+      "options": [
+        "Mudslides in burned areas",
+        "A tornado watch",
+        "An avalanche warning",
+        "A powerful El Niño"
+      ],
+      "correct_answer": "A powerful El Niño"
+    }
+  ],
+  "background_read": [
+    "California can get powerful winter storms that bring heavy rain to cities and deep snow to its mountains.",
+    "When rain falls faster than streets and drains can handle it, flash floods can form quickly and make driving dangerous.",
+    "El Niño is a warming pattern in the Pacific Ocean that can shift storm paths and bring wetter weather to parts of the West Coast.",
+    "Tornadoes are spinning columns of air that can damage homes, so watches and warnings tell people when to take shelter."
+  ],
+  "Article_Structure": [
+    "LEAD: A powerful winter storm opened the new year in California with floods, snow and tornadoes.",
+    "KEY EVENT: Heavy rain hit Los Angeles while tornadoes and mountain snow disrupted the region.",
+    "  ├─ WHERE: Los Angeles, Ventura County, Altadena, Pasadena and mountain areas near Lake Tahoe",
+    "  └─ WHEN: Rain expected through Saturday, with the parade and game pushed to tomorrow",
+    "EVIDENCE: Crews made water rescues, cleared mudslides, and confirmed tornado touchdowns.",
+    "OPEN QUESTION: How much more rain and snow will fall before the storm eases?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Los Angeles' new mayor",
+      "description": "The mayor urged people to stay off the roads unless travel was absolutely necessary and to keep monitoring emergency alerts."
+    },
+    {
+      "perspective": "Forecasters",
+      "description": "They said a powerful El Niño is fueling the storms and warned of heavy mountain snow and possible power outages."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 18:55:56 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+  "category": "News",
+  "source_word_count": 584,
+  "detail_status": "full"
+}

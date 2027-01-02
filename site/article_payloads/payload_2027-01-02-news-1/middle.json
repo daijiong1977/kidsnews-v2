@@ -1,0 +1,129 @@
+{
+  "title": "U.S. and Israel Launch New Strikes on Iran",
+  "summary": "President Donald Trump said Friday that the United States and Israel had launched new joint strikes against Iran. He described the action in a social media post as a missile, aerial and drone attack. The strikes mark a return to major operations after a months-long lull in a conflict that has lasted 10 months, according to the report.\n\nIranian state media reported explosions across Iran early Saturday, including in the capital, Tehran. Iran's state-run broadcaster and the Israeli military both said Iran fired missiles at Israel. Mohammad Bagher Qalibaf, Iran's parliament speaker and chief negotiator, posted that Iran would respond strongly in the region and beyond. A regional official who had received high-level briefings told the Associated Press that strikes hit areas where senior officials' houses are located. The official spoke anonymously because they were not authorized to discuss the matter.\n\nIran's Atomic Energy Organization said the strikes hit the Fordo nuclear facility early Saturday. Fordo is a nuclear enrichment facility, and it was also bombed by the United States during the 12-day war between Israel and Iran in 2025. The organization said there was no proliferation risk for people or the nearby area. That statement is Iran's assessment, and the report did not provide independent confirmation.\n\nQatar said its military intercepted hostile air attacks early Saturday, but its defense ministry did not identify where those attacks came from. It told residents that sounds heard in parts of the country came from missile interceptors. In central Israel, Channel 12 showed people sleeping inside a light rail station, which has served as a refuge during earlier fighting for people without protective shelters at home.",
+  "why_it_matters": "Renewed strikes between countries can quickly widen into a bigger war and put civilians in danger. Claims about nuclear sites also matter because damage there could affect people far beyond the target.",
+  "image_url": "/article_images/news-sc279d45a3537627a.webp",
+  "keywords": [
+    {
+      "term": "lull",
+      "explanation": "A lull is a quiet period when activity slows or stops for a while."
+    },
+    {
+      "term": "enrichment",
+      "explanation": "Enrichment is a process that makes nuclear material stronger and more concentrated."
+    },
+    {
+      "term": "proliferation",
+      "explanation": "Proliferation means the spread of something, here nuclear material or weapons."
+    },
+    {
+      "term": "intercepted",
+      "explanation": "To intercept something is to stop it before it reaches its target."
+    },
+    {
+      "term": "refuge",
+      "explanation": "A refuge is a safe place where people go for protection."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Who said the United States and Israel had launched new joint strikes against Iran?",
+      "options": [
+        "Qatar's defense ministry",
+        "Mohammad Bagher Qalibaf",
+        "President Donald Trump",
+        "A regional official"
+      ],
+      "correct_answer": "President Donald Trump"
+    },
+    {
+      "question": "How did Trump describe the attack in his social media post?",
+      "options": [
+        "A missile, aerial and drone attack",
+        "A ground invasion",
+        "A cyberattack only",
+        "A naval blockade"
+      ],
+      "correct_answer": "A missile, aerial and drone attack"
+    },
+    {
+      "question": "Where did Iranian state media report explosions early Saturday?",
+      "options": [
+        "In central Israel",
+        "Only at the Fordo facility",
+        "Across Iran, including Tehran",
+        "Only in Qatar"
+      ],
+      "correct_answer": "Across Iran, including Tehran"
+    },
+    {
+      "question": "Which facility did Iran's Atomic Energy Organization say was hit?",
+      "options": [
+        "A light rail station",
+        "Iran's parliament building",
+        "The Fordo nuclear facility",
+        "A missile interceptor site"
+      ],
+      "correct_answer": "The Fordo nuclear facility"
+    },
+    {
+      "question": "What did the organization say about risk, and what was missing?",
+      "options": [
+        "It said people must leave Tehran at once",
+        "It said there was a high risk, confirmed by inspectors",
+        "It refused to say anything about risk",
+        "It said there was no proliferation risk, but the report had no independent confirmation"
+      ],
+      "correct_answer": "It said there was no proliferation risk, but the report had no independent confirmation"
+    },
+    {
+      "question": "What did Qatar say about the hostile air attacks?",
+      "options": [
+        "They destroyed a light rail station",
+        "Its military intercepted them, but it did not identify where they came from",
+        "They came from Iran, Qatar said",
+        "They were only sounds from fireworks"
+      ],
+      "correct_answer": "Its military intercepted them, but it did not identify where they came from"
+    }
+  ],
+  "background_read": [
+    "Iran and Israel are countries in the Middle East that have long been rivals, and the United States is a close partner of Israel.",
+    "Missiles, drones and aircraft can strike targets far away, while interceptor systems try to shoot incoming weapons down before they land.",
+    "Nuclear facilities are sensitive sites because enrichment is part of making nuclear fuel, and damage there raises safety worries.",
+    "When strikes are exchanged, leaders often trade warnings and claims while people look for shelter."
+  ],
+  "Article_Structure": [
+    "LEAD: The United States and Israel launched new strikes on Iran after a months-long lull.",
+    "KEY EVENT: Explosions were reported across Iran, and Iran fired missiles at Israel.",
+    "  ├─ WHO: President Donald Trump, Iran's leaders, the Israeli military and Qatar's military",
+    "  └─ WHEN: Trump spoke Friday, and explosions were reported early Saturday",
+    "EVIDENCE: Iran said the Fordo nuclear facility was hit and claimed no proliferation risk, without independent confirmation.",
+    "OPEN QUESTION: How strongly will Iran respond, and will the fighting spread further?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Mohammad Bagher Qalibaf",
+      "description": "Iran's parliament speaker and chief negotiator posted that Iran would respond strongly in the region and beyond."
+    },
+    {
+      "perspective": "Iran's Atomic Energy Organization",
+      "description": "It said the Fordo facility was hit but that there was no proliferation risk for people or the nearby area."
+    },
+    {
+      "perspective": "A regional official",
+      "description": "The unnamed official told the Associated Press that strikes hit areas where senior officials' houses are located."
+    },
+    {
+      "perspective": "Qatar",
+      "description": "It said its military intercepted hostile air attacks but did not identify where they came from."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 19:00:21 -0500",
+  "source_name": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+  "category": "News",
+  "source_word_count": 537,
+  "detail_status": "full"
+}

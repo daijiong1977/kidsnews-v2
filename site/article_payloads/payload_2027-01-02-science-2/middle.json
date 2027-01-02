@@ -1,0 +1,130 @@
+{
+  "title": "Big Space Missions to Watch in 2027",
+  "summary": "Planned 2027 launches could pave the way for people to return to the moon, search for distant planets, and test huge rockets. Missions are usually delayed, so schedules may change.\n\nNASA is looking to follow its Artemis II lunar flyby with Artemis III. China also hopes to progress with its own moon program. Both the United States and China plan a permanent presence at the moon's south pole, and their 2027 missions will help determine who gets there first.\n\nEarly in 2027, U.S. company Vast aims to launch Haven-1, described as the first commercial space station. According to Vast, it will orbit Earth for three years and host four separate four-person crews. SpaceX would carry the station on a Falcon 9, and astronauts would reach it aboard a Dragon spacecraft, also on a Falcon 9. The U.K. government announced in June that astronaut John McFall was a prospective member of the first crew. If selected and the mission goes ahead, he would become the first physically disabled person to go to space.\n\nIn April 2027, the European Space Agency plans to launch Plato, short for Planetary Transits and Oscillations of stars. Its telescope has 26 cameras for studying planets in habitable zones outside our solar system. The goal is a second Earth: a potentially habitable rocky planet like ours, orbiting a star like the sun. An Ariane 6 rocket would launch Plato from French Guiana.\n\nSpaceX's Starship should make its Space Coast debut in January from Kennedy Space Center in Florida. If successful, it would be the largest and most powerful rocket to lift off from Cape Canaveral. Blue Origin plans its first moon mission in 2027, sending the robotic Blue Moon Mark 1 lander to the south pole.",
+  "why_it_matters": "These missions could decide who establishes a lasting presence at the moon's south pole and whether a second Earth exists around a sun-like star. They also test commercial space stations and the largest rockets yet, which would change who can go to space and how.",
+  "image_url": "/article_images/science-se4db013032992026.webp",
+  "keywords": [
+    {
+      "term": "lunar flyby",
+      "explanation": "A trip that flies around the moon without landing on it."
+    },
+    {
+      "term": "commercial",
+      "explanation": "Run by a company as a business rather than by a government agency."
+    },
+    {
+      "term": "prospective",
+      "explanation": "Possible or expected in the future, but not yet certain."
+    },
+    {
+      "term": "habitable zones",
+      "explanation": "Regions around a star where a planet could potentially support life."
+    },
+    {
+      "term": "lander",
+      "explanation": "A spacecraft built to touch down on the surface of the moon or another world."
+    },
+    {
+      "term": "debut",
+      "explanation": "A first appearance or first time doing something in a place."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What do the United States and China both plan at the moon's south pole?",
+      "options": [
+        "A commercial space station",
+        "A telescope with 26 cameras",
+        "A robotic lander race",
+        "A permanent presence"
+      ],
+      "correct_answer": "A permanent presence"
+    },
+    {
+      "question": "What is Haven-1 described as?",
+      "options": [
+        "A lander for the moon's south pole",
+        "The first commercial space station",
+        "A telescope for finding a second Earth",
+        "The largest rocket ever built"
+      ],
+      "correct_answer": "The first commercial space station"
+    },
+    {
+      "question": "What would happen if John McFall is selected for the first Haven-1 crew?",
+      "options": [
+        "He would stay in orbit for three years",
+        "He would pilot the Dragon spacecraft alone",
+        "He would be the first astronaut to land at the moon's south pole",
+        "He would become the first physically disabled person to go to space"
+      ],
+      "correct_answer": "He would become the first physically disabled person to go to space"
+    },
+    {
+      "question": "What is the goal of the Plato telescope's 26 cameras?",
+      "options": [
+        "To guide crews to Haven-1",
+        "To map the moon's south pole",
+        "To study planets in habitable zones, seeking a second Earth",
+        "To watch Starship lift off from Florida"
+      ],
+      "correct_answer": "To study planets in habitable zones, seeking a second Earth"
+    },
+    {
+      "question": "What is special about Starship's planned January launch?",
+      "options": [
+        "It would carry the first commercial space station",
+        "It would launch Plato from French Guiana",
+        "It would be Blue Origin's first moon mission",
+        "If successful, it would be the largest and most powerful rocket to lift off from Cape Canaveral"
+      ],
+      "correct_answer": "If successful, it would be the largest and most powerful rocket to lift off from Cape Canaveral"
+    },
+    {
+      "question": "What does Blue Origin plan to send to the moon's south pole?",
+      "options": [
+        "The robotic Blue Moon Mark 1 lander",
+        "A Falcon 9 rocket",
+        "The Dragon spacecraft",
+        "A four-person crew"
+      ],
+      "correct_answer": "The robotic Blue Moon Mark 1 lander"
+    }
+  ],
+  "background_read": [
+    "Space agencies and companies are planning missions to the moon, to Earth orbit and to search for planets around other stars.",
+    "The moon's south pole is a goal for both the United States and China, which plan a permanent presence there.",
+    "A commercial space station would host crews in Earth orbit, while a telescope with many cameras can study distant planets from space.",
+    "Launch schedules often change, so planned missions may be delayed before they fly."
+  ],
+  "Article_Structure": [
+    "LEAD: Planned 2027 launches could advance moon returns, planet searches and huge rockets, though schedules may change.",
+    "KEY EVENT: The United States and China both aim for a permanent presence at the moon's south pole.",
+    "  ├─ WHO: NASA with Artemis III, and China with its own moon program",
+    "  ├─ ORBIT: Vast aims to launch Haven-1, described as the first commercial space station",
+    "  └─ SEARCH: The European Space Agency plans Plato to look for a second Earth",
+    "EVIDENCE: Plato carries 26 cameras for studying planets in habitable zones.",
+    "OPEN QUESTION: Which missions will launch on time, and who reaches the south pole first?"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Vast, the company behind Haven-1",
+      "description": "According to Vast, the station will orbit Earth for three years and host four separate four-person crews."
+    },
+    {
+      "perspective": "The U.K. government",
+      "description": "It announced that astronaut John McFall was a prospective member of Haven-1's first crew."
+    },
+    {
+      "perspective": "The European Space Agency",
+      "description": "Its Plato mission aims to find a second Earth, a potentially habitable rocky planet orbiting a star like the sun."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Fri, 01 Jan 2027 16:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+  "category": "Science",
+  "source_word_count": 627,
+  "detail_status": "full"
+}

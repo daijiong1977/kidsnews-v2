@@ -1,37 +1,37 @@
 {
   "articles": [
     {
-      "id": "2027-01-01-news-1",
-      "source": "CBC World",
-      "time_ago": "Thu, 31 Dec 2026 16:50:40 EST",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 16:50:40 EST",
-      "image_url": "/article_images/news-sf57f87da9b56159e.webp",
+      "id": "2027-01-02-news-1",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 01 Jan 2027 19:00:21 -0500",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 19:00:21 -0500",
+      "image_url": "/article_images/news-sc279d45a3537627a.webp",
       "category": "News",
-      "title": "Fireworks Around the World Welcome 2027",
-      "summary": "Midnight moved around the world as cities from Sydney to Seoul to New York welcomed 2027 with fireworks and music."
+      "title": "U.S. and Israel Launch New Strikes on Iran",
+      "summary": "The United States and Israel launched new strikes on Iran, and Iran fired missiles at Israel, officials and state media reported."
     },
     {
-      "id": "2027-01-01-news-2",
-      "source": "CBC World",
-      "time_ago": "Fri, 01 Jan 2027 04:49:22 EST",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Fri, 01 Jan 2027 04:49:22 EST",
-      "image_url": "/article_images/news-se1935d586500f904.webp",
+      "id": "2027-01-02-news-2",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 01 Jan 2027 18:45:05 -0500",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 18:45:05 -0500",
+      "image_url": "/article_images/news-sad6fa3d88fb2ee10.webp",
       "category": "News",
-      "title": "California Starts the New Year With Heavy Rain and Mountain Snow",
-      "summary": "A powerful storm flooded California streets, postponed the Rose Parade, and brought deep mountain snow on New Year's Day."
+      "title": "College Athletes Ask for a Seat at the Table",
+      "summary": "A new college sports law is expected to be signed Monday, but LSU player Jada Williams says athletes should help negotiate its rules."
     },
     {
-      "id": "2027-01-01-news-3",
-      "source": "NPR World",
-      "time_ago": "Thu, 31 Dec 2026 18:16:36 -0500",
-      "mined_at": "2027-01-01T11:09:50+00:00",
-      "source_published_at": "Thu, 31 Dec 2026 18:16:36 -0500",
-      "image_url": "/article_images/news-sc5fd9040277e83c6.webp",
+      "id": "2027-01-02-news-3",
+      "source": "PBS NewsHour",
+      "time_ago": "Fri, 01 Jan 2027 18:55:56 -0500",
+      "mined_at": "2027-01-02T12:55:50+00:00",
+      "source_published_at": "Fri, 01 Jan 2027 18:55:56 -0500",
+      "image_url": "/article_images/news-sc90b341d4b18fc4b.webp",
       "category": "News",
-      "title": "Panel Approves a New D.C. Golf Course Plan, but the Fight Is Not Over",
-      "summary": "A federal panel voted 7 to 4 for a championship golf course at East Potomac Park, but courts and residents may still stop it."
+      "title": "California Storm Brings Floods, Snow and Tornadoes",
+      "summary": "Heavy rain, tornadoes and mountain snow disrupted Southern California, delaying the Rose Parade and Rose Bowl."
     }
   ]
 }

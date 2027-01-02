@@ -1,0 +1,127 @@
+{
+  "title": "A 'Blind Snake' Hidden in Plain Sight",
+  "summary": "It looks like a snake, but it is not a snake at all. Researchers in Brazil have identified a new species of caecilian, a hard-to-find amphibian often called a blind snake. They named it Siphonops maria.\n\nMaria is the most popular female name in Brazil and around the world, and the name is meant to draw attention to animals that remain unfamiliar even to many amphibian scientists. The species was originally named in honor of a particular Maria, one of 11 enslaved people who planted more than 100,000 trees in the Tijuca Forest between 1861 and 1874. That restored forest later became part of Tijuca National Park.\n\nCaecilians are limbless amphibians, relatives of frogs and salamanders. Most spend much of their lives burrowing under soil. Their small, reduced eyes give only limited vision, and special sensory organs on their heads help them find their way underground. Many species look so alike that differences are hard to see with the naked eye.\n\nThe main reference specimen, called a holotype, was collected in 2015 in Serra dos Órgãos National Park in Rio de Janeiro. At first, scientists thought it was Siphonops hardyi. Then first author Adriano Oliveira Maciel noticed different body rings and teeth. Gene sequencing confirmed it was a different lineage.\n\nThe surprise grew in museum collections. In 2018 and 2022, Maciel compared specimens in Paris and Rio de Janeiro and found examples of S. maria that had been mistaken for S. hardyi, including one collected in 1902. DNA, body comparisons, and high-resolution scans of skeletons showed small skull differences too.\n\nThe work also changed the family tree. Three species once placed in the genus Luetkenotyphlus are now named as Siphonops species, because researchers concluded the two groups could not be meaningfully separated.",
+  "why_it_matters": "The discovery shows that even animals collected long ago can hide unrecognized species, so museum collections and DNA checks can still redraw the family tree of life. It also draws attention to burrowing amphibians that many people, and even many scientists, barely know.",
+  "image_url": "/article_images/science-s8a6030b6bf23ac05.webp",
+  "keywords": [
+    {
+      "term": "caecilian",
+      "explanation": "A limbless amphibian that often lives underground and can look like a snake."
+    },
+    {
+      "term": "amphibian",
+      "explanation": "A member of the animal group that includes frogs, salamanders and caecilians."
+    },
+    {
+      "term": "burrowing",
+      "explanation": "Digging and moving through soil underground."
+    },
+    {
+      "term": "holotype",
+      "explanation": "The main reference specimen used when a new species is described."
+    },
+    {
+      "term": "lineage",
+      "explanation": "A line of related living things that share common ancestry."
+    },
+    {
+      "term": "genus",
+      "explanation": "A group of closely related species, one level above species in naming living things."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is Siphonops maria?",
+      "options": [
+        "A museum in Rio de Janeiro",
+        "A kind of snake found in Brazil",
+        "A frog that lives in the Tijuca Forest",
+        "A new species of caecilian"
+      ],
+      "correct_answer": "A new species of caecilian"
+    },
+    {
+      "question": "Why was the species given the name Maria?",
+      "options": [
+        "Because all caecilians are named after women",
+        "Because it was found in a place called Maria",
+        "To draw attention to unfamiliar animals and honor a particular Maria",
+        "Because Maria was the first author's name"
+      ],
+      "correct_answer": "To draw attention to unfamiliar animals and honor a particular Maria"
+    },
+    {
+      "question": "How do caecilians find their way underground?",
+      "options": [
+        "With special sensory organs on their heads",
+        "By listening for frogs",
+        "By following other caecilians",
+        "With large eyes that see in the dark"
+      ],
+      "correct_answer": "With special sensory organs on their heads"
+    },
+    {
+      "question": "Where and when was the holotype collected?",
+      "options": [
+        "In Serra dos Órgãos National Park in 2015",
+        "In the Tijuca Forest in 1874",
+        "In Rio de Janeiro in 1902",
+        "In Paris in 2018"
+      ],
+      "correct_answer": "In Serra dos Órgãos National Park in 2015"
+    },
+    {
+      "question": "What first made Adriano Oliveira Maciel think the specimen was different?",
+      "options": [
+        "It had been collected in a national park",
+        "It was much longer than Siphonops hardyi",
+        "Its body rings and teeth were different",
+        "Its color was brighter than other specimens"
+      ],
+      "correct_answer": "Its body rings and teeth were different"
+    },
+    {
+      "question": "What happened to three species once placed in the genus Luetkenotyphlus?",
+      "options": [
+        "They were moved to museum collections in Paris",
+        "They were renamed after Maria",
+        "They turned out to be snakes",
+        "They are now named as Siphonops species"
+      ],
+      "correct_answer": "They are now named as Siphonops species"
+    }
+  ],
+  "background_read": [
+    "Caecilians are limbless amphibians, related to frogs and salamanders, and most spend much of their lives burrowing under soil.",
+    "Because many species look very alike, scientists compare body rings, teeth, skeletons and DNA to tell them apart.",
+    "Museum collections can hold specimens that were given the wrong name long ago, and rechecking them can change what scientists know about a species.",
+    "Naming a new species can also draw attention to animals that remain unfamiliar, even to many scientists who study amphibians."
+  ],
+  "Article_Structure": [
+    "LEAD: A snake-like amphibian in Brazil is identified as a new species, Siphonops maria.",
+    "KEY EVENT: Researchers separate it from the similar species Siphonops hardyi.",
+    "  ├─ WHO: First author Adriano Oliveira Maciel and fellow researchers",
+    "  ├─ EVIDENCE: Different body rings and teeth, confirmed by gene sequencing",
+    "  └─ WHERE: The holotype came from Serra dos Órgãos National Park in Rio de Janeiro",
+    "BACKGROUND: Caecilians are limbless, mostly burrowing amphibians with limited vision.",
+    "WIDER FINDING: Museum specimens, including one collected in 1902, had been mistaken for S. hardyi.",
+    "RESULT: Three species once placed in Luetkenotyphlus are now named as Siphonops species."
+  ],
+  "perspectives": [
+    {
+      "perspective": "The researchers who named the species",
+      "description": "They chose the name Maria to draw attention to animals that remain unfamiliar even to many amphibian scientists."
+    },
+    {
+      "perspective": "The researchers on classification",
+      "description": "They concluded that Luetkenotyphlus and Siphonops could not be meaningfully separated, so three species moved into Siphonops."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Thu, 31 Dec 2026 09:48:01 EST",
+  "source_name": "ScienceDaily Strange & Offbeat",
+  "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+  "category": "Science",
+  "source_word_count": 769,
+  "detail_status": "full"
+}

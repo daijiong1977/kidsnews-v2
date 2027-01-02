@@ -1,0 +1,114 @@
+{
+  "title": "Could the Periodic Table Get an Eighth Row?",
+  "summary": "The periodic table may not be finished. Its last element is number 118, called oganesson. It completes the seventh row. But scientists say tens more heavier elements may still be waiting to be created. That could one day add an eighth row.\n\nRussian chemist Dmitri Mendeleev made the first table in 1869, using the 63 elements known then. He left gaps for elements that had not been found yet.\n\nMaking heavy elements is hard. Protons inside an atom push away from each other. Neutrons help hold them together, like glue. As elements get heavier, the push grows stronger, so they break apart quickly.\n\nScientists use particle accelerators to smash smaller nuclei together. This is how element 104 was first made in the 1960s and element 117 in 2010. Element 118 is still the heaviest ever made. To go further, scientists will need very careful recipes, using just the right amount of energy.",
+  "why_it_matters": "The periodic table on your classroom wall might not be finished, so one day your class could need a bigger chart.",
+  "image_url": "/article_images/science-sd02bc1cabf9bbb91.webp",
+  "keywords": [
+    {
+      "term": "chemist",
+      "explanation": "A scientist who studies elements and how they join together."
+    },
+    {
+      "term": "Protons",
+      "explanation": "Tiny parts inside an atom that push away from each other."
+    },
+    {
+      "term": "Neutrons",
+      "explanation": "Tiny parts inside an atom that help hold protons together."
+    },
+    {
+      "term": "nuclei",
+      "explanation": "The centers of atoms, made of protons and neutrons."
+    },
+    {
+      "term": "particle accelerators",
+      "explanation": "Machines that smash tiny pieces of atoms together."
+    }
+  ],
+  "questions": [
+    {
+      "question": "What is the last element on the periodic table?",
+      "options": [
+        "Number 117",
+        "Number 63",
+        "Number 118, oganesson",
+        "Number 104"
+      ],
+      "correct_answer": "Number 118, oganesson"
+    },
+    {
+      "question": "What could heavier elements add to the table one day?",
+      "options": [
+        "A seventh row",
+        "An eighth row",
+        "A new chart",
+        "More gaps"
+      ],
+      "correct_answer": "An eighth row"
+    },
+    {
+      "question": "Who made the first periodic table in 1869?",
+      "options": [
+        "A chemist who found oganesson",
+        "A Russian chemist named Dmitri Mendeleev",
+        "Scientists with particle accelerators",
+        "The makers of element 118"
+      ],
+      "correct_answer": "A Russian chemist named Dmitri Mendeleev"
+    },
+    {
+      "question": "Why did Mendeleev leave gaps in his table?",
+      "options": [
+        "For elements not found yet",
+        "The table was too small",
+        "For heavy elements only",
+        "Because he ran out of names"
+      ],
+      "correct_answer": "For elements not found yet"
+    },
+    {
+      "question": "What do neutrons do inside an atom?",
+      "options": [
+        "Make the element heavier than 118",
+        "Push protons apart",
+        "Smash nuclei together",
+        "Help hold protons together, like glue"
+      ],
+      "correct_answer": "Help hold protons together, like glue"
+    },
+    {
+      "question": "How do scientists make heavy elements?",
+      "options": [
+        "By finding them in museums",
+        "By leaving gaps in a chart",
+        "By heating the periodic table",
+        "By smashing smaller nuclei together in particle accelerators"
+      ],
+      "correct_answer": "By smashing smaller nuclei together in particle accelerators"
+    }
+  ],
+  "background_read": [
+    "The periodic table is a chart that sorts all the known elements.",
+    "Heavier elements are harder to make because parts inside the atom push apart.",
+    "Scientists smash smaller pieces together to create new, heavy elements."
+  ],
+  "Article_Structure": [
+    "WHO: Scientists who make heavy elements, following Dmitri Mendeleev's table",
+    "WHAT: They may one day add an eighth row to the periodic table",
+    "WHERE: In particle accelerators, where smaller nuclei are smashed together",
+    "WHY: Tens more heavier elements may still be waiting to be created"
+  ],
+  "perspectives": [
+    {
+      "perspective": "Scientists who study heavy elements",
+      "description": "They say tens more heavier elements may still be waiting to be created."
+    }
+  ],
+  "mined_at": "2027-01-02T12:55:50+00:00",
+  "source_published_at": "Sat, 02 Jan 2027 10:00:00 +0000",
+  "source_name": "Live Science",
+  "source_url": "https://www.livescience.com/chemistry/will-there-ever-be-an-eighth-row-of-the-periodic-table",
+  "category": "Science",
+  "source_word_count": 835,
+  "detail_status": "full"
+}
